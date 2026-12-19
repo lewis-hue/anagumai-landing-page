@@ -7,7 +7,7 @@
   <meta name="description" content="Apply for the Full-Stack Engineer role at Anagum AI. Build portals, dashboards and AI-native SaaS remotely. Attach your resume in one short form.">
   <link rel="canonical" href="https://www.anagumai.com/apply-full-stack-engineer">
   <meta name="robots" content="index, follow, max-image-preview:large">
-  <meta name="theme-color" content="#060d1d">
+  <meta name="theme-color" content="#090a0f">
   <meta property="og:site_name" content="Anagum AI">
   <meta property="og:locale" content="en_US">
   <meta property="og:title" content="Apply: Full-Stack Engineer | Anagum AI">
@@ -81,70 +81,61 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap">
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261219d">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <div class="pb-banner">
-    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
-      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
-      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
-    </div>
-  </div>
+  <header class="sticky top-0 z-40 w-full border-b border-slate-200 bg-white/95 backdrop-blur">
+    <div class="mx-auto flex h-16 max-w-6xl items-center justify-between gap-6 px-6">
+      <a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="Anagum AI home">
+        <img src="/images/logo-mark.jpg" alt="Anagum AI" width="32" height="32" class="site-logo-mark h-8 w-8 shrink-0 rounded-md object-cover border border-slate-200">
+        <span class="text-[15px] font-semibold tracking-tight text-slate-950 whitespace-nowrap">Anagum AI</span>
+      </a>
 
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
-    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
-      <div class="navbar-start">
-        <div class="dropdown md:hidden">
-          <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
-            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
-          </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
-            <li><a href="/">Home</a></li>
-            <li><details><summary>Services</summary>
-              <ul>
-                <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
-                <li><a href="/ai-agents">Verifiable AI Systems</a></li>
-                <li><a href="/ai-automations">Workflow Automations</a></li>
-              </ul>
-            </details></li>
-            <li><a href="/products">Products</a></li>
-            <li><a href="/about">About</a></li>
-            <li><a href="/careers" aria-current="page">Careers</a></li>
-            <li><a href="/pricing">Pricing</a></li>
-            <li><a href="/contact">Contact</a></li>
-          </ul>
-        </div>
-        <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
-          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
-        </a>
+      <nav class="hidden items-center gap-7 md:flex" aria-label="Main">
+        <a href="/products" class="text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors">Platforms</a>
+        <details class="site-nav-dropdown relative">
+          <summary class="flex items-center gap-1 text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors select-none">
+            <span>Services</span>
+            <svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="absolute left-0 top-full mt-3 w-64 rounded-xl border border-slate-200 bg-white p-2 shadow-lg">
+            <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="/solutions">All Deployments &amp; Services</a>
+            <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="/services/web-mobile">Web &amp; Mobile Engineering</a>
+            <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="/ai-agents">Verifiable AI Systems</a>
+            <a class="block rounded-lg px-3 py-2 text-sm text-slate-700 hover:bg-slate-50 hover:text-slate-950" href="/ai-automations">Workflow Automations</a>
+          </div>
+        </details>
+        <a href="/about" class="text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors">About</a>
+        <a href="/pricing" class="text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors">Pricing</a>
+        <a href="/careers" aria-current="page" class="text-sm font-semibold text-slate-950">Careers</a>
+        <a href="/contact" class="text-sm font-medium text-slate-600 hover:text-slate-950 transition-colors">Contact</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-3">
+        <a href="/contact#scope" class="hidden sm:inline-flex shrink-0 items-center rounded-md bg-slate-950 px-3.5 py-2 text-xs font-medium text-white hover:bg-slate-800 transition-colors">Book a scoping call</a>
+        <details class="site-nav-dropdown relative md:hidden">
+          <summary class="inline-flex h-9 w-9 items-center justify-center rounded-md border border-slate-200 text-slate-700 hover:bg-slate-50" aria-label="Open menu">
+            <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="absolute right-0 top-full mt-2 w-60 rounded-xl border border-slate-200 bg-white p-2 shadow-lg grid gap-0.5 text-sm">
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/">Home</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/products">Platforms (THE EYE)</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/solutions">All Services</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/services/web-mobile">Web &amp; Mobile</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/ai-agents">Verifiable AI Systems</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/ai-automations">Workflow Automations</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/about">About</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/pricing">Pricing</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/careers">Careers</a>
+            <a class="rounded-lg px-3 py-2 text-slate-700 hover:bg-slate-50" href="/contact">Contact</a>
+            <a class="mt-1 rounded-md bg-slate-950 px-3 py-2 text-center text-xs font-medium text-white" href="/contact#scope">Book a scoping call</a>
+          </div>
+        </details>
       </div>
-      <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
-          <li><details><summary>Services</summary>
-            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
-              <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
-              <li><a href="/ai-agents">Verifiable AI Systems</a></li>
-              <li><a href="/ai-automations">Workflow Automations</a></li>
-            </ul>
-          </details></li>
-          <li><a href="/products">Products</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/careers" aria-current="page" class="text-slate-950 font-semibold">Careers</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/contact">Contact</a></li>
-        </ul>
-      </div>
-      <div class="navbar-end gap-2">
-        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
-      </div>
-    </nav>
+    </div>
   </header>
 
   <main id="main">
@@ -164,9 +155,9 @@
             <span class="pb-pill">Remote</span>
             <span class="pb-pill">Full-time</span>
           </div>
-          <h1 class="pt-4 text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-white">Apply: Full-Stack Engineer</h1>
-          <p class="pt-4 text-base sm:text-lg leading-relaxed text-slate-300">Build customer portals, dashboards, and AI-native SaaS: Next.js frontends, clean APIs, and Postgres backends with auth and permissions.</p>
-          <ul class="grid gap-2 pt-5 pl-5 text-sm sm:text-base text-slate-300 list-disc">
+          <h1 class="pt-4 text-3xl sm:text-4xl font-semibold tracking-tight leading-tight text-white">Apply: Full-Stack Engineer</h1>
+          <p class="pt-4 text-base sm:text-lg leading-relaxed text-slate-400">Build customer portals, dashboards, and AI-native SaaS: Next.js frontends, clean APIs, and Postgres backends with auth and permissions.</p>
+          <ul class="grid gap-2 pt-5 pl-5 text-sm sm:text-base text-slate-400 list-disc">
             <li>You have shipped production Next.js apps backed by Postgres.</li>
             <li>You design predictable, well-documented APIs.</li>
             <li>You care about the last 10 percent of fit and finish in UI.</li>
@@ -179,10 +170,10 @@
     </section>
 
     <section class="band-tinted">
-      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-20">
+      <div class="max-w-3xl mx-auto px-6 py-20 lg:py-24">
         <div data-reveal>
           <p class="pb-eyebrow">Application</p>
-          <h2 class="pt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">Your application</h2>
+          <h2 class="pt-2 text-2xl sm:text-3xl font-semibold tracking-tight text-slate-900">Your application</h2>
           <p class="pt-2 text-base text-slate-600">Fill in the form and attach your resume. Every application is read by an engineer.</p>
         </div>
         <div class="pb-card p-6 sm:p-8 mt-8" data-reveal>
@@ -221,7 +212,7 @@
             </div>
             <div class="flex flex-wrap items-center justify-between gap-4 pt-6">
               <button class="btn btn-primary" type="button" id="apply-submit">Submit application</button>
-              <span class="text-xs text-slate-600">Or email <a class="font-semibold text-secondary underline" href="mailto:careers@anagumai.com?subject=Application%20for%20Full-Stack%20Engineer">careers@anagumai.com</a></span>
+              <span class="text-xs text-slate-600">Or email <!--email_off--><a class="font-semibold text-secondary underline" href="mailto:careers@anagumai.com?subject=Application%20for%20Full-Stack%20Engineer">careers@anagumai.com</a><!--/email_off--></span>
             </div>
             <p class="pt-3 text-sm font-medium text-slate-700" id="apply-status" role="status"></p>
           </form>
@@ -230,51 +221,50 @@
     </section>
   </main>
 
-  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
-    <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <div class="space-y-3">
+  <footer class="bg-[#090a0f] text-slate-400 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="space-y-4">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
-          <span class="text-lg font-extrabold text-white">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="Anagum AI" width="32" height="32" class="site-logo-mark-footer h-8 w-8 shrink-0 rounded-md object-cover border border-white/15">
+          <span class="text-[15px] font-semibold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">Custom web platforms, mobile applications, and verifiable AI systems engineered for production alongside THE EYE.</p>
       </div>
-      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
-        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer company">
+        <h3 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 pb-1">Company</h3>
         <a class="hover:text-white transition-colors" href="/">Home</a>
         <a class="hover:text-white transition-colors" href="/about">About</a>
-        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
-        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
         <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
         <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
-        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
-        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer engineering">
+        <h3 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 pb-1">Platforms &amp; Services</h3>
+        <a class="hover:text-white transition-colors" href="/products">THE EYE Platform</a>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Engineering</a>
         <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
         <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
-        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
-        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Deployments</a>
       </nav>
-      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
-        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
-        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer contact">
+        <h3 class="font-mono text-[11px] uppercase tracking-wider text-slate-500 pb-1">Contact &amp; Legal</h3>
+        <!--email_off--><a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a><!--/email_off-->
+        <!--email_off--><a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a><!--/email_off-->
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">LinkedIn</a>
         <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
         <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-slate-800/80">
+    <div class="border-t border-white/10">
       <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
         <span>&copy; 2026 Anagum AI</span>
-        <span>Custom web, mobile, and verifiable AI software.</span>
+        <span>Platforms &amp; Custom Software Engineering.</span>
       </div>
     </div>
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js" defer></script>
-  <script src="/apply.js" defer></script>
+  <script src="/js/site.js?v=20261219d" defer></script>
+  <script src="/apply.js?v=20261219d" defer></script>
 </body>
 </html>
