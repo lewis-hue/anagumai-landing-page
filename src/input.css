@@ -4,28 +4,27 @@
   themes: false;
 }
 
-/* Brand type: Archivo carries display and body; system mono is reserved for
-   agent-trace transcripts, step indices, and technical badges. */
+/* Typography: Inter for optical clarity at every scale; JetBrains Mono for
+   technical metrics, architecture labels, and citation coordinates. */
 @theme {
-  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
-/* Single bespoke theme, applied through data-theme="anagum" on <html>. */
 [data-theme="anagum"] {
   color-scheme: light;
   --color-base-100: #ffffff;
-  --color-base-200: #f8fafc;
-  --color-base-300: #e2e8f0;
-  --color-base-content: #0f172a;
-  --color-primary: #0a1730;
+  --color-base-200: #fafafa;
+  --color-base-300: #e5e7eb;
+  --color-base-content: #090a0f;
+  --color-primary: #090a0f;
   --color-primary-content: #ffffff;
-  --color-secondary: #0e7490;
+  --color-secondary: #0369a1;
   --color-secondary-content: #ffffff;
-  --color-accent: #22d3ee;
-  --color-accent-content: #060d1d;
-  --color-neutral: #060d1d;
-  --color-neutral-content: #f1f5f9;
+  --color-accent: #f8fafc;
+  --color-accent-content: #090a0f;
+  --color-neutral: #090a0f;
+  --color-neutral-content: #f8fafc;
   --color-info: #0284c7;
   --color-info-content: #ffffff;
   --color-success: #15803d;
@@ -34,9 +33,9 @@
   --color-warning-content: #ffffff;
   --color-error: #b91c1c;
   --color-error-content: #ffffff;
-  --radius-selector: 0.5rem;
+  --radius-selector: 0.375rem;
   --radius-field: 0.5rem;
-  --radius-box: 0.875rem;
+  --radius-box: 0.75rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;
@@ -45,100 +44,115 @@
 }
 
 :root {
-  --anagum-abyss: #060d1d;
-  --anagum-navy: #0a1730;
-  --anagum-navy-soft: #10203e;
-  --anagum-signal: #22d3ee;
-  --anagum-signal-deep: #0e7490;
-  --anagum-canvas: #f8fafc;
-  --anagum-surface: #ffffff;
-  --anagum-line: #e2e8f0;
-  --anagum-line-strong: #cbd5e1;
-  --anagum-ink: #0f172a;
-  --anagum-muted: #475569;
-  --anagum-faint: #64748b;
+  --bg-obsidian: #090a0f;
+  --bg-obsidian-elevated: #10121a;
+  --bg-obsidian-surface: #141722;
+  --bg-light: #ffffff;
+  --bg-tinted: #fafafa;
+  --line-light: #e5e7eb;
+  --line-light-strong: #d1d5db;
+  --line-dark: rgb(255 255 255 / 0.10);
+  --line-dark-strong: rgb(255 255 255 / 0.18);
+  --ink-primary: #090a0f;
+  --ink-secondary: #4b5563;
+  --ink-tertiary: #6b7280;
+  --signal-light: #0369a1;
+  --signal-dark: #38bdf8;
 }
 
 html {
+  font-family: var(--font-sans);
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body {
-  background: var(--anagum-surface);
-  color: var(--anagum-ink);
+  background: var(--bg-light);
+  color: var(--ink-primary);
+  line-height: 1.6;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 ::selection {
-  background: var(--anagum-navy);
+  background: #090a0f;
   color: #ffffff;
 }
 
-/* Visible keyboard focus everywhere, including on dark bands. */
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 2px solid var(--anagum-signal-deep);
+  outline: 2px solid var(--signal-light);
   outline-offset: 2px;
   border-radius: 0.375rem;
 }
 
 .band-dark :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline-color: var(--anagum-signal);
+  outline-color: var(--signal-dark);
 }
 
-/* ---- ProBlocks surface bands ---- */
+/* ---- Surface bands: Palantir high-contrast obsidian & clean gallery white ---- */
 .band-dark {
-  background-color: var(--anagum-abyss);
-  color: #f1f5f9;
+  background-color: var(--bg-obsidian);
+  color: #f3f4f6;
 }
 
 .band-dark ::selection {
-  background: var(--anagum-signal);
-  color: var(--anagum-abyss);
+  background: #38bdf8;
+  color: #090a0f;
 }
 
 .band-tinted {
-  background-color: var(--anagum-canvas);
-  border-top: 1px solid var(--anagum-line);
-  border-bottom: 1px solid var(--anagum-line);
+  background-color: var(--bg-tinted);
+  border-top: 1px solid var(--line-light);
+  border-bottom: 1px solid var(--line-light);
 }
 
-/* ---- ProBlocks announcement banner ---- */
-.pb-banner {
-  background: var(--anagum-navy);
-  color: #e2e8f0;
-  border-bottom: 1px solid rgb(148 163 184 / 0.16);
-  font-size: 0.8125rem;
-  line-height: 1.5;
+/* ---- Strict 32x32 header logo lockup (never overflows intrinsic size) ---- */
+.site-logo-mark {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  min-height: 32px;
+  max-width: 32px;
+  max-height: 32px;
+  flex-shrink: 0;
+  object-fit: cover;
 }
 
-.pb-banner a {
-  color: #67e8f9;
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: rgb(103 232 249 / 0.45);
-  text-underline-offset: 3px;
+.site-logo-mark-footer {
+  width: 32px !important;
+  height: 32px !important;
+  min-width: 32px;
+  min-height: 32px;
+  max-width: 32px;
+  max-height: 32px;
+  flex-shrink: 0;
+  object-fit: cover;
 }
 
-.pb-banner a:hover {
-  text-decoration-color: #67e8f9;
+.site-nav-dropdown > summary {
+  list-style: none;
+  cursor: pointer;
 }
 
-/* ---- ProBlocks eyebrow & section rhythm ---- */
+.site-nav-dropdown > summary::-webkit-details-marker {
+  display: none;
+}
+
+/* ---- Editorial index & eyebrows ---- */
 .pb-eyebrow {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
   font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.09em;
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--anagum-signal-deep);
+  color: var(--ink-tertiary);
 }
 
 .band-dark .pb-eyebrow {
-  color: #67e8f9;
+  color: #9ca3af;
 }
 
 .pb-pill {
@@ -146,161 +160,145 @@ body {
   align-items: center;
   gap: 0.5rem;
   border-radius: 9999px;
-  border: 1px solid rgb(148 163 184 / 0.25);
-  background: rgb(255 255 255 / 0.05);
-  padding: 0.35rem 0.875rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: #e2e8f0;
+  border: 1px solid var(--line-dark-strong);
+  background: rgb(255 255 255 / 0.04);
+  padding: 0.3rem 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  color: #d1d5db;
 }
 
 .pb-pill-light {
-  border-color: var(--anagum-line);
-  background: var(--anagum-canvas);
-  color: var(--anagum-ink);
+  border-color: var(--line-light);
+  background: #ffffff;
+  color: var(--ink-secondary);
 }
 
-/* ---- ProBlocks flat segmented card ---- */
+/* ---- Linear / Vercel 1px hairline cards & architectural grids ---- */
 .pb-card {
-  background: var(--anagum-surface);
-  border: 1px solid var(--anagum-line);
-  border-radius: 0.875rem;
+  background: #ffffff;
+  border: 1px solid var(--line-light);
+  border-radius: 0.75rem;
   transition: border-color 0.16s ease;
 }
 
 .pb-card:hover {
-  border-color: var(--anagum-line-strong);
+  border-color: var(--line-light-strong);
 }
 
 .pb-card-dark {
-  background: rgb(255 255 255 / 0.035);
-  border: 1px solid rgb(148 163 184 / 0.18);
-  border-radius: 0.875rem;
-}
-
-/* ---- ProBlocks logo / stack strip ---- */
-.pb-logo-chip {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  border: 1px solid var(--anagum-line);
-  background: var(--anagum-surface);
-  border-radius: 0.625rem;
-  padding: 0.625rem 0.875rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  color: var(--anagum-muted);
-  white-space: nowrap;
-}
-
-/* ---- ProBlocks comparison table ---- */
-.pb-compare-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.9375rem;
-}
-
-.pb-compare-table th {
-  text-align: left;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--anagum-faint);
-  padding: 0.875rem 1.25rem;
-  border-bottom: 1px solid var(--anagum-line);
-  background: var(--anagum-canvas);
-}
-
-.pb-compare-table td {
-  padding: 1rem 1.25rem;
-  border-bottom: 1px solid var(--anagum-line);
-  vertical-align: top;
-  line-height: 1.55;
-}
-
-.pb-compare-table tbody tr:last-child td {
-  border-bottom: 0;
-}
-
-/* ---- ProBlocks timeline ---- */
-.pb-timeline-num {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 9999px;
-  border: 1px solid var(--anagum-line-strong);
-  background: var(--anagum-surface);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: var(--anagum-navy);
-  flex-shrink: 0;
-}
-
-/* ---- ProBlocks native details/summary FAQ ---- */
-.pb-faq-item {
-  border: 1px solid var(--anagum-line);
+  background: var(--bg-obsidian-elevated);
+  border: 1px solid var(--line-dark);
   border-radius: 0.75rem;
-  background: var(--anagum-surface);
+  transition: border-color 0.16s ease;
+}
+
+.pb-card-dark:hover {
+  border-color: var(--line-dark-strong);
+}
+
+/* Vercel-style 1px joined grid frame (zero double borders, clean hairline cells) */
+.arch-grid {
+  border: 1px solid var(--line-light);
+  border-radius: 0.75rem;
   overflow: hidden;
-  transition: border-color 0.15s ease;
+  background: var(--line-light);
+  display: grid;
+  gap: 1px;
 }
 
-.pb-faq-item[open] {
-  border-color: var(--anagum-line-strong);
+.arch-cell {
+  background: #ffffff;
+  padding: 2rem;
 }
 
-.pb-faq-item summary {
-  cursor: pointer;
-  list-style: none;
+.arch-grid-dark {
+  border: 1px solid var(--line-dark);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  background: var(--line-dark);
+  display: grid;
+  gap: 1px;
+}
+
+.arch-cell-dark {
+  background: var(--bg-obsidian-elevated);
+  padding: 2rem;
+}
+
+/* ---- Linear Cropped Product Vignette (THE EYE UI slice) ---- */
+.vignette {
+  background: var(--bg-obsidian-elevated);
+  border: 1px solid var(--line-dark-strong);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 32px 64px -32px rgb(0 0 0 / 0.85);
+}
+
+.vignette-light {
+  background: #ffffff;
+  border: 1px solid var(--line-light);
+  border-radius: 0.75rem;
+  overflow: hidden;
+  box-shadow: 0 20px 44px -32px rgb(9 10 15 / 0.18);
+}
+
+.vignette-bar {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 1.125rem 1.25rem;
-  font-size: 1rem;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--line-dark);
+  background: #0c0e14;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: #9ca3af;
+}
+
+.vignette-light .vignette-bar {
+  border-bottom-color: var(--line-light);
+  background: #fafafa;
+  color: #6b7280;
+}
+
+.vignette-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  border-radius: 0.375rem;
+  border: 1px solid var(--line-dark-strong);
+  background: rgb(255 255 255 / 0.04);
+  padding: 0.15rem 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  color: #e5e7eb;
+}
+
+.vignette-cite {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 0.25rem;
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fde68a;
+  padding: 0.05rem 0.375rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
   font-weight: 600;
-  color: var(--anagum-ink);
+  vertical-align: baseline;
 }
 
-.pb-faq-item summary::-webkit-details-marker {
-  display: none;
-}
-
-.pb-faq-chevron {
-  width: 1.125rem;
-  height: 1.125rem;
-  color: var(--anagum-faint);
-  flex-shrink: 0;
-  transition: transform 0.18s ease;
-}
-
-.pb-faq-item[open] .pb-faq-chevron {
-  transform: rotate(180deg);
-  color: var(--anagum-navy);
-}
-
-.pb-faq-body {
-  padding: 0 1.25rem 1.25rem;
-  font-size: 0.9375rem;
-  line-height: 1.65;
-  color: var(--anagum-muted);
-}
-
-/* ---- Agent trace panel ---- */
+/* ---- Agent Trace elements (compatible with site.js stepped reveal) ---- */
 .trace {
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   line-height: 1.6;
-  background: #040a18;
-  border: 1px solid rgb(148 197 255 / 0.22);
+  background: var(--bg-obsidian-elevated);
+  border: 1px solid var(--line-dark-strong);
   border-radius: 0.75rem;
-  box-shadow: 0 24px 60px -28px rgb(0 0 0 / 0.72);
   overflow: hidden;
 }
 
@@ -308,26 +306,25 @@ body {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.65rem 0.95rem;
-  border-bottom: 1px solid rgb(148 197 255 / 0.14);
-  color: #94a3b8;
-  font-size: 0.75rem;
-  letter-spacing: 0.02em;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--line-dark);
+  color: #9ca3af;
+  font-size: 0.72rem;
 }
 
 .trace-dot {
-  width: 0.55rem;
-  height: 0.55rem;
+  width: 0.5rem;
+  height: 0.5rem;
   border-radius: 9999px;
-  background: rgb(148 163 184 / 0.28);
+  background: rgb(255 255 255 / 0.18);
 }
 
 .trace-dot.live {
-  background: var(--anagum-signal);
+  background: #34d399;
 }
 
 .trace-body {
-  padding: 1.125rem 1.25rem 1.25rem;
+  padding: 1.25rem;
   display: grid;
   gap: 0.75rem;
 }
@@ -340,30 +337,32 @@ body {
 }
 
 .trace-agent {
-  color: var(--anagum-signal);
+  color: #38bdf8;
+  font-weight: 500;
   white-space: nowrap;
 }
 
 .trace-text {
-  color: #e2e8f0;
+  color: #e5e7eb;
 }
 
 .trace-text .src {
-  color: var(--anagum-abyss);
-  background: #bae6fd;
+  display: inline-block;
+  color: #bae6fd;
+  background: rgb(56 189 248 / 0.12);
+  border: 1px solid rgb(56 189 248 / 0.25);
   border-radius: 0.25rem;
   padding: 0.05rem 0.4rem;
-  margin-left: 0.4rem;
+  margin-left: 0.45rem;
   font-size: 0.6875rem;
-  font-weight: 600;
   white-space: nowrap;
 }
 
 .trace-verdict {
-  margin-top: 0.375rem;
-  border-top: 1px dashed rgb(148 197 255 / 0.22);
-  padding-top: 0.75rem;
-  color: #94a3b8;
+  margin-top: 0.25rem;
+  border-top: 1px solid var(--line-dark);
+  padding-top: 0.875rem;
+  color: #9ca3af;
 }
 
 .trace-verdict strong {
@@ -373,11 +372,11 @@ body {
 
 .trace-caret {
   display: inline-block;
-  width: 0.5em;
-  height: 1.05em;
+  width: 0.45em;
+  height: 1em;
   margin-left: 0.25rem;
   vertical-align: -0.15em;
-  background: var(--anagum-signal);
+  background: #38bdf8;
   animation: trace-blink 1.1s steps(2, start) infinite;
 }
 
@@ -387,13 +386,140 @@ body {
   }
 }
 
-/* ---- Framed editorial photography ---- */
+/* ---- Comparison table ---- */
+.pb-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.pb-compare-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-tertiary);
+  padding: 1rem 1.5rem;
+  border-bottom: 1px solid var(--line-light);
+  background: var(--bg-tinted);
+}
+
+.pb-compare-table td {
+  padding: 1.125rem 1.5rem;
+  border-bottom: 1px solid var(--line-light);
+  vertical-align: top;
+  line-height: 1.6;
+}
+
+.pb-compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ---- Editorial solution rows ---- */
+.solution-row {
+  display: grid;
+  gap: 0.75rem;
+  padding: 1.75rem 0;
+  border-top: 1px solid var(--line-light);
+}
+
+@media (min-width: 768px) {
+  .solution-row {
+    grid-template-columns: 11rem 1fr auto;
+    gap: 2rem;
+    align-items: baseline;
+  }
+}
+
+.solution-row:last-child {
+  border-bottom: 1px solid var(--line-light);
+}
+
+.solution-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-tertiary);
+}
+
+/* ---- Timeline badge ---- */
+.pb-timeline-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+  border: 1px solid var(--line-light-strong);
+  background: #fafafa;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+  flex-shrink: 0;
+}
+
+/* ---- Native FAQ accordion ---- */
+.pb-faq-item {
+  border: 1px solid var(--line-light);
+  border-radius: 0.625rem;
+  background: #ffffff;
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.pb-faq-item[open] {
+  border-color: var(--line-light-strong);
+}
+
+.pb-faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.25rem 1.5rem;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.pb-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.pb-faq-chevron {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--ink-tertiary);
+  flex-shrink: 0;
+  transition: transform 0.18s ease;
+}
+
+.pb-faq-item[open] .pb-faq-chevron {
+  transform: rotate(180deg);
+  color: var(--ink-primary);
+}
+
+.pb-faq-body {
+  padding: 0 1.5rem 1.35rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+/* ---- Framed media (strictly scoped) ---- */
 .framed {
   position: relative;
   overflow: hidden;
-  border-radius: 0.875rem;
-  border: 1px solid rgb(148 197 255 / 0.18);
-  background: #0a1730;
+  border-radius: 0.75rem;
+  border: 1px solid var(--line-dark-strong);
+  background: var(--bg-obsidian-elevated);
 }
 
 .framed img {
@@ -404,61 +530,20 @@ body {
 }
 
 .framed-light {
-  border: 1px solid var(--anagum-line);
-  background: var(--anagum-canvas);
+  border: 1px solid var(--line-light);
+  background: var(--bg-tinted);
 }
 
-/* ---- Editorial solution rows ---- */
-.solution-row {
-  display: grid;
-  gap: 0.75rem;
-  padding: 1.5rem 0;
-  border-top: 1px solid var(--anagum-line);
-}
-
-@media (min-width: 768px) {
-  .solution-row {
-    grid-template-columns: 11rem 1fr auto;
-    gap: 1.5rem;
-    align-items: baseline;
-  }
-}
-
-.solution-row:last-child {
-  border-bottom: 1px solid var(--anagum-line);
-}
-
-.solution-kicker {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--anagum-signal-deep);
-}
-
-/* Stat numerals stay tabular so counters and prices align cleanly. */
-.stat-number {
-  font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum";
-}
-
-/* Subtle magnetic pull on primary CTAs (pointer-fine only). */
-[data-magnet] {
-  transition: transform 0.22s ease-out;
-  will-change: transform;
-}
-
-/* Clean form inputs aligned to ProBlocks form grammar. */
+/* ---- Crisp form controls ---- */
 .pb-input,
 .pb-select,
 .pb-textarea {
   width: 100%;
-  border: 1px solid var(--anagum-line-strong);
+  border: 1px solid var(--line-light-strong);
   border-radius: 0.5rem;
-  background: var(--anagum-surface);
-  color: var(--anagum-ink);
-  padding: 0.625rem 0.875rem;
+  background: #ffffff;
+  color: var(--ink-primary);
+  padding: 0.65rem 0.9rem;
   font-size: 0.9375rem;
   line-height: 1.5;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
@@ -468,8 +553,18 @@ body {
 .pb-select:focus,
 .pb-textarea:focus {
   outline: none;
-  border-color: var(--anagum-navy);
-  box-shadow: 0 0 0 3px rgb(10 23 48 / 0.1);
+  border-color: #090a0f;
+  box-shadow: 0 0 0 3px rgb(9 10 15 / 0.08);
+}
+
+.stat-number {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+[data-magnet] {
+  transition: transform 0.22s ease-out;
+  will-change: transform;
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -479,15 +574,10 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .trace-caret {
-    animation: none;
-  }
-
-  [data-magnet] {
-    transition: none;
-  }
-
+  .trace-caret,
+  [data-magnet],
   .pb-faq-chevron {
+    animation: none;
     transition: none;
   }
 }
