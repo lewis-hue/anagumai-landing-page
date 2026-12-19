@@ -68,19 +68,26 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations" aria-current="page">Workflow Automations</a></li>
               </ul>
@@ -93,16 +100,16 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
-          <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
+          <li><details><summary class="text-slate-950 font-semibold">Services</summary>
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations" aria-current="page">Workflow Automations</a></li>
             </ul>
@@ -114,38 +121,41 @@
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
     <section class="band-dark" data-hero>
-      <div class="max-w-6xl mx-auto px-6 py-12 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6 py-14 lg:py-20">
         <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <li><a class="underline decoration-slate-500/50 underline-offset-4 hover:text-slate-200" href="/">Home</a></li>
+          <ol class="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
+            <li><a class="hover:text-slate-200" href="/">Home</a></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" class="text-slate-200">AI Workflow Automations</li>
           </ol>
         </nav>
-        <div class="grid gap-10 lg:grid-cols-2 lg:items-center pt-8">
-          <div data-hero-copy>
-            <h1 class="text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">AI workflow automations that clear the busywork.</h1>
-            <p class="pt-5 text-lg text-slate-300 max-w-xl">Triage queues, hand-built reports, copy-paste between tools that never agree. Anagum AI automates the repetitive workflows eating your team's week, with audit trails and human review built in.</p>
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-8">
+          <div class="lg:col-span-7" data-hero-copy>
+            <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">AI workflow automations that clear the busywork.</h1>
+            <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300 max-w-xl">Triage queues, hand-built reports, and copy-paste between tools that never agree. Anagum AI automates repetitive workflows end to end with audit trails and human review built in.</p>
             <div class="flex flex-wrap items-center gap-4 pt-8">
-              <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Automation%20project%20enquiry%20for%20Anagum%20AI">Discuss your workflow</a>
-              <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/contact">Or book a scoping call</a>
+              <a class="btn btn-accent" data-magnet href="/contact#scope">Discuss your workflow</a>
+              <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="/ai-agents">See verifiable agents</a>
             </div>
           </div>
-          <div class="trace" data-trace role="img" aria-label="Illustrated automation run: the watcher scans the support queue overnight, the reconciler matches 31 tickets to known issues, the reporter drafts the morning brief with four cited sources, ready for human sign-off.">
-            <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · nightly-queue</span></div>
-            <div class="trace-body" aria-hidden="true">
-              <div class="trace-step"><span class="trace-agent">watcher</span><span class="trace-text">Scanned 148 tickets overnight<span class="src">queue</span></span></div>
-              <div class="trace-step"><span class="trace-agent">reconciler</span><span class="trace-text">Matched 31 to known issues<span class="src">runbook R-7</span></span></div>
-              <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Drafted the morning brief<span class="src">4 sources</span></span></div>
-              <p class="trace-verdict"><strong>Verified brief.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+          <div class="lg:col-span-5">
+            <div class="trace" data-trace role="img" aria-label="Illustrated automation run: the watcher scans the support queue overnight, the reconciler matches 31 tickets to known issues, the reporter drafts the morning brief with four cited sources, ready for human sign-off.">
+              <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · nightly-queue</span></div>
+              <div class="trace-body" aria-hidden="true">
+                <div class="trace-step"><span class="trace-agent">watcher</span><span class="trace-text">Scanned 148 tickets overnight<span class="src">queue</span></span></div>
+                <div class="trace-step"><span class="trace-agent">reconciler</span><span class="trace-text">Matched 31 to known issues<span class="src">runbook R-7</span></span></div>
+                <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Drafted the morning brief<span class="src">4 sources</span></span></div>
+                <p class="trace-verdict"><strong>Verified brief.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+              </div>
             </div>
           </div>
         </div>
@@ -153,62 +163,68 @@
     </section>
 
     <section>
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">What we automate</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Four automation patterns cover most of the busywork we see. Each ships as a production system, not a brittle script.</p>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Automation patterns</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">What we automate</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Four resilient backend patterns cover most manual busywork. Every pipeline ships with retries, schema validation, and clear logs.</p>
         </div>
-        <div class="pt-6" data-reveal>
-          <article class="solution-row">
-            <p class="solution-kicker">Pipelines</p>
+        <div class="grid gap-6 md:grid-cols-2 pt-10" data-reveal>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-5">
             <div>
-              <h3 class="text-xl font-bold">Document and data pipelines</h3>
-              <p class="pt-1 text-base-content/70">Intake documents, extract the facts that matter, validate them and route them, with the source always one click away.</p>
+              <p class="solution-kicker">01 · Pipelines</p>
+              <h3 class="pt-2 text-lg font-bold text-slate-900">Document and data pipelines</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Intake PDFs, forms, and spreadsheets, extract validated fields, and route records with the original source always attached.</p>
             </div>
-            <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/ai-agents">Add grounded agents</a></p>
+            <a class="text-sm font-semibold text-secondary hover:underline" href="/ai-agents">Add grounded agents &rarr;</a>
           </article>
-          <article class="solution-row">
-            <p class="solution-kicker">CRM</p>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-5">
             <div>
-              <h3 class="text-xl font-bold">CRM and sales enrichment</h3>
-              <p class="pt-1 text-base-content/70">Keep records complete and current automatically: enrichment, dedupe, follow-up drafting and handoffs that never drop.</p>
+              <p class="solution-kicker">02 · CRM</p>
+              <h3 class="pt-2 text-lg font-bold text-slate-900">CRM and sales enrichment</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Keep accounts complete and deduplicated automatically with scheduled enrichment, follow-up drafting, and clean handoffs.</p>
             </div>
-            <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/contact">Scope your CRM</a></p>
+            <a class="text-sm font-semibold text-secondary hover:underline" href="/contact#scope">Scope your CRM &rarr;</a>
           </article>
-          <article class="solution-row">
-            <p class="solution-kicker">Reporting</p>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-5">
             <div>
-              <h3 class="text-xl font-bold">Reporting automation</h3>
-              <p class="pt-1 text-base-content/70">One version of the numbers, generated on schedule from live systems, reviewed by a human before anything goes out.</p>
+              <p class="solution-kicker">03 · Reporting</p>
+              <h3 class="pt-2 text-lg font-bold text-slate-900">Reporting automation</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">One verified version of the numbers generated on schedule from live databases and reviewed by a human before dispatch.</p>
             </div>
-            <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/contact">Fix your reporting</a></p>
+            <a class="text-sm font-semibold text-secondary hover:underline" href="/contact#scope">Fix your reporting &rarr;</a>
           </article>
-          <article class="solution-row">
-            <p class="solution-kicker">Agents</p>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-5">
             <div>
-              <h3 class="text-xl font-bold">Scheduled AI agents</h3>
-              <p class="pt-1 text-base-content/70">Agents that watch queues, inboxes and data feeds around the clock, act within guardrails, and escalate the rest.</p>
+              <p class="solution-kicker">04 · Scheduled Agents</p>
+              <h3 class="pt-2 text-lg font-bold text-slate-900">Scheduled AI agents</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Agents that monitor queues, inboxes, and external feeds around the clock, act within guardrails, and escalate exceptions.</p>
             </div>
-            <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/ai-agents">How agents stay reliable</a></p>
+            <a class="text-sm font-semibold text-secondary hover:underline" href="/ai-agents">How agents stay reliable &rarr;</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="bg-base-200">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="max-w-3xl" data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Run safely in production</h2>
-          <p class="pt-4 text-lg text-base-content/70">Automation without oversight is a liability. Every workflow we ship is resilient backend engineering: webhooks, idempotent background task queues, retry and dead-letter handling, CRM and ERP API integrations, structured schema validation, and runbook documentation. Each run can explain what it did, stays inside scoped data boundaries, and pauses for human review on consequential decisions.</p>
-          <p class="pt-3 text-base-content/70">Automations feed directly into <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/services/web-mobile">custom web dashboards and mobile apps</a>, so the work surfaces where your team already operates.</p>
-          <div class="flex flex-wrap gap-2 pt-6">
-            <span class="badge badge-outline badge-lg">Audit trails on every run</span>
-            <span class="badge badge-outline badge-lg">Human-review checkpoints</span>
-            <span class="badge badge-outline badge-lg">Scoped data access</span>
-            <span class="badge badge-outline badge-lg">Failure alerts and retries</span>
+    <section class="band-tinted">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="grid gap-10 lg:grid-cols-12 items-center" data-reveal>
+          <div class="lg:col-span-6">
+            <p class="pb-eyebrow">Production reliability</p>
+            <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Run safely in production</h2>
+            <p class="pt-4 text-base leading-relaxed text-slate-600">Automation without oversight is a liability. Every workflow we ship is resilient backend engineering: webhooks, idempotent queues, dead-letter recovery, CRM/ERP API integrations, structured schema validation, and runbook documentation.</p>
+            <p class="pt-3 text-sm leading-relaxed text-slate-600">Automations feed directly into <a class="font-semibold text-secondary underline underline-offset-4" href="/services/web-mobile">custom web dashboards and mobile apps</a> so work surfaces where your team already operates.</p>
+            <div class="flex flex-wrap gap-2 pt-6">
+              <span class="pb-pill pb-pill-light">Audit trails on every run</span>
+              <span class="pb-pill pb-pill-light">Human-review checkpoints</span>
+              <span class="pb-pill pb-pill-light">Scoped data access</span>
+              <span class="pb-pill pb-pill-light">Failure alerts &amp; retries</span>
+            </div>
           </div>
-          <div class="pt-7">
-            <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/ai-agents">See how our AI agents stay trustworthy</a>
+          <div class="lg:col-span-6">
+            <div class="framed framed-light">
+              <img src="/images/studio-engineering.jpg" alt="Engineers inspecting automated pipeline telemetry and backend code" width="1280" height="720" loading="lazy" class="aspect-[16/10] object-cover">
+            </div>
           </div>
         </div>
       </div>
@@ -216,57 +232,59 @@
 
     <section class="band-dark">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="max-w-2xl" data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight text-white">Start with one workflow</h2>
-          <p class="pt-4 text-lg text-slate-300">Pick the single most painful manual process. We scope it, automate it, and prove the pattern, then roll it out wider.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/contact">All contact options</a>
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-center" data-reveal>
+          <div class="lg:col-span-8">
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-white">Start with one workflow</h2>
+            <p class="pt-3 text-base sm:text-lg text-slate-300 max-w-2xl">Pick the single most painful manual process. We scope it, automate it, prove the reliability bar, then roll it out wider.</p>
+          </div>
+          <div class="lg:col-span-4 flex flex-wrap gap-3 lg:justify-end">
+            <a class="btn btn-accent" data-magnet href="/contact#scope">Book a scoping call</a>
+            <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="/contact">All contact options</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>

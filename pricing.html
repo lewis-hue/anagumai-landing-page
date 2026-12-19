@@ -85,19 +85,26 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations">Workflow Automations</a></li>
               </ul>
@@ -110,16 +117,16 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
           <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations">Workflow Automations</a></li>
             </ul>
@@ -127,12 +134,13 @@
           <li><a href="/products">Products</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/careers">Careers</a></li>
-          <li><a href="/pricing" aria-current="page">Pricing</a></li>
+          <li><a href="/pricing" aria-current="page" class="text-slate-950 font-semibold">Pricing</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
@@ -140,296 +148,330 @@
   <main id="main">
     <section class="band-dark" id="top" data-hero>
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
-        <div class="max-w-2xl" data-hero-copy>
-          <p class="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-1.5 text-sm font-semibold text-cyan-200">
+        <div class="max-w-3xl" data-hero-copy>
+          <p class="pb-pill">
             <span class="inline-block h-2 w-2 rounded-full bg-cyan-300" aria-hidden="true"></span>
-            Transparent starting prices
+            Transparent starting prices · USD quotes in 48 hours
           </p>
-          <h1 class="pt-6 text-3xl lg:text-5xl font-extrabold tracking-tight leading-tight text-balance text-white">Pricing that follows your scope.</h1>
-          <p class="pt-5 text-lg text-slate-300 max-w-xl">Every engagement starts from clear baseline anchors, aligned to 2026 industry benchmarks, and ends in a locked quote shaped around your exact scope. No hourly meters running in the dark.</p>
+          <h1 class="pt-6 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight text-balance text-white">Pricing that follows your scope.</h1>
+          <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300 max-w-2xl">Every engagement starts from clear baseline anchors and ends in a locked written quote shaped around your exact requirements. No hourly meters running in the dark.</p>
           <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Fixed%20quote%20request%20for%20Anagum%20AI">Get a fixed quote</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="https://app.anagumai.com" rel="noopener">See our work live</a>
+            <a class="btn btn-accent" data-magnet href="/contact#scope">Get a fixed quote</a>
+            <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="https://app.anagumai.com" rel="noopener">Try THE EYE live</a>
           </div>
-          <p class="pt-6 text-sm text-slate-400">Fixed quotes within 48 hours. Prices in USD. Clients in every timezone.</p>
         </div>
       </div>
     </section>
 
     <section id="how">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">How pricing works</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Three steps from first call to locked price.</p>
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Quoting process</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Three steps from first call to locked price</h2>
         </div>
-        <div class="grid gap-6 md:grid-cols-3 pt-10">
-          <article class="card bg-base-100 border border-base-300" data-reveal>
-            <div class="card-body">
-              <p class="text-sm font-bold text-secondary">Step 1</p>
-              <h3 class="card-title">Scoping call</h3>
-              <p class="text-base-content/70">Twenty minutes with an engineer. You leave with a roadmap and an honest verdict, including when we are not the right fit.</p>
-            </div>
+        <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
+          <article class="pb-card p-6">
+            <span class="pb-timeline-num">01</span>
+            <h3 class="pt-4 text-lg font-bold text-slate-900">Scoping call</h3>
+            <p class="pt-2 text-sm leading-relaxed text-slate-600">Twenty minutes with an engineer. Leave with a roadmap and an honest verdict, including when we are not the right fit.</p>
           </article>
-          <article class="card bg-base-100 border border-base-300" data-reveal>
-            <div class="card-body">
-              <p class="text-sm font-bold text-secondary">Step 2</p>
-              <h3 class="card-title">Fixed written quote</h3>
-              <p class="text-base-content/70">Within two days: one fixed total, a timeline, milestones, and a written exclusions list. The price reflects what you asked to build.</p>
-            </div>
+          <article class="pb-card p-6">
+            <span class="pb-timeline-num">02</span>
+            <h3 class="pt-4 text-lg font-bold text-slate-900">Fixed written quote</h3>
+            <p class="pt-2 text-sm leading-relaxed text-slate-600">Within 48 hours: one fixed USD total, timeline, milestones, and an explicit exclusions list.</p>
           </article>
-          <article class="card bg-base-100 border border-base-300" data-reveal>
-            <div class="card-body">
-              <p class="text-sm font-bold text-secondary">Step 3</p>
-              <h3 class="card-title">Locked price</h3>
-              <p class="text-base-content/70">Milestone billing against working software with weekly staged previews. The total only moves when you approve a scope change.</p>
-            </div>
+          <article class="pb-card p-6">
+            <span class="pb-timeline-num">03</span>
+            <h3 class="pt-4 text-lg font-bold text-slate-900">Locked price</h3>
+            <p class="pt-2 text-sm leading-relaxed text-slate-600">Milestone billing against working software in weekly staging. Totals move only when you approve a scope change.</p>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="packages" class="bg-base-200/50">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Service packages</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Typical starting points, confirmed on a scoping call.</p>
+    <section id="packages" class="band-tinted">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Service packages</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Baseline starting points</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Confirmed in writing after scoping. Care plans available from $250 per month.</p>
         </div>
-        <div class="grid gap-6 md:grid-cols-3 pt-10 items-stretch">
-          <article class="card bg-base-100 border-2 border-base-300" data-reveal>
-            <div class="card-body">
-              <p class="min-h-6" aria-hidden="true"></p>
-              <h3 class="card-title pt-2">Launch</h3>
-              <p class="text-base-content/70">For a first professional presence on the web.</p>
-              <p class="pt-4"><span class="text-sm text-base-content/70">From</span> <span class="text-3xl font-extrabold">$2,500</span> <span class="text-sm text-base-content/70">one time</span></p>
-              <ul class="pt-4 space-y-2 text-base-content/70">
+        <div class="grid gap-6 lg:grid-cols-3 pt-10 items-stretch" data-reveal>
+          <article class="pb-card p-7 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Launch</p>
+              <h3 class="pt-2 text-xl font-bold text-slate-900">Web presence</h3>
+              <p class="pt-1 text-sm text-slate-600">For a fast, credible first launch on the web.</p>
+              <p class="pt-6 pb-6 border-b border-slate-200">
+                <span class="text-xs text-slate-500">From</span>
+                <span class="block text-3xl font-extrabold text-slate-900 stat-number pt-1">$2,500 <span class="text-sm font-normal text-slate-500">one time</span></span>
+              </p>
+              <ul class="pt-6 space-y-2.5 text-sm text-slate-700">
                 <li>Marketing site up to 8 pages</li>
-                <li>Copy polish and basic SEO</li>
-                <li>Contact and analytics wiring</li>
-                <li>Two revision rounds</li>
-                <li>30 days of launch support</li>
+                <li>Copy polish and technical SEO</li>
+                <li>Contact, routing, and analytics setup</li>
+                <li>Two structured revision rounds</li>
+                <li>30 days of post-launch support</li>
               </ul>
-              <div class="card-actions pt-6">
-                <a class="btn btn-outline w-full" href="mailto:sales@anagumai.com?subject=Launch%20package%20quote%20request">Get a Launch quote</a>
-              </div>
+            </div>
+            <div class="pt-8">
+              <a class="btn btn-outline border-slate-300 w-full" href="mailto:sales@anagumai.com?subject=Launch%20package%20quote%20request">Get a Launch quote</a>
             </div>
           </article>
-          <article class="card bg-base-100 border-2 border-secondary" data-reveal>
-            <div class="card-body">
-              <p><span class="inline-flex items-center rounded-full bg-secondary px-3 py-1 text-xs font-bold text-secondary-content">Most popular</span></p>
-              <h3 class="card-title pt-2">Build</h3>
-              <p class="text-base-content/70">For products that run your business.</p>
-              <p class="pt-4 text-balance"><span class="text-sm text-base-content/70">From</span> <span class="text-3xl font-extrabold">$12,000</span> <span class="text-sm text-base-content/70">web ·</span> <span class="text-3xl font-extrabold">$18,000</span> <span class="text-sm text-base-content/70">mobile, fixed quote</span></p>
-              <ul class="pt-4 space-y-2 text-base-content/70">
-                <li>Custom web platform or mobile app</li>
-                <li>Auth, roles, and admin tooling</li>
-                <li>Third-party integrations</li>
-                <li>Staged previews and QA</li>
-                <li>90 days of warranty fixes</li>
-              </ul>
-              <div class="card-actions pt-6">
-                <a class="btn btn-primary w-full" data-magnet href="mailto:sales@anagumai.com?subject=Build%20package%20quote%20request">Get a Build quote</a>
+
+          <article class="pb-card border-2 border-primary p-7 flex flex-col justify-between relative">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <p class="text-xs font-mono uppercase tracking-wider text-secondary font-semibold">Build</p>
+                <span class="inline-flex items-center rounded-full bg-primary px-3 py-0.5 text-xs font-semibold text-white">Most popular</span>
               </div>
+              <h3 class="pt-2 text-xl font-bold text-slate-900">Production platform or app</h3>
+              <p class="pt-1 text-sm text-slate-600">For software that runs core business operations.</p>
+              <p class="pt-6 pb-6 border-b border-slate-200">
+                <span class="text-xs text-slate-500">From</span>
+                <span class="block text-3xl font-extrabold text-slate-900 stat-number pt-1">$12,000 <span class="text-sm font-normal text-slate-500">web ·</span> $18,000 <span class="text-sm font-normal text-slate-500">mobile</span></span>
+              </p>
+              <ul class="pt-6 space-y-2.5 text-sm text-slate-700">
+                <li>Custom web platform or iOS/Android app</li>
+                <li>Auth, role-based access, and admin tooling</li>
+                <li>Third-party API and payment integrations</li>
+                <li>Weekly staged previews and automated QA</li>
+                <li>90 days of warranty fixes included</li>
+              </ul>
+            </div>
+            <div class="pt-8">
+              <a class="btn btn-primary w-full" data-magnet href="mailto:sales@anagumai.com?subject=Build%20package%20quote%20request">Get a Build quote</a>
             </div>
           </article>
-          <article class="card bg-base-100 border-2 border-base-300" data-reveal>
-            <div class="card-body">
-              <p class="min-h-6" aria-hidden="true"></p>
-              <h3 class="card-title pt-2">Scale</h3>
-              <p class="text-base-content/70">For teams that ship continuously.</p>
-              <p class="pt-4"><span class="text-3xl font-extrabold">Custom</span> <span class="text-sm text-base-content/70">monthly</span></p>
-              <ul class="pt-4 space-y-2 text-base-content/70">
-                <li>Dedicated product pod</li>
-                <li>AI systems and automations roadmaps</li>
-                <li>Monthly releases, quarterly reviews</li>
-                <li>Uptime SLA and priority support</li>
-                <li>Pause or resize monthly</li>
+
+          <article class="pb-card p-7 flex flex-col justify-between">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Scale</p>
+              <h3 class="pt-2 text-xl font-bold text-slate-900">Dedicated engineering pod</h3>
+              <p class="pt-1 text-sm text-slate-600">For teams shipping continuously across web, mobile, and AI.</p>
+              <p class="pt-6 pb-6 border-b border-slate-200">
+                <span class="text-xs text-slate-500">Engagement</span>
+                <span class="block text-3xl font-extrabold text-slate-900 pt-1">Custom <span class="text-sm font-normal text-slate-500">/ month</span></span>
+              </p>
+              <ul class="pt-6 space-y-2.5 text-sm text-slate-700">
+                <li>Dedicated senior full-stack and AI engineers</li>
+                <li>Verifiable AI systems and automation roadmaps</li>
+                <li>Weekly releases and quarterly architecture reviews</li>
+                <li>Uptime SLA and priority incident response</li>
+                <li>Pause or resize monthly without lock-in</li>
               </ul>
-              <div class="card-actions pt-6">
-                <a class="btn btn-outline w-full" href="mailto:sales@anagumai.com?subject=Scale%20plan%20quote%20request">Talk to us</a>
-              </div>
+            </div>
+            <div class="pt-8">
+              <a class="btn btn-outline border-slate-300 w-full" href="mailto:sales@anagumai.com?subject=Scale%20plan%20quote%20request">Talk to us</a>
             </div>
           </article>
         </div>
-        <p class="pt-8 text-base-content/70" data-reveal>Care plans from $250 per month. Every package is confirmed in writing before work starts.</p>
+
+        <!-- ProBlocks Package Comparison -->
+        <div class="mt-10 pb-card overflow-x-auto" data-reveal>
+          <table class="pb-compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Included</th>
+                <th scope="col">Launch</th>
+                <th scope="col">Build</th>
+                <th scope="col">Scale</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold text-slate-900">Billing model</td>
+                <td class="text-slate-600">Fixed written quote</td>
+                <td class="text-slate-900 font-medium">Fixed milestone quote</td>
+                <td class="text-slate-600">Monthly retainer</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Source code &amp; IP</td>
+                <td class="text-slate-600">100% client owned</td>
+                <td class="text-slate-900 font-medium">100% client owned</td>
+                <td class="text-slate-600">100% client owned</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Staging previews</td>
+                <td class="text-slate-600">Pre-launch staging</td>
+                <td class="text-slate-900 font-medium">Weekly live staging</td>
+                <td class="text-slate-600">Continuous CI/CD</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Post-launch care</td>
+                <td class="text-slate-600">30 days included</td>
+                <td class="text-slate-900 font-medium">90-day warranty</td>
+                <td class="text-slate-600">Priority SLA</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
     </section>
 
     <section id="factors">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">What moves the price</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Six factors decide most quotes. Your quote lists each one, so you can trade scope against budget with open eyes.</p>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Cost drivers</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">What moves the price</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Six drivers decide most quotes. We itemize each one so you can trade scope against budget transparently.</p>
         </div>
-        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 pt-10">
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Features and user roles</h3>
-            <p class="pt-1 text-base-content/70">More workflows, permissions, and approval steps mean more engineering and testing.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Platforms</h3>
-            <p class="pt-1 text-base-content/70">Web only, iOS and Android, or all three. Each platform adds build, store, and QA work.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Design depth</h3>
-            <p class="pt-1 text-base-content/70">Clean standard UI costs less than bespoke design systems, motion, and illustration.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Data and AI</h3>
-            <p class="pt-1 text-base-content/70">Integrations, document pipelines, and verified AI features scale with source count and accuracy bars.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Compliance and security</h3>
-            <p class="pt-1 text-base-content/70">Audit trails, data residency, and regulated-industry reviews add verification effort.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Timeline</h3>
-            <p class="pt-1 text-base-content/70">Standard delivery paces design, build, and QA. Rush timelines need a larger parallel team.</p>
-          </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 pt-10" data-reveal>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Features and user roles</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">More workflows, permissions, and approval steps require deeper backend and QA coverage.</p></article>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Platforms</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Web only, iOS and Android, or all three. Each platform adds build, store review, and testing scope.</p></article>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Design depth</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Clean component systems ship faster than bespoke interactive motion and custom editorial art.</p></article>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Data and AI</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Integrations, document pipelines, and verified AI scale with source volume and evaluation thresholds.</p></article>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Compliance and security</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Audit trails, strict data residency, and regulated-industry reviews add verification effort.</p></article>
+          <article class="pb-card p-6"><h3 class="text-base font-bold text-slate-900">Timeline</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Standard delivery paces design, build, and QA. Accelerated deadlines require parallel engineers.</p></article>
         </div>
       </div>
     </section>
 
     <section class="band-dark" id="proof">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24 grid gap-12 lg:grid-cols-2 lg:items-center">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Judge us by our own product.</h2>
-          <p class="pt-4 text-lg text-slate-300">THE EYE is our production SaaS, built on the same stack we sell: verifiable AI research, multi-tenant team workspaces, billing, and global cloud delivery. Try it before you commit a dollar.</p>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24 grid gap-12 lg:grid-cols-12 lg:items-center">
+        <div class="lg:col-span-6" data-reveal>
+          <p class="pb-eyebrow">Live proof</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Judge us by our own product.</h2>
+          <p class="pt-4 text-base sm:text-lg leading-relaxed text-slate-300">THE EYE is our production SaaS built on the exact stack we sell: verifiable AI research, multi-tenant team workspaces, billing, and global cloud delivery. Try it before committing a dollar.</p>
           <div class="flex flex-wrap items-center gap-4 pt-8">
             <a class="btn btn-accent" data-magnet href="https://app.anagumai.com" rel="noopener">Try THE EYE live</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/products/the-eye">Read the case file</a>
+            <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="/products/the-eye">Read the case file</a>
           </div>
         </div>
-        <ul class="space-y-4" data-reveal>
-          <li class="rounded-2xl border border-cyan-300/30 bg-cyan-300/10 p-5 text-slate-300"><strong class="text-white">Citation-backed AI drafting.</strong> Every claim traces to a source passage. Verifiable output, not black-box text.</li>
-          <li class="rounded-2xl border border-cyan-300/30 bg-cyan-300/10 p-5 text-slate-300"><strong class="text-white">Team workspaces with approvals.</strong> Roles, review gates, and audit trails for regulated work.</li>
-          <li class="rounded-2xl border border-cyan-300/30 bg-cyan-300/10 p-5 text-slate-300"><strong class="text-white">Real billing, real plans.</strong> Card and mobile money checkout with credit metering that survives disconnects.</li>
-          <li class="rounded-2xl border border-cyan-300/30 bg-cyan-300/10 p-5 text-slate-300"><strong class="text-white">Global delivery.</strong> Served worldwide from managed cloud infrastructure with staged previews.</li>
+        <ul class="lg:col-span-6 grid gap-4" data-reveal>
+          <li class="pb-card-dark p-5 text-sm leading-relaxed text-slate-300"><strong class="text-white block pb-1">Citation-backed AI drafting</strong>Every claim traces to an exact source passage rather than black-box prose.</li>
+          <li class="pb-card-dark p-5 text-sm leading-relaxed text-slate-300"><strong class="text-white block pb-1">Team workspaces with approvals</strong>Roles, review gates, and immutable audit trails for accountable work.</li>
+          <li class="pb-card-dark p-5 text-sm leading-relaxed text-slate-300"><strong class="text-white block pb-1">Real billing and credit metering</strong>Card checkout, trials, and durable metering that survives disconnects.</li>
+          <li class="pb-card-dark p-5 text-sm leading-relaxed text-slate-300"><strong class="text-white block pb-1">Global cloud delivery</strong>Served worldwide on managed Google Cloud infrastructure with staged previews.</li>
         </ul>
       </div>
     </section>
 
-    <section id="global">
+    <section id="global" class="band-tinted">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Built for clients in every timezone</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">We help clients around the globe. Delivery is async-first with guaranteed overlap hours, so distance never slows a build.</p>
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Global delivery</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Built for clients in every timezone</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Async-first execution with guaranteed overlap hours across Africa, Europe, and North America.</p>
         </div>
-        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4 pt-10">
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Overlap hours</h3>
-            <p class="pt-1 text-base-content/70">Standing weekly reviews in your working hours, across Africa, Europe, and the US.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">USD quotes</h3>
-            <p class="pt-1 text-base-content/70">Fixed totals in US dollars with milestone billing. No currency surprises mid-project.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">English-first</h3>
-            <p class="pt-1 text-base-content/70">Written updates, recorded demos, and decisions in clear documents you keep.</p>
-          </div>
-          <div data-reveal>
-            <h3 class="text-lg font-bold">Staged previews</h3>
-            <p class="pt-1 text-base-content/70">Click working software every week. Geography never hides progress.</p>
-          </div>
+        <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4 pt-10" data-reveal>
+          <article class="pb-card p-5"><h3 class="text-base font-bold text-slate-900">Overlap hours</h3><p class="pt-1.5 text-sm text-slate-600">Standing weekly reviews in your working hours across Africa, Europe, and the US.</p></article>
+          <article class="pb-card p-5"><h3 class="text-base font-bold text-slate-900">USD quotes</h3><p class="pt-1.5 text-sm text-slate-600">Fixed totals in US dollars with milestone billing and zero currency surprises.</p></article>
+          <article class="pb-card p-5"><h3 class="text-base font-bold text-slate-900">English-first</h3><p class="pt-1.5 text-sm text-slate-600">Written specs, recorded demos, and clear architecture decisions you keep.</p></article>
+          <article class="pb-card p-5"><h3 class="text-base font-bold text-slate-900">Staged previews</h3><p class="pt-1.5 text-sm text-slate-600">Click live staging builds every week so geography never hides progress.</p></article>
         </div>
       </div>
     </section>
 
     <section id="faq">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="max-w-2xl mx-auto text-center" data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Pricing questions, answered</h2>
-          <p class="pt-3 text-lg text-base-content/70">Still unsure? <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:sales@anagumai.com?subject=Pricing%20question%20for%20Anagum%20AI">Ask us directly</a>.</p>
+      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-24">
+        <div class="text-center" data-reveal>
+          <p class="pb-eyebrow">Questions</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Pricing questions, answered</h2>
+          <p class="pt-3 text-base text-slate-600">Still unsure? <a class="font-semibold text-secondary underline underline-offset-4" href="mailto:sales@anagumai.com?subject=Pricing%20question%20for%20Anagum%20AI">Ask us directly</a>.</p>
         </div>
-        <div class="max-w-3xl mx-auto pt-10 space-y-4">
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" checked="checked" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">Why starting prices instead of a fixed price list?</div>
-            <div class="collapse-content text-base-content/70"><p>Starting prices keep you from overpaying for features you do not need. You see the baseline for your kind of build upfront, then a scoping call turns it into a fixed quote for your exact scope. No hourly meters, no padded estimates.</p></div>
-          </div>
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">How fast do I get a quote?</div>
-            <div class="collapse-content text-base-content/70"><p>Within 48 hours of the scoping call. The quote states the fixed total, the timeline, the milestones, and what is excluded.</p></div>
-          </div>
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">What changes the price most?</div>
-            <div class="collapse-content text-base-content/70"><p>Features and user roles, platforms, third-party integrations, data and AI depth, and the timeline. The quote lists each driver so you can trade scope against budget.</p></div>
-          </div>
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">Do you work in our timezone?</div>
-            <div class="collapse-content text-base-content/70"><p>Yes. We deliver async-first with guaranteed overlap hours, and we already serve clients across Africa, Europe, and the US.</p></div>
-          </div>
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">Fixed price or hourly?</div>
-            <div class="collapse-content text-base-content/70"><p>Fixed written quotes are standard for builds. Monthly plans apply to dedicated teams and care plans. Change requests are quoted separately, never surprise invoices.</p></div>
-          </div>
-          <div class="collapse collapse-arrow border border-base-300 bg-base-100 rounded-box" data-reveal>
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">What does the THE EYE demo prove?</div>
-            <div class="collapse-content text-base-content/70"><p>THE EYE is our own production SaaS, built on the same stack we sell: verifiable AI research, multi-tenant workspaces, billing, and global delivery. <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="https://app.anagumai.com" rel="noopener">Trying it</a> shows our quality bar before you commit.</p></div>
-          </div>
+        <div class="grid gap-3 pt-10" data-reveal>
+          <details class="pb-faq-item" open>
+            <summary>
+              <span>Why starting prices instead of a fixed price list?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Starting prices keep you from overpaying for features you do not need. You see the baseline for your kind of build upfront, then a scoping call turns it into a fixed quote for your exact scope. No hourly meters, no padded estimates.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>How fast do I get a quote?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Within 48 hours of the scoping call. The quote states the fixed total, the timeline, the milestones, and what is excluded.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>What changes the price most?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Features and user roles, platforms, third-party integrations, data and AI depth, and the timeline. The quote lists each driver so you can trade scope against budget.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>Do you work in our timezone?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Yes. We deliver async-first with guaranteed overlap hours, and we already serve clients across Africa, Europe, and the US.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>Fixed price or hourly?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Fixed written quotes are standard for builds. Monthly plans apply to dedicated teams and care plans. Change requests are quoted separately, never surprise invoices.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>What does the THE EYE demo prove?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">THE EYE is our own production SaaS, built on the same stack we sell: verifiable AI research, multi-tenant workspaces, billing, and global delivery. <a class="font-semibold text-secondary underline underline-offset-4" href="https://app.anagumai.com" rel="noopener">Trying it</a> shows our quality bar before you commit.</div>
+          </details>
         </div>
       </div>
     </section>
 
     <section class="band-dark" id="contact">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
-        <div class="max-w-2xl" data-reveal>
-          <h2 class="text-2xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Get your fixed quote.</h2>
-          <p class="pt-4 text-lg text-slate-300">Tell us what you want built. Twenty minutes with an engineer, then a locked quote within 48 hours.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Fixed%20quote%20request%20for%20Anagum%20AI">Get a fixed quote</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/contact">All contact options</a>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-center" data-reveal>
+          <div class="lg:col-span-8">
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-white">Get your fixed written quote.</h2>
+            <p class="pt-3 text-base sm:text-lg text-slate-300 max-w-2xl">Twenty minutes with an engineer, then a locked USD quote within 48 hours.</p>
           </div>
-          <p class="pt-6 text-slate-400">Prefer to evaluate first? <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="https://app.anagumai.com" rel="noopener">Try THE EYE live</a>.</p>
+          <div class="lg:col-span-4 flex flex-wrap gap-3 lg:justify-end">
+            <a class="btn btn-accent" data-magnet href="/contact#scope">Book a scoping call</a>
+            <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="https://app.anagumai.com" rel="noopener">Try THE EYE live</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>
@@ -438,4 +480,3 @@
   <script src="/js/site.js" defer></script>
 </body>
 </html>
-
