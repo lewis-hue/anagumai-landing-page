@@ -80,19 +80,26 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations">Workflow Automations</a></li>
               </ul>
@@ -105,130 +112,141 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
           <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations">Workflow Automations</a></li>
             </ul>
           </details></li>
-          <li><a href="/products" aria-current="page">Products</a></li>
+          <li><a href="/products" aria-current="page" class="text-slate-950 font-semibold">Products</a></li>
           <li><a href="/about">About</a></li>
           <li><a href="/careers">Careers</a></li>
           <li><a href="/pricing">Pricing</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
     <section class="band-dark" data-hero>
-      <div class="max-w-6xl mx-auto px-6 py-12 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6 py-14 lg:py-20">
         <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <li><a class="underline decoration-slate-500/50 underline-offset-4 hover:text-slate-200" href="/">Home</a></li>
+          <ol class="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
+            <li><a class="hover:text-slate-200" href="/">Home</a></li>
             <li aria-hidden="true">/</li>
-            <li><a class="underline decoration-slate-500/50 underline-offset-4 hover:text-slate-200" href="/products">Products</a></li>
+            <li><a class="hover:text-slate-200" href="/products">Products</a></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" class="text-slate-200">THE EYE</li>
           </ol>
         </nav>
-        <div class="max-w-3xl pt-8" data-hero-copy>
-          <div class="flex flex-wrap items-center gap-2">
-            <span class="badge badge-success">Live</span>
-            <span class="badge badge-outline border-slate-500 text-slate-200">Web Platform</span>
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-8">
+          <div class="lg:col-span-6" data-hero-copy>
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="pb-pill"><span class="h-1.5 w-1.5 rounded-full bg-emerald-400" aria-hidden="true"></span> Live in production</span>
+              <span class="pb-pill">Web Platform</span>
+            </div>
+            <h1 class="pt-5 text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">THE EYE: AI research your team can check, not just trust.</h1>
+            <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300">Anagum AI's flagship research worksuite for academic, clinical, policy, and operations teams. Source-linked scans, cited drafting, custom workspace apps, and human approvals in one isolated environment.</p>
+            <div class="flex flex-wrap items-center gap-4 pt-8">
+              <a class="btn btn-accent" data-magnet href="https://app.anagumai.com" rel="noopener">Open THE EYE</a>
+              <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="/products">All products</a>
+            </div>
           </div>
-          <h1 class="pt-4 text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">THE EYE: AI research your team can check, not just trust.</h1>
-          <p class="pt-5 text-lg text-slate-300">Anagum AI's in-house research worksuite: any form of research (academic, medical, finance, policy) with source-linked evidence, cited agents, and human approvals on every consequential step.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="https://app.anagumai.com" rel="noopener">Open THE EYE</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/products">All products</a>
+          <div class="lg:col-span-6">
+            <div class="framed">
+              <img src="/images/studio-product-review.jpg" alt="Team reviewing THE EYE verifiable research outputs and citations" width="1280" height="720" fetchpriority="high" class="aspect-[16/10] object-cover">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <section>
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <p class="solution-kicker">What it does</p>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">One worksuite for verifiable research and operations</h2>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">What it does</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">One worksuite for verifiable research and operations</h2>
         </div>
-        <div class="grid gap-5 md:grid-cols-2 pt-10" data-reveal>
-          <article class="card bg-base-100 border border-base-300"><div class="card-body"><h3 class="card-title text-lg">Source-linked research scans</h3><p class="text-base-content/70">Live web search and deep page crawls with numbered citations and saved evidence assets. Every claim traceable to its source.</p></div></article>
-          <article class="card bg-base-100 border border-base-300"><div class="card-body"><h3 class="card-title text-lg">Cited agents with approvals</h3><p class="text-base-content/70">Multi-step AI agents that pause for human sign-off before sending, publishing, or deleting anything. Nothing ships without review.</p></div></article>
-          <article class="card bg-base-100 border border-base-300"><div class="card-body"><h3 class="card-title text-lg">Team workspaces</h3><p class="text-base-content/70">Rooms with scoped permissions, shared files, calendars, events, routines, and a recording studio with transcription and review.</p></div></article>
-          <article class="card bg-base-100 border border-base-300"><div class="card-body"><h3 class="card-title text-lg">Auditable finance ledger</h3><p class="text-base-content/70">Budgets, postings, and approval queues with admin-only access and a full audit trail on every entry.</p></div></article>
+        <div class="grid gap-6 md:grid-cols-2 pt-10" data-reveal>
+          <article class="pb-card p-6 sm:p-7"><p class="solution-kicker">01 · Scans</p><h3 class="pt-2 text-lg font-bold text-slate-900">Source-linked research scans</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Live web crawls up to 500 pages per scan with numbered citations, evidence matrices, and saved literature assets.</p></article>
+          <article class="pb-card p-6 sm:p-7"><p class="solution-kicker">02 · Agents</p><h3 class="pt-2 text-lg font-bold text-slate-900">Cited agents with approvals</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Multi-step AI agents that draft directly into your documents and pause for human sign-off before external actions.</p></article>
+          <article class="pb-card p-6 sm:p-7"><p class="solution-kicker">03 · Workspaces</p><h3 class="pt-2 text-lg font-bold text-slate-900">Isolated team workspaces</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Organizations with role-based permissions, shared vaults, routines, tasks, and custom workspace apps built on your data spine.</p></article>
+          <article class="pb-card p-6 sm:p-7"><p class="solution-kicker">04 · Governance</p><h3 class="pt-2 text-lg font-bold text-slate-900">Auditable operations &amp; ledger</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Pooled credit metering, approval queues, messaging bridges, and immutable audit trails across every workspace.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="bg-base-200">
+    <section class="band-tinted">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="max-w-3xl" data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Product, support &amp; legal</h2>
-          <ul class="grid gap-2 pt-6 text-lg text-base-content/70">
-            <li>Product: <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="https://app.anagumai.com" rel="noopener">app.anagumai.com</a></li>
-            <li>Support: <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:support@anagumai.com?subject=THE%20EYE%20support%20request">support@anagumai.com</a></li>
-            <li>Privacy: <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/privacy">Privacy Policy</a> (includes THE EYE data handling)</li>
-            <li>Terms: <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/terms">Terms of Service</a></li>
-          </ul>
-          <p class="pt-6 text-base-content/70">Publisher: Anagum AI · <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/about">Company &amp; publisher details</a></p>
+        <div class="pb-card p-6 sm:p-8 grid gap-8 md:grid-cols-2 items-start" data-reveal>
+          <div>
+            <p class="pb-eyebrow">Product details</p>
+            <h2 class="pt-2 text-2xl font-extrabold tracking-tight text-slate-900">Product, support &amp; legal</h2>
+            <p class="pt-2 text-sm text-slate-600">Published and operated by Anagum AI. Full company and publisher details live on our <a class="font-semibold text-secondary hover:underline" href="/about">About page</a>.</p>
+          </div>
+          <dl class="grid gap-3 text-sm">
+            <div class="flex flex-wrap justify-between gap-2 pb-3 border-b border-slate-200"><dt class="text-slate-500">Live application</dt><dd><a class="font-semibold text-secondary hover:underline" href="https://app.anagumai.com" rel="noopener">app.anagumai.com</a></dd></div>
+            <div class="flex flex-wrap justify-between gap-2 pb-3 border-b border-slate-200"><dt class="text-slate-500">Support</dt><dd><a class="font-semibold text-secondary hover:underline" href="mailto:support@anagumai.com?subject=THE%20EYE%20support%20request">support@anagumai.com</a></dd></div>
+            <div class="flex flex-wrap justify-between gap-2 pb-3 border-b border-slate-200"><dt class="text-slate-500">Privacy</dt><dd><a class="font-semibold text-secondary hover:underline" href="/privacy">Privacy Policy</a></dd></div>
+            <div class="flex flex-wrap justify-between gap-2"><dt class="text-slate-500">Terms</dt><dd><a class="font-semibold text-secondary hover:underline" href="/terms">Terms of Service</a></dd></div>
+          </dl>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>

@@ -98,19 +98,31 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <!-- ProBlocks Announcement Banner -->
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2">
+        <span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span>
+        <span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span>
+      </p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <!-- ProBlocks Header -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/" aria-current="page">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations">Workflow Automations</a></li>
               </ul>
@@ -123,16 +135,16 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
           <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations">Workflow Automations</a></li>
             </ul>
@@ -144,330 +156,512 @@
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
+    <!-- ProBlocks Split Hero -->
     <section class="band-dark" id="top" data-hero>
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24 grid gap-12 lg:grid-cols-2 lg:items-center">
-        <div data-hero-copy>
-          <p class="inline-flex items-center gap-2 rounded-full border border-cyan-300/30 bg-cyan-300/10 px-4 py-1.5 text-sm font-semibold text-cyan-200">
-            <span class="inline-block h-2 w-2 rounded-full bg-cyan-300" aria-hidden="true"></span>
-            Software Development &amp; Product Studio · Taking on new projects
-          </p>
-          <h1 class="pt-6 text-3xl lg:text-5xl font-extrabold tracking-tight leading-tight text-balance text-white">Custom software and verifiable AI, engineered for production.</h1>
-          <p class="pt-5 text-lg text-slate-300 max-w-xl">Anagum AI is a software development company. We design, engineer, and ship custom web platforms, iOS and Android mobile apps, and citation-backed AI systems, built in the open and 100% owned by you.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a 20-min scoping call</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/solutions">Explore our services</a>
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="grid gap-12 lg:grid-cols-12 lg:items-center">
+          <div class="lg:col-span-7" data-hero-copy>
+            <p class="pb-pill">
+              <span class="inline-block h-2 w-2 rounded-full bg-cyan-300" aria-hidden="true"></span>
+              Software Development &amp; Product Studio · Taking on new projects
+            </p>
+            <h1 class="pt-6 text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-[1.1] text-balance text-white">Custom software and verifiable AI, engineered for production.</h1>
+            <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300 max-w-xl">Anagum AI designs, engineers, and ships custom web platforms, iOS and Android mobile apps, and citation-backed AI systems. Built in the open, staged every week, and 100% owned by you.</p>
+            <div class="flex flex-wrap items-center gap-4 pt-8">
+              <a class="btn btn-accent" data-magnet href="/contact#scope">Book a 20-min scoping call</a>
+              <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10 hover:border-slate-400" href="/solutions">Explore services</a>
+            </div>
+            <dl class="grid grid-cols-3 gap-6 pt-10 mt-10 border-t border-slate-800 max-w-lg">
+              <div>
+                <dt class="text-xs font-mono uppercase tracking-wider text-slate-400">Code &amp; IP</dt>
+                <dd class="pt-1 text-xl font-extrabold text-white stat-number">100%</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-mono uppercase tracking-wider text-slate-400">Delivery cadence</dt>
+                <dd class="pt-1 text-xl font-extrabold text-white">Weekly</dd>
+              </div>
+              <div>
+                <dt class="text-xs font-mono uppercase tracking-wider text-slate-400">Fixed quotes</dt>
+                <dd class="pt-1 text-xl font-extrabold text-white stat-number">48 hrs</dd>
+              </div>
+            </dl>
           </div>
-          <p class="pt-6 text-sm text-slate-400">Weekly builds in staging · Full source-code &amp; IP ownership · In-house apps in production</p>
-        </div>
-        <div class="trace" data-trace role="img" aria-label="Illustrated agent run: the Reader pulls facts from a contract, the Checker flags one clause against policy, the Reporter drafts a summary with three cited sources, ready for human sign-off.">
-          <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · knowledge-copilot</span></div>
-          <div class="trace-body" aria-hidden="true">
-            <div class="trace-step"><span class="trace-agent">reader</span><span class="trace-text">Pulled 14 facts from the services contract<span class="src">contract §4.2</span></span></div>
-            <div class="trace-step"><span class="trace-agent">checker</span><span class="trace-text">1 clause breaks the retention rule<span class="src">policy P-11</span></span></div>
-            <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Drafted the renewal summary<span class="src">3 sources</span></span></div>
-            <p class="trace-verdict"><strong>Verified draft.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+          <div class="lg:col-span-5">
+            <div class="trace" data-trace role="img" aria-label="Illustrated agent run: the Reader pulls facts from a contract, the Checker flags one clause against policy, the Reporter drafts a summary with three cited sources, ready for human sign-off.">
+              <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · knowledge-copilot</span></div>
+              <div class="trace-body" aria-hidden="true">
+                <div class="trace-step"><span class="trace-agent">reader</span><span class="trace-text">Pulled 14 facts from the services contract<span class="src">contract §4.2</span></span></div>
+                <div class="trace-step"><span class="trace-agent">checker</span><span class="trace-text">1 clause breaks the retention rule<span class="src">policy P-11</span></span></div>
+                <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Drafted the renewal summary<span class="src">3 sources</span></span></div>
+                <p class="trace-verdict"><strong>Verified draft.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
+    <!-- ProBlocks Logo / Engineering Stack Strip -->
+    <section class="band-tinted" aria-label="Core engineering stack">
+      <div class="max-w-6xl mx-auto px-6 py-8">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <p class="text-xs font-mono font-semibold uppercase tracking-widest text-slate-500 shrink-0">Production stack we ship on</p>
+          <ul class="flex flex-wrap items-center gap-2.5">
+            <li class="pb-logo-chip">TypeScript</li>
+            <li class="pb-logo-chip">Python &amp; FastAPI</li>
+            <li class="pb-logo-chip">React &amp; Next.js</li>
+            <li class="pb-logo-chip">Swift · Kotlin · RN</li>
+            <li class="pb-logo-chip">PostgreSQL &amp; Redis</li>
+            <li class="pb-logo-chip">Google Cloud &amp; AWS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Bento Grid: What We Build -->
     <section id="services">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">What we build</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Full-cycle software engineering and applied AI: every system shipped to production, not left as a prototype.</p>
-        </div>
-        <div class="grid gap-10 lg:grid-cols-5 items-start pt-10">
-          <div class="framed framed-light lg:col-span-2 order-2 lg:order-1 lg:sticky lg:top-24 self-start" data-reveal>
-            <img src="/images/developers.jpg" alt="Two developers reviewing code on a monitor" width="1600" height="1067" loading="lazy">
-          </div>
-          <div class="lg:col-span-3 order-1 lg:order-2" data-reveal>
-            <article class="solution-row">
-              <p class="solution-kicker">Web</p>
-              <div>
-                <h3 class="text-xl font-bold">Custom web platforms</h3>
-                <p class="pt-1 text-base-content/70">We replace spreadsheets and legacy tools with fast, scalable web applications. Customer portals, internal operations dashboards, and multi-tenant SaaS with role-based permissions.</p>
-              </div>
-              <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/services/web-mobile#web">Explore web &amp; mobile</a></p>
-            </article>
-            <article class="solution-row">
-              <p class="solution-kicker">Mobile</p>
-              <div>
-                <h3 class="text-xl font-bold">iOS &amp; Android mobile apps</h3>
-                <p class="pt-1 text-base-content/70">Native and cross-platform mobile apps built for reliability in the field and consumer polish in the store. Offline-first sync, push workflows, and full App Store &amp; Google Play release pipelines.</p>
-              </div>
-              <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/services/web-mobile#mobile">Explore web &amp; mobile</a></p>
-            </article>
-            <article class="solution-row">
-              <p class="solution-kicker">AI systems</p>
-              <div>
-                <h3 class="text-xl font-bold">Verifiable AI systems</h3>
-                <p class="pt-1 text-base-content/70">Turn scattered documents into citation-backed answers. Knowledge copilots, structured extraction, and agentic workflows engineered with source links and human sign-off.</p>
-              </div>
-              <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/ai-agents">Explore AI systems</a></p>
-            </article>
-            <article class="solution-row">
-              <p class="solution-kicker">Automations</p>
-              <div>
-                <h3 class="text-xl font-bold">Workflow automations</h3>
-                <p class="pt-1 text-base-content/70">Eliminate manual triage, reporting, and copy-paste across your stack. Event-driven pipelines, API integrations, CRM enrichment, and scheduled jobs with full audit trails.</p>
-              </div>
-              <p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary whitespace-nowrap" href="/ai-automations">Explore automations</a></p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="products">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <p class="text-sm font-bold uppercase tracking-widest text-secondary">Product Studio</p>
-          <h2 class="pt-2 text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Software we build and operate</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Alongside client engineering, Anagum AI incubates and publishes proprietary web and mobile products. Shipping our own software keeps our engineering bar grounded in real users, real uptime, and real app-store standards.</p>
-        </div>
-        <div data-products data-reveal>
-          <noscript><p><a href="/products">View Anagum AI products</a></p></noscript>
-        </div>
-        <p class="pt-6" data-reveal><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/products">View all Anagum AI products</a></p>
-      </div>
-    </section>
-
-    <section class="bg-base-200">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20" data-reveal>
-        <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">What changes when the system runs it</h2>
-        <div class="grid gap-5 md:grid-cols-2 pt-10">
-          <article class="card bg-base-100 border border-base-300">
-            <div class="card-body">
-              <h3 class="card-title">Today, by hand</h3>
-              <ul class="grid gap-2 pt-2 text-base-content/70">
-                <li>Workflows live in memory and chat threads.</li>
-                <li>Reports built by hand.</li>
-                <li>Tools that never agree.</li>
-                <li>Handoffs get dropped.</li>
-              </ul>
-            </div>
-          </article>
-          <article class="card bg-primary text-primary-content">
-            <div class="card-body">
-              <h3 class="card-title">After Anagum</h3>
-              <ul class="grid gap-2 pt-2 text-primary-content/85">
-                <li>Workflows run end to end.</li>
-                <li>Reporting you can trust.</li>
-                <li>Portals, mobile apps, and pipelines that stay in sync.</li>
-                <li>Errors caught before they ship.</li>
-              </ul>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band-dark" id="proof">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="grid gap-10 lg:grid-cols-2 items-center">
-          <div data-reveal>
-            <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight text-white">Built to run, not to demo.</h2>
-            <p class="pt-4 text-slate-300 text-lg max-w-xl">Every system we ship runs on knowledge bases, citation-checked outputs, background jobs and access control. Client work meets the same bar.</p>
-            <div class="flex flex-wrap gap-2 pt-6 max-w-xl">
-              <span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">Source-linked citations</span>
-              <span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">Permission scoping</span>
-              <span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">Background task queues</span>
-              <span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">Human-in-the-loop review</span>
-<span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">Automated CI/CD &amp; tests</span>
-<span class="badge badge-outline border-cyan-300/40 text-cyan-200 badge-lg">99.9%-ready cloud APIs</span>
-            </div>
-            <div class="pt-8">
-              <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Project%20enquiry%20for%20Anagum%20AI">Build with us</a>
-            </div>
-          </div>
-          <div class="framed" data-reveal>
-            <img src="/images/meeting.jpg" alt="Team meeting around a table in an office" width="1600" height="1096" loading="lazy">
-          </div>
-        </div>
-        <div class="pt-14" data-reveal>
-          <h3 class="text-xl font-bold text-white">One pattern we ship often: three agents, one verified draft.</h3>
-          <div class="grid gap-5 md:grid-cols-3 pt-5">
-            <article class="rounded-box border border-slate-400/20 bg-white/5 p-6">
-              <p class="font-mono text-sm text-cyan-300">reader</p>
-              <h4 class="pt-1 text-lg font-bold text-white">The Reader</h4>
-              <p class="pt-1 text-slate-300">Pulls key facts from contracts and documents.</p>
-            </article>
-            <article class="rounded-box border border-slate-400/20 bg-white/5 p-6">
-              <p class="font-mono text-sm text-cyan-300">checker</p>
-              <h4 class="pt-1 text-lg font-bold text-white">The Checker</h4>
-              <p class="pt-1 text-slate-300">Flags anything that breaks your rules.</p>
-            </article>
-            <article class="rounded-box border border-slate-400/20 bg-white/5 p-6">
-              <p class="font-mono text-sm text-cyan-300">reporter</p>
-              <h4 class="pt-1 text-lg font-bold text-white">The Reporter</h4>
-              <p class="pt-1 text-slate-300">Drafts summaries for human sign-off.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="process">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">How we work</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Three phases, no surprises. You see working software from the second week.</p>
-        </div>
-        <ol class="steps steps-vertical md:steps-horizontal w-full pt-10" data-reveal>
-          <li class="step step-primary font-semibold">Align and Scope</li>
-          <li class="step step-primary font-semibold">Build in the Open</li>
-          <li class="step step-primary font-semibold">Launch and Own</li>
-        </ol>
-        <div class="grid gap-8 md:grid-cols-3 pt-8" data-reveal>
-          <div>
-            <h3 class="font-bold text-lg">Align and Scope</h3>
-            <p class="pt-2 text-base-content/70">Honest discovery before anything is billed. Wrong tool or wrong partner? We say so upfront.</p>
-            <p class="pt-3 text-sm text-base-content/70"><span class="font-semibold text-base-content">You leave with:</span> architecture scope, timeline, fixed estimate.</p>
-          </div>
-          <div>
-            <h3 class="font-bold text-lg">Build in the Open</h3>
-            <p class="pt-2 text-base-content/70">Weekly builds in live staging. Real workflows early, not slide decks.</p>
-            <p class="pt-3 text-sm text-base-content/70"><span class="font-semibold text-base-content">You leave with:</span> working builds, staging access, fast feedback.</p>
-          </div>
-          <div>
-            <h3 class="font-bold text-lg">Launch and Own</h3>
-            <p class="pt-2 text-base-content/70">We deploy, tune on real edge cases, and hand everything over.</p>
-            <p class="pt-3 text-sm text-base-content/70"><span class="font-semibold text-base-content">You leave with:</span> 100% IP, clean codebase, runbooks, zero lock-in.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-base-200" id="fit">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Should we work together?</h2>
-        </div>
-        <div class="grid gap-5 md:grid-cols-2 pt-10" data-reveal>
-          <article class="card bg-base-100 border border-base-300">
-            <div class="card-body">
-              <h3 class="card-title">A strong fit</h3>
-              <p class="text-base-content/70">You have a real bottleneck or roadmap, want weekly visibility, and keep full ownership of clean code.</p>
-            </div>
-          </article>
-          <article class="card bg-base-100 border border-base-300">
-            <div class="card-body">
-              <h3 class="card-title">Not a fit</h3>
-              <p class="text-base-content/70">You need an overnight chatbot wrapper or black-box tooling you cannot inspect.</p>
-            </div>
-          </article>
-        </div>
-        <div class="flex flex-wrap items-center gap-2 pt-8" data-reveal>
-          <span class="text-sm font-semibold pr-2">Engineering standards:</span>
-          <span class="badge badge-outline badge-lg">Scoped data boundaries</span>
-          <span class="badge badge-outline badge-lg">Human-review checkpoints</span>
-          <span class="badge badge-outline badge-lg">100% client IP and repository ownership</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="faq">
-      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Frequently asked questions</h2>
-        </div>
-        <div class="grid gap-3 pt-10" data-reveal>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" checked="checked" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">What do we do?</div>
-            <div class="collapse-content text-base-content/70"><p>We are a software development company and product studio. We design, engineer, and maintain custom web platforms, mobile apps, workflow automations, and verifiable AI systems, and we build our own proprietary software products.</p></div>
-          </div>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">Who do we help?</div>
-            <div class="collapse-content text-base-content/70"><p>Companies and teams with real work to improve, from startups to established businesses. If you have a bottleneck or a roadmap, talk to us.</p></div>
-          </div>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">What tools do we use?</div>
-            <div class="collapse-content text-base-content/70"><p>Python, TypeScript, React/Next.js, React Native / Swift / Kotlin, PostgreSQL, modern cloud infrastructure, and leading AI models, matched to your project's reliability and scaling needs, not to trends.</p></div>
-          </div>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">What are some examples of solutions we build?</div>
-            <div class="collapse-content text-base-content/70"><p>Knowledge search over company documents. Automations that clear busywork. Customer portals, dashboards, and mobile apps.</p></div>
-          </div>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">How can I know if you can help my business?</div>
-            <div class="collapse-content text-base-content/70"><p><a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call.</a> Twenty minutes. You leave with a roadmap and an honest verdict, including when we are not the right fit.</p></div>
-          </div>
-          <div class="collapse collapse-plus bg-base-100 border border-base-300">
-            <input type="radio" name="faq" aria-label="Toggle answer">
-            <div class="collapse-title text-lg font-semibold">Do you build your own software products as well as client systems?</div>
-            <div class="collapse-content text-base-content/70"><p>Yes. Anagum AI operates as a dual-track software company: we partner with businesses on custom engineering engagements, and we develop and publish our own web and mobile apps. See <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/products">our products</a>.</p></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="band-dark" id="contact">
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
         <div class="max-w-2xl" data-reveal>
-          <h2 class="text-2xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Start with a scoping call.</h2>
-          <p class="pt-4 text-lg text-slate-300">Twenty minutes with an engineer. Leave with a roadmap and an honest verdict, including when we are not the right fit.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="/contact">All contact options</a>
+          <p class="pb-eyebrow">Engineering practices</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">What we build</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Full-cycle software engineering and applied AI. Every system ships to production with tests, staging, and clear runbooks.</p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-12 pt-10" data-reveal>
+          <!-- Bento 1: Web Platforms (7 cols) -->
+          <article class="pb-card lg:col-span-7 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8">
+              <p class="solution-kicker">01 · Web Platforms</p>
+              <h3 class="pt-2 text-xl sm:text-2xl font-bold tracking-tight text-slate-900">Custom web platforms &amp; multi-tenant SaaS</h3>
+              <p class="pt-2 text-slate-600 leading-relaxed">Replace spreadsheets and aging internal tools with fast web software: customer portals, operations dashboards, and role-scoped SaaS backed by PostgreSQL.</p>
+              <p class="pt-4"><a class="text-sm font-semibold text-secondary hover:underline underline-offset-4" href="/services/web-mobile#web">Explore web engineering &rarr;</a></p>
+            </div>
+            <div class="border-t border-slate-200 bg-slate-50">
+              <img src="/images/studio-engineering.jpg" alt="Two Anagum AI engineers reviewing production code on a desktop monitor" width="1280" height="720" loading="lazy" class="w-full aspect-[16/9] object-cover">
+            </div>
+          </article>
+
+          <!-- Bento 2: Mobile Apps (5 cols) -->
+          <article class="pb-card lg:col-span-5 overflow-hidden flex flex-col justify-between">
+            <div class="p-6 sm:p-8">
+              <p class="solution-kicker">02 · Mobile Apps</p>
+              <h3 class="pt-2 text-xl sm:text-2xl font-bold tracking-tight text-slate-900">iOS &amp; Android apps</h3>
+              <p class="pt-2 text-slate-600 leading-relaxed">Native Swift, Kotlin, and React Native apps built for offline-first field reliability, push workflows, and full App Store and Google Play release pipelines.</p>
+              <p class="pt-4"><a class="text-sm font-semibold text-secondary hover:underline underline-offset-4" href="/services/web-mobile#mobile">Explore mobile engineering &rarr;</a></p>
+            </div>
+            <div class="border-t border-slate-200 bg-slate-50">
+              <img src="/images/studio-mobile-web.jpg" alt="Mobile and web interfaces under test on an engineering desk" width="1280" height="720" loading="lazy" class="w-full aspect-[16/9] object-cover">
+            </div>
+          </article>
+
+          <!-- Bento 3: Verifiable AI Systems (5 cols) -->
+          <article class="pb-card lg:col-span-5 p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div>
+              <p class="solution-kicker">03 · Verifiable AI Systems</p>
+              <h3 class="pt-2 text-xl font-bold tracking-tight text-slate-900">Citation-backed agents &amp; copilots</h3>
+              <p class="pt-2 text-slate-600 leading-relaxed">Deterministic-wrapped AI grounded in your documents and databases. Every claim carries a source link, respects workspace permissions, and queues for human sign-off.</p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">RAG · Evals · Human gates</span>
+              <a class="text-sm font-semibold text-secondary hover:underline underline-offset-4" href="/ai-agents">Explore AI systems &rarr;</a>
+            </div>
+          </article>
+
+          <!-- Bento 4: Workflow Automations (7 cols) -->
+          <article class="pb-card lg:col-span-7 p-6 sm:p-8 flex flex-col justify-between gap-6">
+            <div>
+              <p class="solution-kicker">04 · Workflow Automations</p>
+              <h3 class="pt-2 text-xl font-bold tracking-tight text-slate-900">Event-driven pipelines, APIs &amp; scheduled jobs</h3>
+              <p class="pt-2 text-slate-600 leading-relaxed">Clear manual triage, hand-built reports, and copy-paste across disconnected tools. We build idempotent queues, CRM and ERP syncs, retry alerts, and auditable reporting runs.</p>
+            </div>
+            <div class="pt-4 border-t border-slate-200 flex items-center justify-between">
+              <span class="text-xs font-mono text-slate-500">Webhooks · Task queues · Audit logs</span>
+              <a class="text-sm font-semibold text-secondary hover:underline underline-offset-4" href="/ai-automations">Explore automations &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Feature Product Studio -->
+    <section class="band-tinted" id="products">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4" data-reveal>
+          <div class="max-w-2xl">
+            <p class="pb-eyebrow">Product studio</p>
+            <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">Software we build and operate</h2>
+            <p class="pt-3 text-base sm:text-lg text-slate-600">Alongside client engineering, Anagum AI builds and operates proprietary software. Running our own production SaaS keeps our quality bar anchored in real uptime and real users.</p>
           </div>
-          <p class="pt-6 text-slate-400">Already working with us? <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="mailto:support@anagumai.com?subject=Support%20request%20for%20Anagum%20AI">Email support</a>.</p>
+          <a class="text-sm font-semibold text-secondary hover:underline underline-offset-4 shrink-0" href="/products">View all products &rarr;</a>
+        </div>
+        <div data-products data-reveal>
+          <noscript><p class="pt-6"><a href="/products">View Anagum AI products</a></p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Comparison Table -->
+    <section id="compare">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Operational impact</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">What changes when the system runs it</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">How day-to-day execution shifts when brittle manual work becomes owned production software.</p>
+        </div>
+        <div class="mt-10 pb-card overflow-x-auto" data-reveal>
+          <table class="pb-compare-table">
+            <thead>
+              <tr>
+                <th scope="col">Dimension</th>
+                <th scope="col">Today, by hand</th>
+                <th scope="col">With Anagum AI</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="font-semibold text-slate-900">Workflows</td>
+                <td class="text-slate-600">Steps live in memory, spreadsheets, and scattered chat threads.</td>
+                <td class="text-slate-900 font-medium">End-to-end automated pipelines with explicit approval gates.</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Reporting &amp; AI</td>
+                <td class="text-slate-600">Hand-built reports and unverified chatbot answers no one can audit.</td>
+                <td class="text-slate-900 font-medium">Scheduled reporting and source-linked citations on every claim.</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">System sync</td>
+                <td class="text-slate-600">Portals, CRMs, and field apps drift out of sync; handoffs drop.</td>
+                <td class="text-slate-900 font-medium">Web portals, mobile apps, and APIs synchronized on one data model.</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Release quality</td>
+                <td class="text-slate-600">Prototypes stall before production or break quietly after launch.</td>
+                <td class="text-slate-900 font-medium">Weekly staged builds, automated test suites, and alert monitoring.</td>
+              </tr>
+              <tr>
+                <td class="font-semibold text-slate-900">Ownership</td>
+                <td class="text-slate-600">Vendor lock-in or black-box tooling your engineers cannot inspect.</td>
+                <td class="text-slate-900 font-medium">100% client IP, clean repositories, documentation, and runbooks.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Dark Proof Feature Band -->
+    <section class="band-dark" id="proof">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="grid gap-12 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6" data-reveal>
+            <p class="pb-eyebrow">Architecture standard</p>
+            <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-white">Built to run, not to demo.</h2>
+            <p class="pt-4 text-base sm:text-lg leading-relaxed text-slate-300">Every system we ship runs on scoped knowledge bases, citation-checked outputs, background queues, and strict access control. Client engagements meet the exact bar of our own products.</p>
+            <div class="flex flex-wrap gap-2 pt-6">
+              <span class="pb-pill">Source-linked citations</span>
+              <span class="pb-pill">Permission scoping</span>
+              <span class="pb-pill">Background task queues</span>
+              <span class="pb-pill">Human-in-the-loop review</span>
+              <span class="pb-pill">Automated CI/CD &amp; tests</span>
+              <span class="pb-pill">99.9%-ready cloud APIs</span>
+            </div>
+            <div class="pt-8">
+              <a class="btn btn-accent" data-magnet href="/contact#scope">Build with us</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6" data-reveal>
+            <div class="framed">
+              <img src="/images/meeting.jpg" alt="Engineering review session around a conference table" width="1600" height="1096" loading="lazy" class="aspect-[16/10] object-cover">
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-14 mt-14 border-t border-slate-800" data-reveal>
+          <p class="pb-eyebrow">Multi-agent pattern</p>
+          <h3 class="pt-2 text-xl sm:text-2xl font-bold text-white">Three agents, one verified draft.</h3>
+          <div class="grid gap-5 md:grid-cols-3 pt-6">
+            <article class="pb-card-dark p-6">
+              <p class="font-mono text-xs uppercase tracking-wider text-cyan-300">01 · reader</p>
+              <h4 class="pt-2 text-lg font-bold text-white">The Reader</h4>
+              <p class="pt-1.5 text-sm leading-relaxed text-slate-300">Pulls structured facts from contracts, filings, and workspace documents with passage offsets intact.</p>
+            </article>
+            <article class="pb-card-dark p-6">
+              <p class="font-mono text-xs uppercase tracking-wider text-cyan-300">02 · checker</p>
+              <h4 class="pt-2 text-lg font-bold text-white">The Checker</h4>
+              <p class="pt-1.5 text-sm leading-relaxed text-slate-300">Validates extracted claims against your written policies and flags discrepancies before drafting.</p>
+            </article>
+            <article class="pb-card-dark p-6">
+              <p class="font-mono text-xs uppercase tracking-wider text-cyan-300">03 · reporter</p>
+              <h4 class="pt-2 text-lg font-bold text-white">The Reporter</h4>
+              <p class="pt-1.5 text-sm leading-relaxed text-slate-300">Compiles cited summaries and queues them for human sign-off before anything reaches a system of record.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Delivery Timeline -->
+    <section id="process">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Delivery timeline</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">How we work</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Three phases, fixed written scope, and working software in staging from week two.</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center gap-3">
+                <span class="pb-timeline-num">01</span>
+                <span class="text-xs font-mono uppercase tracking-wider text-slate-500">Week 1</span>
+              </div>
+              <h3 class="pt-4 text-lg font-bold text-slate-900">Align and Scope</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Honest technical discovery before anything is billed. Wrong tool or wrong timing? We say so upfront.</p>
+            </div>
+            <p class="pt-4 border-t border-slate-200 text-xs text-slate-600"><strong class="text-slate-900">Deliverables:</strong> architecture scope, timeline, fixed written estimate.</p>
+          </article>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center gap-3">
+                <span class="pb-timeline-num">02</span>
+                <span class="text-xs font-mono uppercase tracking-wider text-slate-500">Weekly sprints</span>
+              </div>
+              <h3 class="pt-4 text-lg font-bold text-slate-900">Build in the Open</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Weekly builds deployed to isolated staging so your team clicks real workflows instead of reading slide decks.</p>
+            </div>
+            <p class="pt-4 border-t border-slate-200 text-xs text-slate-600"><strong class="text-slate-900">Deliverables:</strong> staged builds, automated test runs, async progress notes.</p>
+          </article>
+          <article class="pb-card p-6 sm:p-7 flex flex-col justify-between gap-6">
+            <div>
+              <div class="flex items-center gap-3">
+                <span class="pb-timeline-num">03</span>
+                <span class="text-xs font-mono uppercase tracking-wider text-slate-500">Launch &amp; handover</span>
+              </div>
+              <h3 class="pt-4 text-lg font-bold text-slate-900">Launch and Own</h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Production deployment, edge-case hardening, and complete repository handover with zero vendor lock-in.</p>
+            </div>
+            <p class="pt-4 border-t border-slate-200 text-xs text-slate-600"><strong class="text-slate-900">Deliverables:</strong> 100% IP transfer, clean codebase, operational runbooks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Editorial Gallery -->
+    <section class="band-tinted" id="gallery">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Inside the studio</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">How senior teams build together</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Small engineering pods, direct client access, and disciplined code reviews across web, mobile, and AI infrastructure.</p>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
+          <figure class="pb-card overflow-hidden">
+            <img src="/images/studio-engineering.jpg" alt="Engineers pairing on backend architecture and code review" width="1280" height="720" loading="lazy" class="w-full aspect-[16/10] object-cover border-b border-slate-200">
+            <figcaption class="p-5">
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Systems engineering</p>
+              <p class="pt-1 text-sm font-semibold text-slate-900">Peer-reviewed APIs and clean schema boundaries.</p>
+            </figcaption>
+          </figure>
+          <figure class="pb-card overflow-hidden">
+            <img src="/images/studio-product-review.jpg" alt="Product specialists auditing citation outputs on a shared studio table" width="1280" height="720" loading="lazy" class="w-full aspect-[16/10] object-cover border-b border-slate-200">
+            <figcaption class="p-5">
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Product studio</p>
+              <p class="pt-1 text-sm font-semibold text-slate-900">Verification standards tested on our own SaaS every day.</p>
+            </figcaption>
+          </figure>
+          <figure class="pb-card overflow-hidden">
+            <img src="/images/studio-careers.jpg" alt="Remote-first engineering team collaborating on a product roadmap" width="1280" height="720" loading="lazy" class="w-full aspect-[16/10] object-cover border-b border-slate-200">
+            <figcaption class="p-5">
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Global delivery</p>
+              <p class="pt-1 text-sm font-semibold text-slate-900">Async written precision with guaranteed timezone overlap.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Blog / Engineering Notes -->
+    <section id="notes">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4" data-reveal>
+          <div class="max-w-2xl">
+            <p class="pb-eyebrow">Engineering notes</p>
+            <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">Architecture guides from our builds</h2>
+          </div>
+          <a class="text-sm font-semibold text-secondary hover:underline underline-offset-4 shrink-0" href="/solutions">Browse all practices &rarr;</a>
+        </div>
+        <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
+          <article class="pb-card p-6 flex flex-col justify-between gap-5">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-secondary">AI Architecture · 4 min read</p>
+              <h3 class="pt-2.5 text-lg font-bold text-slate-900"><a class="hover:text-secondary transition-colors" href="/ai-agents">Why verifiable AI requires deterministic wrappers</a></h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">How grounding, passage citations, RBAC filters, and eval suites eliminate silent hallucinations in production.</p>
+            </div>
+            <a class="text-sm font-semibold text-slate-900 hover:text-secondary" href="/ai-agents">Read guide &rarr;</a>
+          </article>
+          <article class="pb-card p-6 flex flex-col justify-between gap-5">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-secondary">Operations · 3 min read</p>
+              <h3 class="pt-2.5 text-lg font-bold text-slate-900"><a class="hover:text-secondary transition-colors" href="/ai-automations">Designing idempotent queues for nightly workflows</a></h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Building background automations with dead-letter recovery, retry alerts, and human approval checkpoints.</p>
+            </div>
+            <a class="text-sm font-semibold text-slate-900 hover:text-secondary" href="/ai-automations">Read guide &rarr;</a>
+          </article>
+          <article class="pb-card p-6 flex flex-col justify-between gap-5">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-secondary">Case File · 5 min read</p>
+              <h3 class="pt-2.5 text-lg font-bold text-slate-900"><a class="hover:text-secondary transition-colors" href="/products/the-eye">Inside THE EYE: multi-tenant research worksuite</a></h3>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">How we built 500-page research scans, isolated workspace vaults, and custom workspace apps on one spine.</p>
+            </div>
+            <a class="text-sm font-semibold text-slate-900 hover:text-secondary" href="/products/the-eye">Read case file &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Fit Check -->
+    <section class="band-tinted" id="fit">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Working fit</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Should we work together?</h2>
+        </div>
+        <div class="grid gap-6 md:grid-cols-2 pt-8" data-reveal>
+          <article class="pb-card p-6 sm:p-7">
+            <p class="text-xs font-mono uppercase tracking-wider text-emerald-700 font-semibold">Strong fit</p>
+            <h3 class="pt-2 text-lg font-bold text-slate-900">You want working software you own</h3>
+            <p class="pt-2 text-sm leading-relaxed text-slate-600">You have a real operational bottleneck or product roadmap, want weekly staging visibility, and expect clean repositories with 100% client IP ownership.</p>
+          </article>
+          <article class="pb-card p-6 sm:p-7">
+            <p class="text-xs font-mono uppercase tracking-wider text-slate-500 font-semibold">Not a fit</p>
+            <h3 class="pt-2 text-lg font-bold text-slate-900">You want a disposable demo</h3>
+            <p class="pt-2 text-sm leading-relaxed text-slate-600">You need an overnight chatbot wrapper, unverified prompts without source receipts, or black-box tooling your team cannot inspect.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Native FAQ Accordion -->
+    <section id="faq">
+      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-24">
+        <div class="text-center" data-reveal>
+          <p class="pb-eyebrow">Questions</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-slate-900">Frequently asked questions</h2>
+          <p class="pt-3 text-base text-slate-600">Straight answers about our scope, stack, and dual-track studio model.</p>
+        </div>
+        <div class="grid gap-3 pt-10" data-reveal>
+          <details class="pb-faq-item" open>
+            <summary>
+              <span>What do we do?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">We are a software development company and product studio. We design, engineer, and maintain custom web platforms, mobile apps, workflow automations, and verifiable AI systems, and we build our own proprietary software products.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>Who do we help?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Companies and teams with real work to improve, from startups to established businesses. If you have a bottleneck or a roadmap, talk to us.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>What tools do we use?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Python, TypeScript, React/Next.js, React Native / Swift / Kotlin, PostgreSQL, modern cloud infrastructure, and leading AI models, matched to your project's reliability and scaling needs, not to trends.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>What are some examples of solutions we build?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Knowledge search over company documents. Automations that clear busywork. Customer portals, dashboards, and mobile apps.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>How can I know if you can help my business?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body"><a class="font-semibold text-secondary underline underline-offset-4" href="/contact#scope">Book a scoping call.</a> Twenty minutes. You leave with a roadmap and an honest verdict, including when we are not the right fit.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>Do you build your own software products as well as client systems?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Yes. Anagum AI operates as a dual-track software company: we partner with businesses on custom engineering engagements, and we develop and publish our own web and mobile apps. See <a class="font-semibold text-secondary underline underline-offset-4" href="/products">our products</a>.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ProBlocks Closing CTA -->
+    <section class="band-dark" id="contact">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="grid gap-8 lg:grid-cols-12 lg:items-center" data-reveal>
+          <div class="lg:col-span-8">
+            <p class="pb-eyebrow">Start a build</p>
+            <h2 class="pt-3 text-2xl sm:text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Start with a 20-minute scoping call.</h2>
+            <p class="pt-4 text-base sm:text-lg text-slate-300 max-w-2xl">Talk directly with a senior engineer. Leave with a clear architecture scope, fixed written quote within 48 hours, and an honest verdict on fit.</p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">
+            <a class="btn btn-accent w-full sm:w-auto lg:w-full" data-magnet href="/contact#scope">Book a scoping call</a>
+            <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10 w-full sm:w-auto lg:w-full" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Email sales@anagumai.com</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <!-- ProBlocks Structured Footer -->
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>

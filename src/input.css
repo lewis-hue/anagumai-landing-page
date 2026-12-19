@@ -4,22 +4,20 @@
   themes: false;
 }
 
-/* Brand type. Archivo carries display and body; the system mono stack is
-   reserved for the agent-trace transcript, where fixed pitch is functional. */
+/* Brand type: Archivo carries display and body; system mono is reserved for
+   agent-trace transcripts, step indices, and technical badges. */
 @theme {
   --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", "Cascadia Mono", Menlo, Consolas, monospace;
 }
 
-/* Single bespoke theme, applied through data-theme="anagum" on <html>.
-   Re-grounded in the actual brand mark: deep space navy with a signal cyan,
-   replacing the earlier teal/gold which matched nothing in the logo. */
+/* Single bespoke theme, applied through data-theme="anagum" on <html>. */
 [data-theme="anagum"] {
   color-scheme: light;
   --color-base-100: #ffffff;
-  --color-base-200: #eef3f6;
-  --color-base-300: #d8e2e9;
-  --color-base-content: #0c1a26;
+  --color-base-200: #f8fafc;
+  --color-base-300: #e2e8f0;
+  --color-base-content: #0f172a;
   --color-primary: #0a1730;
   --color-primary-content: #ffffff;
   --color-secondary: #0e7490;
@@ -27,7 +25,7 @@
   --color-accent: #22d3ee;
   --color-accent-content: #060d1d;
   --color-neutral: #060d1d;
-  --color-neutral-content: #f2f7fa;
+  --color-neutral-content: #f1f5f9;
   --color-info: #0284c7;
   --color-info-content: #ffffff;
   --color-success: #15803d;
@@ -38,52 +36,60 @@
   --color-error-content: #ffffff;
   --radius-selector: 0.5rem;
   --radius-field: 0.5rem;
-  --radius-box: 0.75rem;
+  --radius-box: 0.875rem;
   --size-selector: 0.25rem;
   --size-field: 0.25rem;
   --border: 1px;
-  --depth: 1;
+  --depth: 0;
   --noise: 0;
 }
 
-/* Shared brand tokens outside the daisyUI set. */
 :root {
   --anagum-abyss: #060d1d;
   --anagum-navy: #0a1730;
+  --anagum-navy-soft: #10203e;
   --anagum-signal: #22d3ee;
-  --anagum-mist: #eef3f6;
-  --anagum-line: #d8e2e9;
-  --anagum-ink: #0c1a26;
+  --anagum-signal-deep: #0e7490;
+  --anagum-canvas: #f8fafc;
+  --anagum-surface: #ffffff;
+  --anagum-line: #e2e8f0;
+  --anagum-line-strong: #cbd5e1;
+  --anagum-ink: #0f172a;
+  --anagum-muted: #475569;
+  --anagum-faint: #64748b;
 }
 
 html {
   text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
 }
 
 body {
-  background: #fff;
+  background: var(--anagum-surface);
   color: var(--anagum-ink);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
 ::selection {
   background: var(--anagum-navy);
-  color: #fff;
+  color: #ffffff;
 }
 
 /* Visible keyboard focus everywhere, including on dark bands. */
-:where(a, button, input, select, textarea, [tabindex]):focus-visible {
-  outline: 2px solid var(--anagum-signal);
-  outline-offset: 3px;
-  border-radius: 0.25rem;
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--anagum-signal-deep);
+  outline-offset: 2px;
+  border-radius: 0.375rem;
 }
 
-/* ---- Dark bands: flat navy field. Deliberately no background grid or
-   gradient wash; the shadcn block language the headers follow is flat
-   surfaces with crisp borders, and the trace panel carries the visual
-   interest on its own. ---- */
+.band-dark :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline-color: var(--anagum-signal);
+}
+
+/* ---- ProBlocks surface bands ---- */
 .band-dark {
   background-color: var(--anagum-abyss);
-  color: #f2f7fa;
+  color: #f1f5f9;
 }
 
 .band-dark ::selection {
@@ -91,22 +97,210 @@ body {
   color: var(--anagum-abyss);
 }
 
-/* Thin rule used to separate editorial rows. */
-.rule {
-  border-color: var(--anagum-line);
+.band-tinted {
+  background-color: var(--anagum-canvas);
+  border-top: 1px solid var(--anagum-line);
+  border-bottom: 1px solid var(--anagum-line);
 }
 
-/* ---- Agent trace panel (home hero signature). Content is fully present
-   in the HTML; site.js only orchestrates the stepped reveal. Without JS
-   the finished transcript simply shows. ---- */
+/* ---- ProBlocks announcement banner ---- */
+.pb-banner {
+  background: var(--anagum-navy);
+  color: #e2e8f0;
+  border-bottom: 1px solid rgb(148 163 184 / 0.16);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.pb-banner a {
+  color: #67e8f9;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgb(103 232 249 / 0.45);
+  text-underline-offset: 3px;
+}
+
+.pb-banner a:hover {
+  text-decoration-color: #67e8f9;
+}
+
+/* ---- ProBlocks eyebrow & section rhythm ---- */
+.pb-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--anagum-signal-deep);
+}
+
+.band-dark .pb-eyebrow {
+  color: #67e8f9;
+}
+
+.pb-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  border: 1px solid rgb(148 163 184 / 0.25);
+  background: rgb(255 255 255 / 0.05);
+  padding: 0.35rem 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #e2e8f0;
+}
+
+.pb-pill-light {
+  border-color: var(--anagum-line);
+  background: var(--anagum-canvas);
+  color: var(--anagum-ink);
+}
+
+/* ---- ProBlocks flat segmented card ---- */
+.pb-card {
+  background: var(--anagum-surface);
+  border: 1px solid var(--anagum-line);
+  border-radius: 0.875rem;
+  transition: border-color 0.16s ease;
+}
+
+.pb-card:hover {
+  border-color: var(--anagum-line-strong);
+}
+
+.pb-card-dark {
+  background: rgb(255 255 255 / 0.035);
+  border: 1px solid rgb(148 163 184 / 0.18);
+  border-radius: 0.875rem;
+}
+
+/* ---- ProBlocks logo / stack strip ---- */
+.pb-logo-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border: 1px solid var(--anagum-line);
+  background: var(--anagum-surface);
+  border-radius: 0.625rem;
+  padding: 0.625rem 0.875rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--anagum-muted);
+  white-space: nowrap;
+}
+
+/* ---- ProBlocks comparison table ---- */
+.pb-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.pb-compare-table th {
+  text-align: left;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--anagum-faint);
+  padding: 0.875rem 1.25rem;
+  border-bottom: 1px solid var(--anagum-line);
+  background: var(--anagum-canvas);
+}
+
+.pb-compare-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--anagum-line);
+  vertical-align: top;
+  line-height: 1.55;
+}
+
+.pb-compare-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* ---- ProBlocks timeline ---- */
+.pb-timeline-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 9999px;
+  border: 1px solid var(--anagum-line-strong);
+  background: var(--anagum-surface);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--anagum-navy);
+  flex-shrink: 0;
+}
+
+/* ---- ProBlocks native details/summary FAQ ---- */
+.pb-faq-item {
+  border: 1px solid var(--anagum-line);
+  border-radius: 0.75rem;
+  background: var(--anagum-surface);
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.pb-faq-item[open] {
+  border-color: var(--anagum-line-strong);
+}
+
+.pb-faq-item summary {
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.125rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--anagum-ink);
+}
+
+.pb-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.pb-faq-chevron {
+  width: 1.125rem;
+  height: 1.125rem;
+  color: var(--anagum-faint);
+  flex-shrink: 0;
+  transition: transform 0.18s ease;
+}
+
+.pb-faq-item[open] .pb-faq-chevron {
+  transform: rotate(180deg);
+  color: var(--anagum-navy);
+}
+
+.pb-faq-body {
+  padding: 0 1.25rem 1.25rem;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--anagum-muted);
+}
+
+/* ---- Agent trace panel ---- */
 .trace {
   font-family: var(--font-mono);
   font-size: 0.8125rem;
   line-height: 1.6;
-  background: rgb(4 10 24 / 0.86);
+  background: #040a18;
   border: 1px solid rgb(148 197 255 / 0.22);
-  border-radius: 0.625rem;
-  box-shadow: 0 24px 70px -28px rgb(0 0 0 / 0.75);
+  border-radius: 0.75rem;
+  box-shadow: 0 24px 60px -28px rgb(0 0 0 / 0.72);
   overflow: hidden;
 }
 
@@ -114,18 +308,18 @@ body {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.625rem 0.875rem;
-  border-bottom: 1px solid rgb(148 197 255 / 0.16);
-  color: #9db4c8;
+  padding: 0.65rem 0.95rem;
+  border-bottom: 1px solid rgb(148 197 255 / 0.14);
+  color: #94a3b8;
   font-size: 0.75rem;
   letter-spacing: 0.02em;
 }
 
 .trace-dot {
-  width: 0.625rem;
-  height: 0.625rem;
+  width: 0.55rem;
+  height: 0.55rem;
   border-radius: 9999px;
-  background: rgb(148 197 255 / 0.25);
+  background: rgb(148 163 184 / 0.28);
 }
 
 .trace-dot.live {
@@ -133,9 +327,9 @@ body {
 }
 
 .trace-body {
-  padding: 1rem 1.125rem 1.125rem;
+  padding: 1.125rem 1.25rem 1.25rem;
   display: grid;
-  gap: 0.625rem;
+  gap: 0.75rem;
 }
 
 .trace-step {
@@ -151,76 +345,73 @@ body {
 }
 
 .trace-text {
-  color: #d7e4ee;
+  color: #e2e8f0;
 }
 
 .trace-text .src {
   color: var(--anagum-abyss);
-  background: #b9e9f5;
+  background: #bae6fd;
   border-radius: 0.25rem;
-  padding: 0 0.375rem;
-  margin-left: 0.375rem;
+  padding: 0.05rem 0.4rem;
+  margin-left: 0.4rem;
   font-size: 0.6875rem;
+  font-weight: 600;
   white-space: nowrap;
 }
 
 .trace-verdict {
   margin-top: 0.375rem;
-  border-top: 1px dashed rgb(148 197 255 / 0.25);
+  border-top: 1px dashed rgb(148 197 255 / 0.22);
   padding-top: 0.75rem;
-  color: #9db4c8;
+  color: #94a3b8;
 }
 
 .trace-verdict strong {
-  color: #fff;
+  color: #ffffff;
   font-weight: 600;
 }
 
 .trace-caret {
   display: inline-block;
-  width: 0.55em;
+  width: 0.5em;
   height: 1.05em;
   margin-left: 0.25rem;
   vertical-align: -0.15em;
   background: var(--anagum-signal);
+  animation: trace-blink 1.1s steps(2, start) infinite;
 }
 
-/* ---- Framed photography: one navy grade so stock imagery sits in the
-   brand instead of beside it. ---- */
+@keyframes trace-blink {
+  to {
+    visibility: hidden;
+  }
+}
+
+/* ---- Framed editorial photography ---- */
 .framed {
   position: relative;
   overflow: hidden;
-  border-radius: var(--radius-box, 0.75rem);
+  border-radius: 0.875rem;
   border: 1px solid rgb(148 197 255 / 0.18);
+  background: #0a1730;
 }
 
 .framed img {
   display: block;
   width: 100%;
-  height: auto;
-  filter: saturate(0.72) contrast(1.04);
-}
-
-.framed::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(160deg, rgb(10 23 48 / 0.34), rgb(10 23 48 / 0.08) 55%, rgb(34 211 238 / 0.10));
+  height: 100%;
+  object-fit: cover;
 }
 
 .framed-light {
   border: 1px solid var(--anagum-line);
+  background: var(--anagum-canvas);
 }
 
-.framed-light::after {
-  background: linear-gradient(160deg, rgb(10 23 48 / 0.20), transparent 60%);
-}
-
-/* ---- Editorial solution rows (replaces the boxy card grid). ---- */
+/* ---- Editorial solution rows ---- */
 .solution-row {
   display: grid;
-  gap: 0.5rem;
+  gap: 0.75rem;
   padding: 1.5rem 0;
   border-top: 1px solid var(--anagum-line);
 }
@@ -238,35 +429,47 @@ body {
 }
 
 .solution-kicker {
-  font-size: 0.8125rem;
-  font-weight: 700;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
   letter-spacing: 0.08em;
-  color: var(--color-secondary);
+  text-transform: uppercase;
+  color: var(--anagum-signal-deep);
 }
 
-/* Stat numerals stay tabular so counters do not jitter. */
+/* Stat numerals stay tabular so counters and prices align cleanly. */
 .stat-number {
   font-variant-numeric: tabular-nums;
   font-feature-settings: "tnum";
 }
 
-/* Primary CTAs get a subtle magnetic pull in site.js (pointer-fine only).
-   The transition covers the snap-back; GSAP sets transform during drag. */
+/* Subtle magnetic pull on primary CTAs (pointer-fine only). */
 [data-magnet] {
-  transition: transform 0.25s ease-out;
+  transition: transform 0.22s ease-out;
   will-change: transform;
 }
 
-/* Caret blink and smooth scrolling are motion: both yield to the
-   reduced-motion preference. */
-.trace-caret {
-  animation: trace-blink 1.1s steps(2, start) infinite;
+/* Clean form inputs aligned to ProBlocks form grammar. */
+.pb-input,
+.pb-select,
+.pb-textarea {
+  width: 100%;
+  border: 1px solid var(--anagum-line-strong);
+  border-radius: 0.5rem;
+  background: var(--anagum-surface);
+  color: var(--anagum-ink);
+  padding: 0.625rem 0.875rem;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-@keyframes trace-blink {
-  to {
-    visibility: hidden;
-  }
+.pb-input:focus,
+.pb-select:focus,
+.pb-textarea:focus {
+  outline: none;
+  border-color: var(--anagum-navy);
+  box-shadow: 0 0 0 3px rgb(10 23 48 / 0.1);
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -281,6 +484,10 @@ body {
   }
 
   [data-magnet] {
+    transition: none;
+  }
+
+  .pb-faq-chevron {
     transition: none;
   }
 }

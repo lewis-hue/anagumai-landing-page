@@ -67,19 +67,26 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations">Workflow Automations</a></li>
               </ul>
@@ -92,49 +99,58 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
           <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations">Workflow Automations</a></li>
             </ul>
           </details></li>
           <li><a href="/products">Products</a></li>
           <li><a href="/about">About</a></li>
-          <li><a href="/careers" aria-current="page">Careers</a></li>
+          <li><a href="/careers" aria-current="page" class="text-slate-950 font-semibold">Careers</a></li>
           <li><a href="/pricing">Pricing</a></li>
           <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="/contact#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
     <section class="band-dark" data-hero>
-      <div class="max-w-6xl mx-auto px-6 py-12 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6 py-14 lg:py-20">
         <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <li><a class="underline decoration-slate-500/50 underline-offset-4 hover:text-slate-200" href="/">Home</a></li>
+          <ol class="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
+            <li><a class="hover:text-slate-200" href="/">Home</a></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" class="text-slate-200">Careers</li>
           </ol>
         </nav>
-        <div class="max-w-3xl pt-8" data-hero-copy>
-          <h1 class="text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Build production software with engineers who ship.</h1>
-          <p class="pt-5 text-lg text-slate-300">We are a small, remote-first team shipping web platforms, mobile apps and AI systems people rely on every day, for clients and for our own product studio. Direct code ownership from architecture to production, weekly shipping cadence, and modern AI tooling that amplifies quality without sacrificing correctness, testing or maintainability.</p>
-          <div class="flex flex-wrap items-center gap-4 pt-8">
-            <a class="btn btn-accent" data-magnet href="#roles">See open roles</a>
-            <a class="font-semibold text-cyan-200 underline decoration-cyan-200/40 underline-offset-4 hover:decoration-cyan-200" href="#apply">Open application</a>
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-8">
+          <div class="lg:col-span-6" data-hero-copy>
+            <p class="pb-pill">Remote-first · Senior engineering team</p>
+            <h1 class="pt-5 text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Build production software with engineers who ship.</h1>
+            <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300">We are a focused, remote-first studio shipping web platforms, mobile apps, and verifiable AI systems across client work and our own product suite. Direct ownership from architecture to production.</p>
+            <div class="flex flex-wrap items-center gap-4 pt-8">
+              <a class="btn btn-accent" data-magnet href="#roles">See open roles</a>
+              <a class="btn btn-outline border-slate-600 text-slate-100 hover:bg-white/10" href="#apply">Open application</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="framed">
+              <img src="/images/studio-careers.jpg" alt="Remote-first engineering and design team collaborating in a sunlit studio" width="1280" height="720" fetchpriority="high" class="aspect-[16/10] object-cover">
+            </div>
           </div>
         </div>
       </div>
@@ -142,188 +158,208 @@
 
     <section>
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">How we work</h2>
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Culture</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">How we work</h2>
         </div>
-        <div class="grid gap-8 md:grid-cols-3 pt-10" data-reveal>
-          <div class="border-t-2 border-primary pt-5">
-            <h3 class="text-lg font-bold">Remote-first and async</h3>
-            <p class="pt-2 text-base-content/70">Work from where you do your best work. Written updates over meetings, overlap hours for pairing, and trust by default.</p>
-          </div>
-          <div class="border-t-2 border-primary pt-5">
-            <h3 class="text-lg font-bold">Small senior team</h3>
-            <p class="pt-2 text-base-content/70">Few people, big ownership. You will talk to clients, shape scope and see your work run in production within weeks, across client platforms and our in-house products.</p>
-          </div>
-          <div class="border-t-2 border-primary pt-5">
-            <h3 class="text-lg font-bold">Production bar</h3>
-            <p class="pt-2 text-base-content/70">Citation-checked outputs, tests that matter, clean handoffs. We review each other's work and keep the bar high together.</p>
-          </div>
+        <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
+          <article class="pb-card p-6"><p class="solution-kicker">01 · Async</p><h3 class="pt-2 text-lg font-bold text-slate-900">Remote-first and written</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Work where you do your clearest thinking. Written specs over status meetings, focused overlap hours, and trust by default.</p></article>
+          <article class="pb-card p-6"><p class="solution-kicker">02 · Ownership</p><h3 class="pt-2 text-lg font-bold text-slate-900">Small senior pods</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Few people, real responsibility. Talk directly with clients, shape architecture, and ship to live users within weeks.</p></article>
+          <article class="pb-card p-6"><p class="solution-kicker">03 · Craft</p><h3 class="pt-2 text-lg font-bold text-slate-900">Production bar</h3><p class="pt-2 text-sm leading-relaxed text-slate-600">Citation-checked AI, meaningful tests, and clean handoffs. We review every pull request with care.</p></article>
         </div>
       </div>
     </section>
 
-    <section class="bg-base-200" id="roles">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Open roles</h2>
-          <p class="pt-3 text-lg text-base-content/70 max-w-2xl">Four openings on a small team. Every role is remote.</p>
+    <!-- ProBlocks Career Roles Section -->
+    <section class="band-tinted" id="roles">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="max-w-2xl" data-reveal>
+          <p class="pb-eyebrow">Open positions</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Open roles</h2>
+          <p class="pt-3 text-base sm:text-lg text-slate-600">Four openings on a small team. Every role is remote.</p>
         </div>
-        <div class="pt-6" data-reveal>
-          <article class="solution-row" id="role-senior-ai-engineer">
-            <p class="solution-kicker">Remote · Full-time</p>
-            <div>
-              <h3 class="text-xl font-bold">Senior AI Engineer</h3>
-              <p class="pt-1 text-base-content/70">Design and ship LLM systems for clients: knowledge copilots, extraction pipelines and AI agents running in production.</p>
-              <ul class="grid gap-1 pt-3 pl-5 text-base-content/70 list-disc">
+        <div class="grid gap-5 pt-10" data-reveal>
+          <article class="pb-card p-6 sm:p-7 grid gap-6 md:grid-cols-12 items-start" id="role-senior-ai-engineer">
+            <div class="md:col-span-9">
+              <div class="flex flex-wrap items-center gap-2 pb-2">
+                <span class="pb-pill pb-pill-light text-xs">Remote</span>
+                <span class="pb-pill pb-pill-light text-xs">Full-time</span>
+                <span class="pb-pill pb-pill-light text-xs">Engineering</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Senior AI Engineer</h3>
+              <p class="pt-2 text-sm sm:text-base text-slate-600">Design and ship LLM systems for clients: knowledge copilots, extraction pipelines, and AI agents running in production.</p>
+              <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-slate-600 list-disc">
                 <li>You have shipped production features built on LLMs, not just prototypes.</li>
-                <li>You are comfortable with retrieval, citations and evals that prove outputs hold.</li>
-                <li>You write Python and TypeScript, and you review code with care.</li>
+                <li>You are comfortable with retrieval, citations, and evals that prove outputs hold.</li>
+                <li>You write Python and TypeScript, and review code with care.</li>
               </ul>
             </div>
-            <p><a class="btn btn-primary btn-sm whitespace-nowrap" href="/apply-senior-ai-engineer">Apply for this role</a></p>
+            <div class="md:col-span-3 flex md:justify-end">
+              <a class="btn btn-primary btn-sm w-full md:w-auto" href="/apply-senior-ai-engineer">Apply for this role</a>
+            </div>
           </article>
-          <article class="solution-row" id="role-full-stack-engineer">
-            <p class="solution-kicker">Remote · Full-time</p>
-            <div>
-              <h3 class="text-xl font-bold">Full-Stack Engineer</h3>
-              <p class="pt-1 text-base-content/70">Build customer portals, dashboards and AI-native SaaS: Next.js frontends, clean APIs and Postgres backends with auth and permissions.</p>
-              <ul class="grid gap-1 pt-3 pl-5 text-base-content/70 list-disc">
+
+          <article class="pb-card p-6 sm:p-7 grid gap-6 md:grid-cols-12 items-start" id="role-full-stack-engineer">
+            <div class="md:col-span-9">
+              <div class="flex flex-wrap items-center gap-2 pb-2">
+                <span class="pb-pill pb-pill-light text-xs">Remote</span>
+                <span class="pb-pill pb-pill-light text-xs">Full-time</span>
+                <span class="pb-pill pb-pill-light text-xs">Engineering</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Full-Stack Engineer</h3>
+              <p class="pt-2 text-sm sm:text-base text-slate-600">Build customer portals, dashboards, and AI-native SaaS: Next.js frontends, clean APIs, and Postgres backends with auth and permissions.</p>
+              <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-slate-600 list-disc">
                 <li>You have shipped production Next.js apps backed by Postgres.</li>
-                <li>You design APIs that stay boring in the best way: predictable and documented.</li>
+                <li>You design predictable, well-documented APIs.</li>
                 <li>You care about the last 10 percent of fit and finish in UI.</li>
               </ul>
             </div>
-            <p><a class="btn btn-primary btn-sm whitespace-nowrap" href="/apply-full-stack-engineer">Apply for this role</a></p>
+            <div class="md:col-span-3 flex md:justify-end">
+              <a class="btn btn-primary btn-sm w-full md:w-auto" href="/apply-full-stack-engineer">Apply for this role</a>
+            </div>
           </article>
-          <article class="solution-row" id="role-mobile-engineer">
-            <p class="solution-kicker">Remote · Full-time</p>
-            <div>
-              <h3 class="text-xl font-bold">Mobile Software Engineer</h3>
-              <p class="pt-1 text-base-content/70">Ship native and cross-platform iOS and Android apps: offline-first sync, push workflows and full App Store and Google Play release pipelines.</p>
-              <ul class="grid gap-1 pt-3 pl-5 text-base-content/70 list-disc">
+
+          <article class="pb-card p-6 sm:p-7 grid gap-6 md:grid-cols-12 items-start" id="role-mobile-engineer">
+            <div class="md:col-span-9">
+              <div class="flex flex-wrap items-center gap-2 pb-2">
+                <span class="pb-pill pb-pill-light text-xs">Remote</span>
+                <span class="pb-pill pb-pill-light text-xs">Full-time</span>
+                <span class="pb-pill pb-pill-light text-xs">Mobile</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Mobile Software Engineer</h3>
+              <p class="pt-2 text-sm sm:text-base text-slate-600">Ship native and cross-platform iOS and Android apps: offline-first sync, push workflows, and full App Store and Google Play release pipelines.</p>
+              <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-slate-600 list-disc">
                 <li>You have shipped apps to the App Store or Google Play with real users.</li>
-                <li>You work in Swift, Kotlin or React Native, and you sweat field reliability.</li>
-                <li>You care about store compliance, release notes and crash-free sessions.</li>
+                <li>You work in Swift, Kotlin, or React Native and sweat field reliability.</li>
+                <li>You care about store compliance, release notes, and crash-free sessions.</li>
               </ul>
             </div>
-            <p><a class="btn btn-primary btn-sm whitespace-nowrap" href="#apply">Apply for this role</a></p>
+            <div class="md:col-span-3 flex md:justify-end">
+              <a class="btn btn-primary btn-sm w-full md:w-auto" href="#apply">Apply for this role</a>
+            </div>
           </article>
-          <article class="solution-row" id="role-product-designer">
-            <p class="solution-kicker">Remote · Contract</p>
-            <div>
-              <h3 class="text-xl font-bold">Product Designer (Contract)</h3>
-              <p class="pt-1 text-base-content/70">Turn complex workflows into clear interfaces for portals and dashboards. Own design end to end with engineers, from first sketch to shipped UI.</p>
-              <ul class="grid gap-1 pt-3 pl-5 text-base-content/70 list-disc">
+
+          <article class="pb-card p-6 sm:p-7 grid gap-6 md:grid-cols-12 items-start" id="role-product-designer">
+            <div class="md:col-span-9">
+              <div class="flex flex-wrap items-center gap-2 pb-2">
+                <span class="pb-pill pb-pill-light text-xs">Remote</span>
+                <span class="pb-pill pb-pill-light text-xs">Contract</span>
+                <span class="pb-pill pb-pill-light text-xs">Design</span>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">Product Designer (Contract)</h3>
+              <p class="pt-2 text-sm sm:text-base text-slate-600">Turn complex workflows into clear interfaces for portals and dashboards. Own design end to end with engineers, from first sketch to shipped UI.</p>
+              <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-slate-600 list-disc">
                 <li>Your portfolio shows B2B or SaaS work used by real teams.</li>
-                <li>You think in systems: components, states and edge cases included.</li>
+                <li>You think in systems: components, states, and edge cases included.</li>
                 <li>You collaborate async and defend decisions with user reasoning.</li>
               </ul>
             </div>
-            <p><a class="btn btn-primary btn-sm whitespace-nowrap" href="/apply-product-designer">Apply for this role</a></p>
+            <div class="md:col-span-3 flex md:justify-end">
+              <a class="btn btn-primary btn-sm w-full md:w-auto" href="/apply-product-designer">Apply for this role</a>
+            </div>
           </article>
         </div>
-        <p class="pt-8 text-base-content/70" data-reveal>Do not see your role? Send an open application below and tell us what you want to build.</p>
+        <p class="pt-6 text-sm text-slate-600" data-reveal>Do not see your role? Send an open application below and tell us what you want to build.</p>
       </div>
     </section>
 
     <section id="apply">
-      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-20">
+      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-24">
         <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Apply in two minutes</h2>
-          <p class="pt-3 text-lg text-base-content/70">Fill in the form and attach your resume. We read every application.</p>
+          <p class="pb-eyebrow">Direct application</p>
+          <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Apply in two minutes</h2>
+          <p class="pt-3 text-base text-slate-600">Fill in the form and attach your resume. Every application is read by a real engineer.</p>
         </div>
-        <div class="card bg-base-100 border border-base-300 shadow-sm mt-8" data-reveal>
-          <div class="card-body">
-            <form id="apply-form" novalidate data-endpoint="https://usebasin.com/f/REPLACE-WITH-YOUR-FORM-ID">
-              <div class="grid gap-5 sm:grid-cols-2">
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Full name</legend>
-                  <input class="input w-full" type="text" id="apply-name" name="name" autocomplete="name" maxlength="120" required>
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Email</legend>
-                  <input class="input w-full" type="email" id="apply-email" name="email" autocomplete="email" maxlength="120" required>
-                </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">Position</legend>
-                  <select class="select w-full" id="apply-position" name="position" required>
-                    <option value="">Choose a role</option>
-                    <option value="Senior AI Engineer">Senior AI Engineer</option>
-                    <option value="Full-Stack Engineer">Full-Stack Engineer</option>
-                    <option value="Mobile Software Engineer">Mobile Software Engineer</option>
-                    <option value="Product Designer (Contract)">Product Designer (Contract)</option>
-                    <option value="Open application">Open application</option>
-                  </select>
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">LinkedIn <span class="font-normal text-base-content/60">(optional)</span></legend>
-                  <input class="input w-full" type="url" id="apply-linkedin" name="linkedin" autocomplete="url" maxlength="300" placeholder="linkedin.com/in/you">
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Portfolio <span class="font-normal text-base-content/60">(optional)</span></legend>
-                  <input class="input w-full" type="url" id="apply-portfolio" name="portfolio" autocomplete="url" maxlength="300" placeholder="your-work.example.com">
-                </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">Cover note <span class="font-normal text-base-content/60">(optional)</span></legend>
-                  <textarea class="textarea w-full" id="apply-note" name="note" rows="3" maxlength="1000" placeholder="What you want to build, and one thing you shipped."></textarea>
-                </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">Resume / CV</legend>
-                  <input class="file-input w-full" type="file" id="apply-resume" name="resume" accept=".pdf,.doc,.docx" required>
-                  <p class="text-xs text-base-content/60 pt-1">PDF or Word, max 10 MB.</p>
-                </fieldset>
+        <div class="pb-card p-6 sm:p-8 mt-8" data-reveal>
+          <form id="apply-form" novalidate data-endpoint="https://usebasin.com/f/REPLACE-WITH-YOUR-FORM-ID">
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-name">Full name</label>
+                <input class="pb-input" type="text" id="apply-name" name="name" autocomplete="name" maxlength="120" required>
               </div>
-              <div class="flex flex-wrap items-center gap-x-6 gap-y-3 pt-6">
-                <button class="btn btn-primary" type="button" id="apply-submit">Submit application</button>
-                <span class="text-sm text-base-content/70">Problems with the form? Email <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI">careers@anagumai.com</a> with your resume attached.</span>
+              <div>
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-email">Email</label>
+                <input class="pb-input" type="email" id="apply-email" name="email" autocomplete="email" maxlength="120" required>
               </div>
-              <p class="pt-3 text-sm" id="apply-status" role="status"></p>
-            </form>
-          </div>
+              <div class="sm:col-span-2">
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-position">Position</label>
+                <select class="pb-select" id="apply-position" name="position" required>
+                  <option value="">Choose a role</option>
+                  <option value="Senior AI Engineer">Senior AI Engineer</option>
+                  <option value="Full-Stack Engineer">Full-Stack Engineer</option>
+                  <option value="Mobile Software Engineer">Mobile Software Engineer</option>
+                  <option value="Product Designer (Contract)">Product Designer (Contract)</option>
+                  <option value="Open application">Open application</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-linkedin">LinkedIn <span class="font-normal text-slate-500">(optional)</span></label>
+                <input class="pb-input" type="url" id="apply-linkedin" name="linkedin" autocomplete="url" maxlength="300" placeholder="linkedin.com/in/you">
+              </div>
+              <div>
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-portfolio">Portfolio <span class="font-normal text-slate-500">(optional)</span></label>
+                <input class="pb-input" type="url" id="apply-portfolio" name="portfolio" autocomplete="url" maxlength="300" placeholder="your-work.example.com">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-note">Cover note <span class="font-normal text-slate-500">(optional)</span></label>
+                <textarea class="pb-textarea" id="apply-note" name="note" rows="3" maxlength="1000" placeholder="What you want to build, and one thing you shipped."></textarea>
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="apply-resume">Resume / CV</label>
+                <input class="file-input file-input-bordered w-full bg-white border-slate-300" type="file" id="apply-resume" name="resume" accept=".pdf,.doc,.docx" required>
+                <p class="text-xs text-slate-500 pt-1.5">PDF or Word, max 10 MB.</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 pt-6">
+              <button class="btn btn-primary" type="button" id="apply-submit">Submit application</button>
+              <span class="text-xs text-slate-600">Or email <a class="font-semibold text-secondary underline" href="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI">careers@anagumai.com</a></span>
+            </div>
+            <p class="pt-3 text-sm font-medium text-slate-700" id="apply-status" role="status"></p>
+          </form>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>

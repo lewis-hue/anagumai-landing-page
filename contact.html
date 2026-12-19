@@ -67,19 +67,26 @@
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-  <header class="sticky top-0 z-40 bg-base-100/90 backdrop-blur border-b border-base-300">
-    <nav class="navbar max-w-6xl mx-auto px-6" aria-label="Main">
+  <div class="pb-banner">
+    <div class="max-w-6xl mx-auto px-6 py-2.5 flex flex-wrap items-center justify-center sm:justify-between gap-2 text-center sm:text-left">
+      <p class="flex items-center gap-2"><span class="inline-block h-1.5 w-1.5 rounded-full bg-cyan-300 shrink-0" aria-hidden="true"></span><span>Our flagship research worksuite <strong>THE EYE</strong> is live in production.</span></p>
+      <a href="https://app.anagumai.com" rel="noopener">Explore app.anagumai.com &rarr;</a>
+    </div>
+  </div>
+
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200">
+    <nav class="navbar max-w-6xl mx-auto px-6 min-h-16" aria-label="Main">
       <div class="navbar-start">
         <div class="dropdown md:hidden">
           <button tabindex="0" class="btn btn-ghost btn-square" aria-label="Open menu">
             <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16"/></svg>
           </button>
-          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow bg-base-100 rounded-box w-56 border border-base-300">
+          <ul tabindex="0" class="menu menu-sm dropdown-content mt-3 p-2 shadow-lg bg-white rounded-box w-60 border border-slate-200">
             <li><a href="/">Home</a></li>
             <li><details><summary>Services</summary>
               <ul>
                 <li><a href="/solutions">All services</a></li>
-                <li><a href="/services/web-mobile">Web & Mobile</a></li>
+                <li><a href="/services/web-mobile">Web &amp; Mobile</a></li>
                 <li><a href="/ai-agents">Verifiable AI Systems</a></li>
                 <li><a href="/ai-automations">Workflow Automations</a></li>
               </ul>
@@ -92,16 +99,16 @@
           </ul>
         </div>
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover">
-          <span class="text-xl font-extrabold tracking-tight whitespace-nowrap">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-8 w-8 rounded-lg object-cover border border-slate-200">
+          <span class="text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap">Anagum AI</span>
         </a>
       </div>
       <div class="navbar-center hidden md:flex">
-        <ul class="menu menu-horizontal px-1 font-medium">
+        <ul class="menu menu-horizontal px-1 text-sm font-medium text-slate-700 gap-0.5">
           <li><details><summary>Services</summary>
-            <ul class="p-2 shadow bg-base-100 rounded-box w-64 border border-base-300">
+            <ul class="p-2 shadow-lg bg-white rounded-box w-64 border border-slate-200">
               <li><a href="/solutions">All services</a></li>
-              <li><a href="/services/web-mobile">Web & Mobile Engineering</a></li>
+              <li><a href="/services/web-mobile">Web &amp; Mobile Engineering</a></li>
               <li><a href="/ai-agents">Verifiable AI Systems</a></li>
               <li><a href="/ai-automations">Workflow Automations</a></li>
             </ul>
@@ -110,91 +117,102 @@
           <li><a href="/about">About</a></li>
           <li><a href="/careers">Careers</a></li>
           <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/contact" aria-current="page">Contact</a></li>
+          <li><a href="/contact" aria-current="page" class="text-slate-950 font-semibold">Contact</a></li>
         </ul>
       </div>
-      <div class="navbar-end">
-        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
+      <div class="navbar-end gap-2">
+        <a class="btn btn-ghost btn-sm hidden lg:inline-flex text-slate-700" href="https://app.anagumai.com" rel="noopener">THE EYE</a>
+        <a class="btn btn-primary btn-sm hidden sm:inline-flex" href="#scope">Book a scoping call</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
     <section class="band-dark" data-hero>
-      <div class="max-w-6xl mx-auto px-6 py-12 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6 py-14 lg:py-20">
         <nav aria-label="Breadcrumb">
-          <ol class="flex flex-wrap items-center gap-2 text-sm text-slate-400">
-            <li><a class="underline decoration-slate-500/50 underline-offset-4 hover:text-slate-200" href="/">Home</a></li>
+          <ol class="flex flex-wrap items-center gap-2 text-xs font-mono uppercase tracking-wider text-slate-400">
+            <li><a class="hover:text-slate-200" href="/">Home</a></li>
             <li aria-hidden="true">/</li>
             <li aria-current="page" class="text-slate-200">Contact</li>
           </ol>
         </nav>
         <div class="max-w-3xl pt-8" data-hero-copy>
-          <h1 class="text-3xl lg:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Contact Anagum AI</h1>
-          <p class="pt-5 text-lg text-slate-300">Start a client project, get support for an Anagum AI app, or ask about custom web platforms, mobile apps and verifiable AI. Pick the channel that fits and you will hear from a human, not a bot queue.</p>
+          <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight text-balance text-white">Contact Anagum AI</h1>
+          <p class="pt-5 text-base sm:text-lg leading-relaxed text-slate-300">Start a client project, request product support for THE EYE, or scope a custom web, mobile, or verifiable AI build. Every inquiry is read directly by an engineer.</p>
         </div>
       </div>
     </section>
 
     <section>
       <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div class="grid gap-5 md:grid-cols-3" data-reveal>
-          <article class="card bg-primary text-primary-content">
-            <div class="card-body">
-              <h2 class="card-title">Book 20 minutes</h2>
-              <p class="text-primary-content/85">A scoping call about your bottleneck or roadmap. Leave with next steps and an honest verdict on fit.</p>
-              <div class="card-actions pt-2">
-                <a class="btn btn-accent w-full" data-magnet href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
-              </div>
+        <div class="grid gap-6 md:grid-cols-3" data-reveal>
+          <article class="rounded-2xl bg-primary text-white p-7 flex flex-col justify-between gap-6 border border-slate-800">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-cyan-300">Direct call</p>
+              <h2 class="pt-2 text-xl font-bold">Book 20 minutes</h2>
+              <p class="pt-2 text-sm leading-relaxed text-slate-300">A scoping call about your bottleneck or roadmap. Leave with concrete next steps and an honest verdict on fit.</p>
             </div>
+            <a class="btn btn-accent w-full" data-magnet href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">Book a scoping call</a>
           </article>
-          <article class="card bg-base-100 border border-base-300">
-            <div class="card-body">
-              <h2 class="card-title">Send a brief</h2>
-              <p class="text-base-content/70">Prefer writing? Three lines are enough: what hurts, what systems are involved, and when you need it.</p>
-              <div class="card-actions pt-2">
-                <a class="btn btn-outline w-full" href="mailto:sales@anagumai.com?subject=Project%20brief%20for%20Anagum%20AI">Email sales@anagumai.com</a>
-              </div>
+          <article class="pb-card p-7 flex flex-col justify-between gap-6">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Sales &amp; scoping</p>
+              <h2 class="pt-2 text-xl font-bold text-slate-900">Send a brief</h2>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Prefer email? Three lines are enough: what hurts, what systems are involved, and when you need it shipped.</p>
             </div>
+            <a class="btn btn-outline border-slate-300 w-full" href="mailto:sales@anagumai.com?subject=Project%20brief%20for%20Anagum%20AI">Email sales@anagumai.com</a>
           </article>
-          <article class="card bg-base-100 border border-base-300">
-            <div class="card-body">
-              <h2 class="card-title">Support</h2>
-              <p class="text-base-content/70">Already working with us, or need help with a system we shipped? Reach the team that built it.</p>
-              <div class="card-actions pt-2">
-                <a class="btn btn-outline w-full" href="mailto:support@anagumai.com?subject=Support%20request%20for%20Anagum%20AI">Email support@anagumai.com</a>
-              </div>
+          <article class="pb-card p-7 flex flex-col justify-between gap-6">
+            <div>
+              <p class="text-xs font-mono uppercase tracking-wider text-slate-500">Clients &amp; THE EYE</p>
+              <h2 class="pt-2 text-xl font-bold text-slate-900">Support</h2>
+              <p class="pt-2 text-sm leading-relaxed text-slate-600">Already working with us, or need help with THE EYE or a system we built? Reach the engineering team directly.</p>
             </div>
+            <a class="btn btn-outline border-slate-300 w-full" href="mailto:support@anagumai.com?subject=Support%20request%20for%20Anagum%20AI">Email support@anagumai.com</a>
           </article>
         </div>
       </div>
     </section>
 
-    <section id="scope">
-      <div class="max-w-3xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">Start a client project</h2>
-          <p class="pt-3 text-lg text-base-content/70">Tell us what you want to build. Project inquiries go to <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:sales@anagumai.com">sales@anagumai.com</a>; users of Anagum AI apps get help at <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="mailto:support@anagumai.com">support@anagumai.com</a>.</p>
-        </div>
-        <div class="card bg-base-100 border border-base-300 shadow-sm mt-8" data-reveal>
-          <div class="card-body">
+    <!-- ProBlocks Split Contact Form Section -->
+    <section id="scope" class="band-tinted">
+      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-24">
+        <div class="grid gap-10 lg:grid-cols-12 items-start">
+          <div class="lg:col-span-5 space-y-6" data-reveal>
+            <div>
+              <p class="pb-eyebrow">Project inquiry</p>
+              <h2 class="pt-3 text-2xl sm:text-3xl font-extrabold tracking-tight leading-tight text-slate-900">Start a client project</h2>
+              <p class="pt-3 text-base leading-relaxed text-slate-600">Tell us what you are building. Project inquiries route to <a class="font-semibold text-secondary hover:underline" href="mailto:sales@anagumai.com">sales@anagumai.com</a>; product support routes to <a class="font-semibold text-secondary hover:underline" href="mailto:support@anagumai.com">support@anagumai.com</a>.</p>
+            </div>
+            <div class="pb-card p-6 space-y-4">
+              <h3 class="text-sm font-bold uppercase tracking-wider text-slate-900">What happens next</h3>
+              <ol class="grid gap-4 text-sm text-slate-600">
+                <li class="flex items-start gap-3"><span class="pb-timeline-num">01</span><div><strong class="text-slate-900 block">Engineer review</strong>Every brief is read by a senior engineer within one business day.</div></li>
+                <li class="flex items-start gap-3"><span class="pb-timeline-num">02</span><div><strong class="text-slate-900 block">20-minute scoping call</strong>We clarify constraints, integrations, and timeline.</div></li>
+                <li class="flex items-start gap-3"><span class="pb-timeline-num">03</span><div><strong class="text-slate-900 block">Fixed written quote</strong>Delivered within 48 hours with milestones and exclusions.</div></li>
+              </ol>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 pb-card p-6 sm:p-8" data-reveal>
             <form id="scope-form" novalidate>
               <div class="grid gap-5 sm:grid-cols-2">
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Full name</legend>
-                  <input class="input w-full" type="text" id="scope-name" name="name" autocomplete="name" maxlength="120" required>
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Work email</legend>
-                  <input class="input w-full" type="email" id="scope-email" name="email" autocomplete="email" maxlength="120" required>
-                </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">Company / Organization <span class="font-normal text-base-content/60">(optional)</span></legend>
-                  <input class="input w-full" type="text" id="scope-company" name="company" autocomplete="organization" maxlength="120">
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Project category</legend>
-                  <select class="select w-full" id="scope-category" name="category" required>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-name">Full name</label>
+                  <input class="pb-input" type="text" id="scope-name" name="name" autocomplete="name" maxlength="120" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-email">Work email</label>
+                  <input class="pb-input" type="email" id="scope-email" name="email" autocomplete="email" maxlength="120" required>
+                </div>
+                <div class="sm:col-span-2">
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-company">Company / Organization <span class="font-normal text-slate-500">(optional)</span></label>
+                  <input class="pb-input" type="text" id="scope-company" name="company" autocomplete="organization" maxlength="120">
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-category">Project category</label>
+                  <select class="pb-select" id="scope-category" name="category" required>
                     <option value="">Choose a category</option>
                     <option value="Custom Web Platform">Custom Web Platform</option>
                     <option value="iOS / Android Mobile App">iOS / Android Mobile App</option>
@@ -202,97 +220,80 @@
                     <option value="Workflow Automation & Integration">Workflow Automation &amp; Integration</option>
                     <option value="Product Support / Partnership">Product Support / Partnership</option>
                   </select>
-                </fieldset>
-                <fieldset class="fieldset">
-                  <legend class="fieldset-legend">Project stage</legend>
-                  <select class="select w-full" id="scope-stage" name="stage" required>
+                </div>
+                <div>
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-stage">Project stage</label>
+                  <select class="pb-select" id="scope-stage" name="stage" required>
                     <option value="">Choose a stage</option>
                     <option value="New 0-to-1 Build">New 0-to-1 Build</option>
                     <option value="Modernize / Replace Legacy Tool">Modernize / Replace Legacy Tool</option>
                     <option value="Add AI to Existing Software">Add AI to Existing Software</option>
                     <option value="Ongoing Engineering Support">Ongoing Engineering Support</option>
                   </select>
-                </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">NDA required first?</legend>
-                  <div class="flex gap-6 pt-1">
-                    <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="nda" value="No" class="radio radio-primary" checked> No</label>
-                    <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="nda" value="Yes" class="radio radio-primary"> Yes</label>
+                </div>
+                <fieldset class="sm:col-span-2">
+                  <legend class="block text-sm font-semibold text-slate-900 pb-2">NDA required first?</legend>
+                  <div class="flex gap-6 text-sm text-slate-700">
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="nda" value="No" class="radio radio-primary radio-sm" checked> No</label>
+                    <label class="flex items-center gap-2 cursor-pointer"><input type="radio" name="nda" value="Yes" class="radio radio-primary radio-sm"> Yes</label>
                   </div>
                 </fieldset>
-                <fieldset class="fieldset sm:col-span-2">
-                  <legend class="fieldset-legend">Brief description</legend>
-                  <textarea class="textarea w-full" id="scope-brief" name="brief" rows="4" maxlength="3000" placeholder="What hurts, what systems are involved, and when you need it." required></textarea>
-                </fieldset>
+                <div class="sm:col-span-2">
+                  <label class="block text-sm font-semibold text-slate-900 pb-1.5" for="scope-brief">Brief description</label>
+                  <textarea class="pb-textarea" id="scope-brief" name="brief" rows="4" maxlength="3000" placeholder="What hurts, what systems are involved, and when you need it." required></textarea>
+                </div>
               </div>
-              <p id="scope-status" class="pt-3 text-sm text-base-content/70" role="status" aria-live="polite"></p>
-              <div class="card-actions justify-start pt-4">
+              <p id="scope-status" class="pt-3 text-sm text-slate-700 font-medium" role="status" aria-live="polite"></p>
+              <div class="pt-4 flex flex-wrap items-center justify-between gap-4">
                 <button type="button" id="scope-submit" class="btn btn-primary" data-magnet>Send project inquiry</button>
+                <p class="text-xs text-slate-500">Or write directly to <a class="underline hover:text-slate-800" href="mailto:sales@anagumai.com">sales@anagumai.com</a></p>
               </div>
-              <p class="pt-3 text-sm text-base-content/60">Prefer email? Write to <a class="underline underline-offset-4" href="mailto:sales@anagumai.com?subject=Project%20inquiry%20for%20Anagum%20AI">sales@anagumai.com</a>, or <a class="underline underline-offset-4" href="mailto:support@anagumai.com?subject=Support%20request%20for%20Anagum%20AI">support@anagumai.com</a> for product support.</p>
             </form>
           </div>
         </div>
       </div>
     </section>
-
-    <section class="bg-base-200">
-      <div class="max-w-6xl mx-auto px-6 py-16 lg:py-20">
-        <div data-reveal>
-          <h2 class="text-2xl lg:text-3xl font-extrabold tracking-tight leading-tight">What happens next</h2>
-        </div>
-        <ol class="steps steps-vertical md:steps-horizontal w-full pt-8" data-reveal>
-          <li class="step step-primary font-semibold">We read your brief</li>
-          <li class="step step-primary font-semibold">20-minute call</li>
-          <li class="step step-primary font-semibold">Roadmap and estimate</li>
-        </ol>
-        <p class="pt-8 text-lg text-base-content/70 max-w-3xl" data-reveal>Every brief is read by an engineer. If we can help, you get an architecture scope, a timeline and a fixed estimate. If we cannot help, whether it is the wrong tool, timing or partner, we tell you on the call and point you in a better direction.</p>
-        <div class="pt-6" data-reveal>
-          <a class="font-semibold text-secondary underline decoration-secondary/30 underline-offset-4 hover:decoration-secondary" href="/about">More about how we work</a>
-        </div>
-      </div>
-    </section>
   </main>
 
-  <footer class="bg-neutral text-neutral-content">
+  <footer class="bg-[#060d1d] text-slate-300 border-t border-slate-800">
     <div class="max-w-6xl mx-auto px-6 py-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
-      <nav class="grid gap-3 content-start justify-items-start" aria-label="Footer">
+      <div class="space-y-3">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
-          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-10 w-10 rounded-lg object-cover">
-          <span class="text-lg font-extrabold">Anagum AI</span>
+          <img src="/images/logo-mark.jpg" alt="" width="370" height="340" class="h-9 w-9 rounded-lg object-cover border border-slate-700">
+          <span class="text-lg font-extrabold text-white">Anagum AI</span>
         </a>
-        <p class="text-sm text-neutral-content/70 max-w-xs">A software development company building production web platforms, mobile apps, and verifiable AI systems.</p>
+        <p class="text-sm leading-relaxed text-slate-400 max-w-xs">A software development company and product studio building production web platforms, mobile apps, and verifiable AI systems.</p>
+      </div>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer site">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Company</h3>
+        <a class="hover:text-white transition-colors" href="/">Home</a>
+        <a class="hover:text-white transition-colors" href="/about">About</a>
+        <a class="hover:text-white transition-colors" href="/careers">Careers</a>
+        <a class="hover:text-white transition-colors" href="/#faq">FAQ</a>
+        <a class="hover:text-white transition-colors" href="/pricing">Pricing</a>
+        <a class="hover:text-white transition-colors" href="/contact">Contact</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer site">
-        <h3 class="footer-title">Site</h3>
-        <a class="link link-hover" href="/">Home</a>
-        <a class="link link-hover" href="/about">About</a>
-        <a class="link link-hover" href="/careers">Careers</a>
-        <a class="link link-hover" href="/#faq">FAQ</a>
-        <a class="link link-hover" href="/pricing">Pricing</a>
-        <a class="link link-hover" href="/contact">Contact</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer services">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Engineering</h3>
+        <a class="hover:text-white transition-colors" href="/services/web-mobile">Web &amp; Mobile Development</a>
+        <a class="hover:text-white transition-colors" href="/ai-agents">Verifiable AI Systems</a>
+        <a class="hover:text-white transition-colors" href="/ai-automations">Workflow Automations</a>
+        <a class="hover:text-white transition-colors" href="/products">Our Products</a>
+        <a class="hover:text-white transition-colors" href="/solutions">All Solutions</a>
       </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer services">
-        <h3 class="footer-title">Services</h3>
-        <a class="link link-hover" href="/services/web-mobile">Web &amp; Mobile Development</a>
-        <a class="link link-hover" href="/ai-agents">AI Systems &amp; Agents</a>
-        <a class="link link-hover" href="/ai-automations">Workflow Automations</a>
-        <a class="link link-hover" href="/products">Our Products</a>
-        <a class="link link-hover" href="/solutions">All Solutions</a>
-      </nav>
-      <nav class="grid gap-2 content-start justify-items-start" aria-label="Footer contact">
-        <h3 class="footer-title">Contact</h3>
-        <a class="link link-hover" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
-        <a class="link link-hover" href="mailto:support@anagumai.com">support@anagumai.com</a>
-        <a class="link link-hover" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
-        <a class="link link-hover" href="/privacy">Privacy Policy</a>
-        <a class="link link-hover" href="/terms">Terms of Service</a>
+      <nav class="grid gap-2 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-mono font-semibold uppercase tracking-wider text-slate-400 pb-1">Contact &amp; Legal</h3>
+        <a class="hover:text-white transition-colors" href="mailto:sales@anagumai.com">sales@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="mailto:support@anagumai.com">support@anagumai.com</a>
+        <a class="hover:text-white transition-colors" href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">Anagum AI on LinkedIn</a>
+        <a class="hover:text-white transition-colors" href="/privacy">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="/terms">Terms of Service</a>
       </nav>
     </div>
-    <div class="border-t border-neutral-content/20">
-      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-sm text-neutral-content/60">
-        <span>© 2026 Anagum AI</span>
-        <span>Custom web, mobile, and AI software.</span>
+    <div class="border-t border-slate-800/80">
+      <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-slate-500">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Custom web, mobile, and verifiable AI software.</span>
       </div>
     </div>
   </footer>
