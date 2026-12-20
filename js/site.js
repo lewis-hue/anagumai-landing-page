@@ -74,7 +74,62 @@
     });
   }
 
+  function initLazyDemos() {
+    var players = document.querySelectorAll("[data-demo-player]");
+    if (!players.length) return;
+    function hydrate(player) {
+      if (player.getAttribute("data-demo-loaded") === "1") return;
+      player.setAttribute("data-demo-loaded", "1");
+      var video = player.querySelector("video[data-demo-video]");
+      if (!video) return;
+      video.querySelectorAll("source[data-src]").forEach(function (src) {
+        src.setAttribute("src", src.getAttribute("data-src"));
+        src.removeAttribute("data-src");
+      });
+      video.load();
+      var captionEl = player.querySelector("[data-demo-caption]");
+      var rawCues = player.getAttribute("data-cues");
+      if (captionEl && rawCues) {
+        try {
+          var cues = JSON.parse(rawCues);
+          video.addEventListener("timeupdate", function () {
+            var t = video.currentTime || 0;
+            for (var i = 0; i < cues.length; i++) {
+              if (t >= cues[i].start && t < cues[i].end) {
+                if (captionEl.textContent !== cues[i].text) {
+                  captionEl.textContent = cues[i].text;
+                }
+                return;
+              }
+            }
+          });
+        } catch (_) {
+          // Ignore malformed cues
+        }
+      }
+    }
+    if (typeof IntersectionObserver === "undefined") {
+      players.forEach(hydrate);
+      return;
+    }
+    var observer = new IntersectionObserver(
+      function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            hydrate(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: "300px 0px 300px 0px", threshold: 0.01 }
+    );
+    players.forEach(function (player) {
+      observer.observe(player);
+    });
+  }
+
   function init() {
+    initLazyDemos();
     initMagnet();
     if (reducedMotion()) return;
     if (typeof window.gsap === "undefined") return;
