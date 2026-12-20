@@ -49,12 +49,12 @@
   function initHero(gsap) {
     var hero = document.querySelector("[data-hero]");
     if (!hero) return;
+    // Keep hero headline visible at opacity 1 on first paint (protects LCP & Speed Index)
+    // while keeping subtle staggered entrance on the interactive trace card.
     var timeline = gsap.timeline({ defaults: { ease: "power2.out" } });
     timeline
-      .from("[data-hero-copy] > *", { y: 26, opacity: 0, duration: 0.7, stagger: 0.09 })
-      .from("[data-trace]", { y: 26, opacity: 0, duration: 0.8 }, "-=0.45")
-      .from("[data-trace] .trace-step", { opacity: 0, x: -10, duration: 0.45, stagger: 0.28 })
-      .from("[data-trace] .trace-verdict", { opacity: 0, duration: 0.5 }, "-=0.1");
+      .from("[data-trace]", { y: 12, duration: 0.45 })
+      .from("[data-trace] .trace-step", { x: -6, duration: 0.35, stagger: 0.14 }, "-=0.25");
   }
 
   function initMagnet() {
