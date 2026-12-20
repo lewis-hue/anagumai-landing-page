@@ -37,13 +37,50 @@
   function initReveals(gsap) {
     document.querySelectorAll("[data-reveal]").forEach(function (el) {
       gsap.from(el, {
-        y: 22,
+        y: 28,
         opacity: 0,
-        duration: 0.7,
-        ease: "power2.out",
+        duration: 0.72,
+        ease: "power3.out",
         scrollTrigger: { trigger: el, start: "top 88%", once: true }
       });
     });
+  }
+
+  function initTaglineReveal() {
+    var containers = document.querySelectorAll("[data-tagline-reveal]");
+    if (!containers.length) return;
+    if (reducedMotion()) {
+      containers.forEach(function (c) {
+        c.querySelectorAll(".tagline-word").forEach(function (w) { w.classList.add("is-lit"); });
+      });
+      return;
+    }
+    var ticking = false;
+    function update() {
+      ticking = false;
+      var vh = window.innerHeight || 800;
+      containers.forEach(function (container) {
+        var rect = container.getBoundingClientRect();
+        var words = container.querySelectorAll(".tagline-word");
+        if (!words.length) return;
+        var progress = (vh * 0.82 - rect.top) / (vh * 0.52);
+        var clamped = Math.max(0, Math.min(1, progress));
+        var litCount = Math.round(clamped * words.length);
+        for (var i = 0; i < words.length; i++) {
+          if (i < litCount) words[i].classList.add("is-lit");
+          else words[i].classList.remove("is-lit");
+        }
+      });
+    }
+    function schedule() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(update);
+      }
+    }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", schedule, { passive: true });
+    update();
   }
 
   function initHero(gsap) {
@@ -130,6 +167,7 @@
 
   function init() {
     initLazyDemos();
+    initTaglineReveal();
     initMagnet();
     if (reducedMotion()) return;
     if (typeof window.gsap === "undefined") return;

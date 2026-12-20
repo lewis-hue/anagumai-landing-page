@@ -70,8 +70,67 @@ html {
 body {
   background: var(--bg-light);
   color: var(--ink-primary);
-  line-height: 1.6;
+  line-height: 1.65;
+  word-spacing: 0.012em;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+h1, h2, h3 {
+  word-spacing: 0.015em;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.tagline-word {
+  display: inline-block;
+  opacity: 0.28;
+  transition: opacity 500ms cubic-bezier(0.22, 1, 0.36, 1), color 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: opacity;
+}
+
+.tagline-word.is-lit {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tagline-word {
+    opacity: 1 !important;
+    transition: none !important;
+  }
+}
+
+@keyframes anagumSignalFlow {
+  from { stroke-dashoffset: 180; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes anagumNodePulse {
+  0%, 100% { opacity: 0.65; }
+  50% { opacity: 1; }
+}
+
+.anagum-signal-line {
+  stroke-dasharray: 12 28;
+  animation: anagumSignalFlow 3.2s linear infinite;
+}
+
+.anagum-signal-line-alt {
+  stroke-dasharray: 10 30;
+  animation: anagumSignalFlow 3.8s linear infinite;
+  animation-delay: -1.1s;
+}
+
+.anagum-node-pulse {
+  animation: anagumNodePulse 3s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anagum-signal-line, .anagum-signal-line-alt, .anagum-node-pulse {
+    animation: none !important;
+  }
 }
 
 ::selection {
