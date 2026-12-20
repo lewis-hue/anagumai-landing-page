@@ -4,12 +4,14 @@
   themes: false;
 }
 
-/* Granola.ai-inspired Editorial Design System for Anagum AI:
-   Newsreader editorial serif for display headlines, Inter for optical UI clarity,
+/* Granola.ai-matched Typography System for Anagum AI:
+   Plus Jakarta Sans for warm humanist-grotesque display headings (Granola Quadrant Notepad twin),
+   DM Sans for crisp optical UI & body copy (Granola KMR Melange Grotesk twin),
    JetBrains Mono reserved strictly for tabular technical specs and coordinates. */
 @theme {
-  --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
 }
 
@@ -87,27 +89,29 @@ body {
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
 }
 
-/* Editorial Newsreader Display Serif for all main H1 & H2 headings */
+/* Granola-matched Plus Jakarta Sans display typography for all main H1 & H2 headings */
 .font-serif,
 main h1,
 main h2 {
-  font-family: var(--font-serif);
-  font-weight: 400;
+  font-family: var(--font-display);
+  font-weight: 600;
   color: var(--ink-heading);
-  letter-spacing: -0.025em;
+  letter-spacing: -0.032em;
   text-wrap: balance;
 }
 
 main h1 {
-  line-height: 1.03;
+  line-height: 1.06;
 }
 
 main h2 {
-  line-height: 1.1;
+  line-height: 1.12;
 }
 
 main h3 {
-  letter-spacing: -0.015em;
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
   color: var(--ink-heading);
   text-wrap: balance;
 }
@@ -860,6 +864,69 @@ p {
   outline: none;
   border-color: var(--moss);
   box-shadow: 0 0 0 3px rgba(91, 111, 0, 0.14);
+}
+
+.granola-file-input {
+  width: 100%;
+  border: 1px solid var(--line-light-strong);
+  border-radius: 0.85rem;
+  background: #ffffff;
+  color: var(--ink-primary);
+  padding: 0.48rem 0.65rem;
+  font-size: 0.875rem;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.granola-file-input::file-selector-button {
+  margin-right: 0.85rem;
+  border: 1px solid var(--line-light-strong);
+  border-radius: 9999px;
+  background: var(--bg-tinted);
+  color: var(--ink-heading);
+  padding: 0.4rem 0.9rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.granola-file-input::file-selector-button:hover {
+  background: var(--bg-stone);
+  border-color: rgba(71, 67, 42, 0.36);
+}
+
+.granola-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--ink-tertiary);
+}
+
+.granola-breadcrumb a {
+  color: var(--ink-secondary);
+  transition: color 0.16s ease;
+}
+
+.granola-breadcrumb a:hover {
+  color: var(--moss-hover);
+}
+
+.granola-closing-card {
+  border-radius: 1.75rem;
+  border: 1px solid var(--line-light);
+  background: var(--bg-tinted);
+  padding: 2.5rem 2rem;
+}
+
+@media (min-width: 640px) {
+  .granola-closing-card {
+    padding: 3.5rem 3.25rem;
+  }
 }
 
 /* ---- Granola Light Warm Footer + Giant Wordmark ---- */

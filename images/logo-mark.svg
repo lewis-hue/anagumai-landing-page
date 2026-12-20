@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Anagum AI">
+  <rect width="64" height="64" rx="14" fill="#F7F7F2"/>
+  <rect x="0.75" y="0.75" width="62.5" height="62.5" rx="13.25" stroke="#E6E4DA" stroke-width="1.5"/>
+  <!-- Outer faceted A-frame in warm Granola charcoal -->
+  <path d="M32 10L41.5 28L38.2 35.5L47 38.5L54 53H44.2L39.6 43.2L32 45.2L24.4 43.2L19.8 53H10L17 38.5L25.8 35.5L22.5 28L32 10Z" stroke="#161614" stroke-width="2.4" stroke-linejoin="round"/>
+  <!-- Inner apex chevron -->
+  <path d="M32 23.5L38.2 36.2L32 39.2L25.8 36.2L32 23.5Z" stroke="#161614" stroke-width="2" stroke-linejoin="round" fill="#FBFBF8"/>
+  <!-- Olive-moss neural connection lines -->
+  <path d="M32 19L18.5 47.5M32 19L45.5 47.5M32 36.5L18.5 47.5M32 36.5L45.5 47.5" stroke="#5B6F00" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Olive-moss accent nodes -->
+  <circle cx="32" cy="19" r="3.4" fill="#5B6F00"/>
+  <circle cx="32" cy="36.5" r="3.6" fill="#5B6F00"/>
+  <circle cx="18.5" cy="47.5" r="3" fill="#161614"/>
+  <circle cx="45.5" cy="47.5" r="3" fill="#161614"/>
+  <circle cx="32" cy="19" r="1.2" fill="#D1FE17"/>
+  <circle cx="32" cy="36.5" r="1.3" fill="#D1FE17"/>
+</svg>
