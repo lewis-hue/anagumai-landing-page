@@ -75,7 +75,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261219d">
+  <link rel="stylesheet" href="/styles.css?v=20261220a">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
@@ -157,8 +157,32 @@
             </div>
           </div>
           <div class="lg:col-span-6">
-            <div class="framed">
-              <img src="/images/studio-product-review.jpg" alt="Team reviewing THE EYE verifiable research outputs and citations" width="1280" height="720" fetchpriority="high" class="aspect-[16/10] object-cover">
+            <div
+              class="overflow-hidden rounded-xl border border-white/15 bg-[#090a0f]"
+              data-demo-player
+              data-cues='[{"start":0,"end":8,"text":"Describe a custom workflow in plain words and build directly on your vault."},{"start":8,"end":18,"text":"Engineered on your data spine. Schema validated, permissions scoped, and audit logs wired."},{"start":18,"end":26,"text":"Ready for your team. Visible only to the workspace roles you authorize."},{"start":26,"end":38,"text":"Real AI execution, zero extra API setup. Built natively on THE EYE."},{"start":38,"end":46,"text":"Unified billing and governance. Every run draws transparently from pooled team credits."}]'
+            >
+              <div class="flex items-center justify-between gap-2 border-b border-white/10 bg-[#0c0e14] px-3.5 py-2 font-mono text-[11px] text-slate-400">
+                <span class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>THE EYE · live workflow (45s)</span>
+                <span>1080p</span>
+              </div>
+              <div class="relative aspect-video w-full bg-slate-950">
+                <video
+                  data-demo-video
+                  class="h-full w-full object-cover"
+                  controls
+                  playsinline
+                  preload="metadata"
+                  poster="/videos/the-eye-custom-apps-1080p.webp"
+                  aria-label="THE EYE live workspace walkthrough showing plain-English workflow creation, approval gates, and pooled credit metering"
+                >
+                  <source data-src="/videos/the-eye-custom-apps-1080p.mp4" type="video/mp4">
+                  <source data-src="/videos/the-eye-custom-apps-1080p.webm" type="video/webm">
+                </video>
+              </div>
+              <div class="flex min-h-[56px] items-center border-t border-white/10 bg-[#0f172a] px-4 py-2" aria-live="polite">
+                <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-slate-100">Describe a custom workflow in plain words and build directly on your vault.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -242,6 +266,6 @@
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js?v=20261219d" defer></script>
+  <script src="/js/site.js?v=20261220a" defer></script>
 </body>
 </html>

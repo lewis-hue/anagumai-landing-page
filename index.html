@@ -93,7 +93,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261219d">
+  <link rel="stylesheet" href="/styles.css?v=20261220a">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
@@ -274,22 +274,33 @@
               </div>
             </div>
 
-            <!-- Cropped Light-Mode Source Writer + Literature Vault Vignette -->
-            <div class="lg:col-span-5 bg-slate-50 border-t lg:border-t-0 lg:border-l border-slate-200 p-6 sm:p-8 flex flex-col justify-center">
-              <div class="vignette-light">
-                <div class="vignette-bar">
-                  <span>source-writer · review-draft.md</span>
-                  <span>2 verified passages</span>
+            <!-- Live Interactive Product Video (THE EYE Custom Apps on Data Spine) -->
+            <div class="lg:col-span-5 bg-slate-950 border-t lg:border-t-0 lg:border-l border-slate-200 p-5 sm:p-6 flex flex-col justify-center">
+              <div
+                class="overflow-hidden rounded-xl border border-white/15 bg-[#090a0f]"
+                data-demo-player
+                data-cues='[{"start":0,"end":8,"text":"Describe a custom workflow in plain words and build directly on your vault."},{"start":8,"end":18,"text":"Engineered on your data spine. Schema validated, permissions scoped, and audit logs wired."},{"start":18,"end":26,"text":"Ready for your team. Visible only to the workspace roles you authorize."},{"start":26,"end":38,"text":"Real AI execution, zero extra API setup. Built natively on THE EYE."},{"start":38,"end":46,"text":"Unified billing and governance. Every run draws transparently from pooled team credits."}]'
+              >
+                <div class="flex items-center justify-between gap-2 border-b border-white/10 bg-[#0c0e14] px-3.5 py-2 font-mono text-[11px] text-slate-400">
+                  <span class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true"></span>THE EYE · live workflow (45s)</span>
+                  <span>1080p</span>
                 </div>
-                <div class="p-5 space-y-4 text-xs sm:text-[13px] leading-relaxed">
-                  <div class="space-y-2">
-                    <p class="font-mono text-[10px] uppercase tracking-wider text-slate-400">Live Draft Canvas</p>
-                    <p class="text-slate-800">Workspace exports remain isolated by tenant prefix and expire within 90 days <span class="vignette-cite">[1] Policy §4.2</span> with mandatory workspace admin sign-off before external dispatch <span class="vignette-cite">[2] Audit R-09</span>.</p>
-                  </div>
-                  <div class="rounded-md border border-amber-200 bg-amber-50/80 p-3.5 space-y-1.5">
-                    <p class="font-mono text-[10px] uppercase tracking-wider text-amber-800">Literature Vault · Highlighted Source</p>
-                    <p class="text-amber-950">&ldquo;Section 4.2: All tenant records enforce row-level security and expire signed export links within 90 calendar days.&rdquo;</p>
-                  </div>
+                <div class="relative aspect-video w-full bg-slate-950">
+                  <video
+                    data-demo-video
+                    class="h-full w-full object-cover"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="/videos/the-eye-custom-apps-1080p.webp"
+                    aria-label="THE EYE live workspace walkthrough showing plain-English workflow creation, approval gates, and pooled credit metering"
+                  >
+                    <source data-src="/videos/the-eye-custom-apps-1080p.mp4" type="video/mp4">
+                    <source data-src="/videos/the-eye-custom-apps-1080p.webm" type="video/webm">
+                  </video>
+                </div>
+                <div class="flex min-h-[56px] items-center border-t border-white/10 bg-[#0f172a] px-4 py-2" aria-live="polite">
+                  <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-slate-100">Describe a custom workflow in plain words and build directly on your vault.</p>
                 </div>
               </div>
             </div>
@@ -412,6 +423,13 @@
             <div><p class="font-mono text-slate-400">DATA</p><p class="pt-1 font-medium text-slate-900">PostgreSQL, Redis</p></div>
             <div><p class="font-mono text-slate-400">CLOUD</p><p class="pt-1 font-medium text-slate-900">GCP Cloud Run, AWS</p></div>
             <div><p class="font-mono text-slate-400">QUALITY</p><p class="pt-1 font-medium text-slate-900">CI/CD, Eval Suites</p></div>
+          </div>
+          <div class="mt-6 pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
+            <p class="text-sm text-slate-600">See this three-agent architecture running live inside THE EYE or scope a dedicated deployment for your organization.</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <a class="inline-flex items-center rounded-md bg-slate-950 px-4 py-2 text-xs font-medium text-white hover:bg-slate-800 transition-colors" href="https://app.anagumai.com" rel="noopener">Try THE EYE &rarr;</a>
+              <a class="inline-flex items-center rounded-md border border-slate-300 bg-white px-4 py-2 text-xs font-medium text-slate-900 hover:bg-slate-50 transition-colors" href="/contact#scope">Book a 20-min scoping call</a>
+            </div>
           </div>
         </div>
       </div>
@@ -648,8 +666,8 @@
             <p class="text-base sm:text-lg leading-relaxed text-slate-400 max-w-2xl">Speak directly with a senior engineer. Leave with a clear architecture scope, a fixed written USD quote within 48 hours, and an honest verdict on fit.</p>
           </div>
           <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3">
-            <a class="inline-flex items-center justify-center rounded-md bg-white px-5 py-3 text-sm font-medium text-slate-950 hover:bg-slate-100 transition-colors" data-magnet href="/contact#scope">Book a scoping call</a>
-            <!--email_off--><a class="inline-flex items-center justify-center rounded-md border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition-colors" href="mailto:sales@anagumai.com?subject=Scoping%20call%20request%20for%20Anagum%20AI">sales@anagumai.com</a><!--/email_off-->
+            <a class="inline-flex items-center justify-center rounded-md bg-white px-5 py-3 text-sm font-medium text-slate-950 hover:bg-slate-100 transition-colors" data-magnet href="/contact#scope">Book a 20-min scoping call</a>
+            <a class="inline-flex items-center justify-center rounded-md border border-white/15 bg-white/5 px-5 py-3 text-sm font-medium text-white hover:bg-white/10 transition-colors" href="https://app.anagumai.com" rel="noopener">Try THE EYE &rarr;</a>
           </div>
         </div>
       </div>
@@ -700,7 +718,7 @@
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js?v=20261219d" defer></script>
+  <script src="/js/site.js?v=20261220a" defer></script>
   <script src="/js/products.js?v=20261219d" defer></script>
 </body>
 </html>
