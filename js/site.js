@@ -1,8 +1,5 @@
-// Site motion: one orchestrated hero sequence plus quiet scroll reveals.
-// Everything on the page is fully visible without JavaScript; the tweens
-// below only animate FROM an offset, so a missing library, a blocked CDN
-// (all scripts here are first-party anyway) or a reduced-motion preference
-// degrades to the finished static page.
+// Site motion: Granola-inspired calm spring reveals, scroll-elevated pill header,
+// and word-by-word tagline illumination. Fully visible without JS or under reduced motion.
 (function () {
   "use strict";
 
@@ -14,6 +11,17 @@
     return window.matchMedia("(pointer: fine)").matches;
   }
 
+  function initHeaderScroll() {
+    var header = document.querySelector(".granola-header");
+    if (!header) return;
+    function sync() {
+      if (window.scrollY > 18) header.classList.add("is-scrolled");
+      else header.classList.remove("is-scrolled");
+    }
+    window.addEventListener("scroll", sync, { passive: true });
+    sync();
+  }
+
   function initCounters(gsap, trigger) {
     document.querySelectorAll("[data-count]").forEach(function (el) {
       var target = parseFloat(el.getAttribute("data-count"));
@@ -22,7 +30,7 @@
       var state = { value: 0 };
       gsap.to(state, {
         value: target,
-        duration: 1.4,
+        duration: 1.35,
         ease: "power2.out",
         scrollTrigger: trigger
           ? { trigger: el, start: "top 88%", once: true }
@@ -37,9 +45,9 @@
   function initReveals(gsap) {
     document.querySelectorAll("[data-reveal]").forEach(function (el) {
       gsap.from(el, {
-        y: 28,
+        y: 22,
         opacity: 0,
-        duration: 0.72,
+        duration: 0.78,
         ease: "power3.out",
         scrollTrigger: { trigger: el, start: "top 88%", once: true }
       });
@@ -63,7 +71,7 @@
         var rect = container.getBoundingClientRect();
         var words = container.querySelectorAll(".tagline-word");
         if (!words.length) return;
-        var progress = (vh * 0.82 - rect.top) / (vh * 0.52);
+        var progress = (vh * 0.84 - rect.top) / (vh * 0.50);
         var clamped = Math.max(0, Math.min(1, progress));
         var litCount = Math.round(clamped * words.length);
         for (var i = 0; i < words.length; i++) {
@@ -86,17 +94,17 @@
   function initHero(gsap) {
     var hero = document.querySelector("[data-hero]");
     if (!hero) return;
-    // Keep hero headline visible at opacity 1 on first paint (protects LCP & Speed Index)
-    // while keeping subtle staggered entrance on the interactive trace card.
-    var timeline = gsap.timeline({ defaults: { ease: "power2.out" } });
+    var trace = hero.querySelector("[data-trace]");
+    if (!trace) return;
+    var timeline = gsap.timeline({ defaults: { ease: "power3.out" } });
     timeline
-      .from("[data-trace]", { y: 12, duration: 0.45 })
-      .from("[data-trace] .trace-step", { x: -6, duration: 0.35, stagger: 0.14 }, "-=0.25");
+      .from(trace, { y: 14, duration: 0.6 })
+      .from("[data-trace] .trace-step", { y: 8, opacity: 0, duration: 0.42, stagger: 0.12 }, "-=0.35");
   }
 
   function initMagnet() {
     if (!finePointer() || reducedMotion()) return;
-    var strength = 6;
+    var strength = 4.5;
     document.querySelectorAll("[data-magnet]").forEach(function (el) {
       el.addEventListener("pointermove", function (event) {
         var box = el.getBoundingClientRect();
@@ -166,6 +174,7 @@
   }
 
   function init() {
+    initHeaderScroll();
     initLazyDemos();
     initTaglineReveal();
     initMagnet();
@@ -178,8 +187,6 @@
     if (hasTrigger) {
       initReveals(gsap);
       initCounters(gsap, true);
-      // Images and webfonts shift section positions after first paint;
-      // re-measure once everything lands so mobile triggers cannot stick.
       window.addEventListener("load", function () {
         window.ScrollTrigger.refresh();
       });
