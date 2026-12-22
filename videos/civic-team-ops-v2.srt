@@ -1,47 +1,43 @@
 1
-00:00:00,000 --> 00:00:13,344
+00:00:00,000 --> 00:00:13,340
 Welcome to Civic and Team Operations in The Eye. This Today home loads clean, with your real workspace data: what is overdue, what is due today, what awaits your approval, and unread messages.
 
 2
-00:00:15,000 --> 00:00:28,992
+00:00:15,000 --> 00:00:28,990
 In Tasks, we create a new task, prepare community budget review. The confirmation tells us it is on the assignees Today page, and the new row appears in the list. We open it to see the task detail.
 
 3
-00:00:45,000 --> 00:00:49,920
+00:00:35,000 --> 00:00:39,920
 Back on Today, the new task is right there under Later and undated.
 
 4
-00:00:50,220 --> 00:00:59,124
+00:00:40,220 --> 00:00:49,120
 Calendar shows the month at a glance. We pick a day, write a reminder for the budget review prep, set the time, and save it.
 
 5
-00:01:14,500 --> 00:01:27,124
-Communication loads without crashing. This personal workspace has only one member, so team chat honestly pauses here. Communication needs another member before anyone can send.
+00:00:49,420 --> 00:01:00,610
+The finance register stays read only until an administrator turns on posting. We reach the confirmation step, then cancel. Nothing real is submitted.
 
 6
-00:01:44,500 --> 00:01:58,876
-In Finance, the register is read only until an administrator turns on posting. We fill in why this workspace keeps a live ledger, reach the confirmation step, and then cancel. Nothing real is submitted.
-
-7
-00:02:56,250 --> 00:03:00,306
+00:01:00,910 --> 00:01:04,960
 The immutable journal keeps every approved entry auditable.
 
-8
-00:03:00,606 --> 00:03:06,486
+7
+00:01:05,260 --> 00:01:11,140
 People and access holds the approval gates, including approving and rejecting requests.
 
-9
-00:03:06,786 --> 00:03:13,794
+8
+00:01:11,440 --> 00:01:18,450
 Settings shows your modules and access, and Plan and Billing shows the Team plan for this workspace.
 
-10
-00:03:29,500 --> 00:03:36,028
+9
+00:01:29,460 --> 00:01:35,990
 Activity here is honest: the file activity log, and your recent credit activity on Usage.
 
-11
-00:03:40,094 --> 00:03:50,174
+10
+00:01:40,050 --> 00:01:50,130
 On Accounts, the authenticator status is shown correctly. Set up two-factor authentication. We show the prompt without clicking through.
 
-12
-00:03:50,424 --> 00:04:00,360
-That is Civic and Team Operations: one workspace for tasks, calendar, communication, finance, approvals, and account security.
+11
+00:01:50,430 --> 00:01:59,260
+That is Civic and Team Operations: one workspace for tasks, calendar, finance, approvals, and account security.

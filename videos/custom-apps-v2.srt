@@ -1,36 +1,39 @@
 1
-00:00:00,940 --> 00:00:11,010
-Custom Apps version two. We replace a third-party meeting-notes tool with a private workspace app built from one prompt, refined live, cloned from a real dashboard URL, and published to Curated. No pills, no recycled footage: this is the real build.
+00:00:05,0 --> 00:00:13,880
+Welcome to Custom Apps. Describe the tool your team needs in plain words, and watch it built here, private to your workspace.
 
 2
-00:00:11,314 --> 00:00:30,815
-Notice the composer bar: no Reverse Engineer pill, no import pill. Everything hides behind the plus. Open it, and import a small CSV of past meetings. The import is consumed right here in the composer.
+00:00:14,180 --> 00:00:22,870
+Tap the plus and drop in a spreadsheet of past meetings. Owners, action items, and due dates, read in seconds.
 
 3
-00:00:31,059 --> 00:01:52,903
-One prompt describes the whole workspace: record meetings, transcribe the notes, capture action items with owners and due dates, and keep a searchable history. Watch the build finish, then use the live preview like a real user.
+00:00:31,340 --> 00:00:41,250
+Now describe the workspace you want: record meetings, transcribe the notes, capture every action item with an owner and a due date, and keep it all searchable.
 
 4
-00:01:57,555 --> 00:02:52,750
-First refinement: an assignee filter, so anyone can pull up just their own action items. Same app, follow-up prompt, preview rebuilds in place.
+00:00:43,340 --> 00:00:51,600
+There it is, ready to use. Create a meeting, add the action items, and everything saves to your workspace.
 
 5
-00:02:52,957 --> 00:03:51,479
-Second refinement: a due-date column on every action item, with overdue work called out clearly.
+00:00:54,680 --> 00:01:03,130
+Want it yours? Ask. Add an assignee filter, and anyone can pull up just their own action items.
 
 6
-00:03:51,919 --> 00:05:43,778
-No inspector pill needed. Put the target URL in the prompt itself, play dot grafana dot org, and REA inspects it on send. The dossier lands in the composer, then one more send builds the adapted monitoring board.
+00:01:19,0 --> 00:01:28,170
+Ask again: a due-date column on every item, overdue work called out at a glance, and a clean form layout with no overlapping labels.
 
 7
-00:05:44,156 --> 00:06:18,562
-The adapted board is tested and verified. Confirm and add to Curated opens the publish dialog: workspace visibility, role grants, and conformance checks. Publish once, and the app joins this workspace only.
+00:01:52,780 --> 00:02:04,800
+Bring a tool you already love. Paste its web address into the prompt, and REA inspects it first: screens, endpoints, and structure, laid out before anything is built.
 
 8
-00:06:18,990 --> 00:07:09,399
-Now use it like the team would: open the published app from workspace navigation, create a meeting with an action item, filter by owner, then reload the page. The record survives, because this app lives in the workspace, not in a vendor cloud.
+00:02:19,0 --> 00:02:27,230
+Send once more, and the adapted build lands in your workspace thread. Test it straight away, like any other app.
 
 9
-00:07:13,725 --> 00:07:18,788
-That is the wedge: a meeting-notes tool replaced by a private workspace app, refined by prompt, cloned from a live dashboard URL, and published to Curated, built entirely inside The Eye.
+00:02:31,0 --> 00:02:39,660
+When it is right, confirm and add it to Curated. One click publishes it to this workspace only, with the roles you choose.
 
+10
+00:02:41,890 --> 00:02:57,60
+Open it from your sidebar like any built-in tool. Add a meeting, filter by owner, reload the page. Still there. Your tool, your data, your subscription. That is Custom Apps.
