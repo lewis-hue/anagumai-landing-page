@@ -1,135 +1,47 @@
 1
-00:00:00,000 --> 00:00:09,680
-Welcome to Civic and Team Operations in the I.
+00:00:00,000 --> 00:00:13,344
+Welcome to Civic and Team Operations in The Eye. This Today home loads clean, with your real workspace data: what is overdue, what is due today, what awaits your approval, and unread messages.
 
 2
-00:00:09,680 --> 00:00:15,920
-This today home loads clean, with your real workspace data, what is overdue, what is due
+00:00:15,000 --> 00:00:28,992
+In Tasks, we create a new task, prepare community budget review. The confirmation tells us it is on the assignees Today page, and the new row appears in the list. We open it to see the task detail.
 
 3
-00:00:15,920 --> 00:00:19,640
-today, what awaits your approval, and unread messages.
+00:00:45,000 --> 00:00:49,920
+Back on Today, the new task is right there under Later and undated.
 
 4
-00:00:30,000 --> 00:00:40,640
-In Tasks, we create a new task, prepare community budget review.
+00:00:50,220 --> 00:00:59,124
+Calendar shows the month at a glance. We pick a day, write a reminder for the budget review prep, set the time, and save it.
 
 5
-00:00:40,640 --> 00:00:45,960
-The confirmation tells us it is on the Assignees Today page, and the new row appears in the
+00:01:14,500 --> 00:01:27,124
+Communication loads without crashing. This personal workspace has only one member, so team chat honestly pauses here. Communication needs another member before anyone can send.
 
 6
-00:00:45,960 --> 00:00:47,480
-list.
+00:01:44,500 --> 00:01:58,876
+In Finance, the register is read only until an administrator turns on posting. We fill in why this workspace keeps a live ledger, reach the confirmation step, and then cancel. Nothing real is submitted.
 
 7
-00:00:47,480 --> 00:00:49,520
-We open it to see the task detail.
+00:02:56,250 --> 00:03:00,306
+The immutable journal keeps every approved entry auditable.
 
 8
-00:01:00,000 --> 00:01:01,000
-Thank you.
-
-9
-00:01:01,000 --> 00:01:02,000
-Thank you.
-
-10
-00:01:30,000 --> 00:01:37,000
-Back on today, the new task is right there under Later and Undated.
-
-11
-00:01:37,000 --> 00:01:46,000
-Calendar shows the month at a glance.
-
-12
-00:01:46,000 --> 00:01:59,000
-We pick a day, write a reminder for the budget review prep, set the time, and save it.
-
-13
-00:01:59,000 --> 00:02:00,000
-== See also ==
-
-14
-00:02:29,000 --> 00:02:38,000
-Communication loads without crashing.
-
-15
-00:02:38,000 --> 00:02:45,000
-This personal workspace has only one member, so Team Chat honestly pauses here.
-
-16
-00:02:45,000 --> 00:02:50,000
-Communication needs another member before anyone can send.
-
-17
-00:03:29,000 --> 00:03:49,000
-In Finance, the register is read only until an administrator turns on posting.
-
-18
-00:03:49,000 --> 00:03:56,000
-We fill in why this workspace keeps a live ledger, reach the confirmation step, and then
-
-19
-00:03:56,000 --> 00:03:57,000
-cancel.
-
-20
-00:03:57,000 --> 00:03:58,000
-Nothing real is submitted.
-
-21
-00:04:27,000 --> 00:04:29,000
-Thank you.
-
-22
-00:04:57,000 --> 00:04:59,000
-.
-
-23
-00:05:27,000 --> 00:05:28,000
-.
-
-24
-00:05:57,000 --> 00:06:07,000
+00:03:00,606 --> 00:03:06,486
 People and access holds the approval gates, including approving and rejecting requests.
 
-25
-00:06:07,000 --> 00:06:28,000
-Settings shows your modules in Access, and Plan, and billing shows the Team Plan for this
+9
+00:03:06,786 --> 00:03:13,794
+Settings shows your modules and access, and Plan and Billing shows the Team plan for this workspace.
 
-26
-00:06:28,000 --> 00:06:29,000
-workspace.
+10
+00:03:29,500 --> 00:03:36,028
+Activity here is honest: the file activity log, and your recent credit activity on Usage.
 
-27
-00:06:59,000 --> 00:07:27,000
-You can also log in your recent credit activity on usage.
+11
+00:03:40,094 --> 00:03:50,174
+On Accounts, the authenticator status is shown correctly. Set up two-factor authentication. We show the prompt without clicking through.
 
-28
-00:07:27,000 --> 00:07:31,000
-On Accounts, the Authenticator status is shown correctly.
-
-29
-00:07:31,000 --> 00:07:34,000
-Set up two-factor authentication.
-
-30
-00:07:34,000 --> 00:07:53,000
-We show the prompt without clicking through.
-
-31
-00:07:53,000 --> 00:07:55,000
-That is Civic and Team Operations.
-
-32
-00:07:55,000 --> 00:08:01,000
-One workspace for Tasks, Calendar, Communication, Finance, Approvals, and Accounts
-
-33
-00:08:01,000 --> 00:08:02,000
-.
-
-34
-00:08:02,000 --> 00:08:03,000
-.
+12
+00:03:50,424 --> 00:04:00,360
+That is Civic and Team Operations: one workspace for tasks, calendar, communication, finance, approvals, and account security.

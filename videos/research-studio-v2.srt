@@ -1,0 +1,87 @@
+1
+00:00:00,000 --> 00:00:11,808
+Research Studio version 2. A live session in the workspace: vault, deep scan, manuscript writing with a real citation insert, and every check run to completion.
+
+2
+00:00:12,058 --> 00:00:20,962
+The vault holds the project sources. Here is the storage view, with the uploaded file ready to open or add to the knowledge base.
+
+3
+00:00:23,700 --> 00:00:33,276
+Deep scan running over the web for sources on diabetes and quality of life. Progress and page counts stay on screen until it finishes.
+
+4
+00:01:05,350 --> 00:01:15,982
+Source Writer. Typing live at the end of the manuscript: a new heading on diabetes distress, then two paragraphs on quality of life after diagnosis.
+
+5
+00:02:26,400 --> 00:02:34,344
+The reader opens the attached diabetes paper. Scrolling through the PDF to find the passages worth citing.
+
+6
+00:02:46,550 --> 00:03:00,134
+Insert citation. First the exact phrase is found in the diabetes paper, saved as a highlight, and cited into the draft. Then the citation picker inserts the same source again at the cursor.
+
+7
+00:03:55,000 --> 00:04:03,592
+Citation style switches to MLA and back to APA. Watch the reference list restyle when the style changes.
+
+8
+00:04:06,650 --> 00:04:13,874
+The manuscript inspector: outline with its word budget, then claims, review, and version history.
+
+9
+00:06:03,500 --> 00:06:11,612
+Copilot answers from the attached papers. The reply streams in with citations, then inserts into the draft.
+
+10
+00:06:51,300 --> 00:07:00,156
+Verify checks the passage against the vault and the web. The receipt shows the similarity and AI risk scores when it finishes.
+
+11
+00:07:59,750 --> 00:08:05,390
+Verify still running. The progress stays on screen while it works.
+
+12
+00:08:26,000 --> 00:08:31,640
+Verify still running. The progress stays on screen while it works.
+
+13
+00:08:52,100 --> 00:08:57,740
+Verify still running. The progress stays on screen while it works.
+
+14
+00:09:09,900 --> 00:09:15,588
+The rubric audit scores this draft against the marking criteria and lists any flags.
+
+15
+00:10:27,700 --> 00:10:36,388
+AI detect scores this deliberately formulaic passage. Watch the AI risk percentage and band when it finishes.
+
+16
+00:11:27,100 --> 00:11:35,788
+Humanize at Aggressive strength runs on the flagged passage. The result panel shows the measured AI risk before and after.
+
+17
+00:12:52,500 --> 00:12:58,140
+Humanize still running. The progress stays on screen while it works.
+
+18
+00:13:19,300 --> 00:13:24,940
+Humanize still running. The progress stays on screen while it works.
+
+19
+00:13:55,150 --> 00:14:01,606
+Originality checks the passage against the reference corpus and the live web, then reports the match.
+
+20
+00:14:57,200 --> 00:15:03,632
+Governance: the activity log records workspace changes, so every edit stays auditable.
+
+21
+00:15:35,350 --> 00:15:41,398
+Export downloads the manuscript as a Word document, heading and new paragraphs included.
+
+22
+00:16:10,200 --> 00:16:18,072
+That is the full Research Studio session: sources scanned, manuscript written and checked, and the document exported.
