@@ -1,4 +1,7 @@
 FROM nginx:1.27-alpine
+ARG POSTHOG_KEY=""
+ARG POSTHOG_HOST="https://us.i.posthog.com"
 COPY nginx-anagumai.conf /etc/nginx/conf.d/default.conf
 COPY . /usr/share/nginx/html
+RUN printf 'window.__ANAGUM_POSTHOG__={key:"%s",host:"%s"};\n' "$POSTHOG_KEY" "$POSTHOG_HOST" > /usr/share/nginx/html/js/posthog-config.js
 EXPOSE 8080

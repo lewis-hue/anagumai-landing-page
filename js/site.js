@@ -303,12 +303,75 @@
     });
   }
 
+  function initPostHog() {
+    if (navigator.doNotTrack === "1" || window.doNotTrack === "1") return;
+    var script = document.createElement("script");
+    script.src = "/js/posthog-config.js";
+    script.async = true;
+    script.onload = function () {
+      var cfg = window.__ANAGUM_POSTHOG__;
+      if (!cfg || !cfg.key) return;
+      var host = (cfg.host || "https://us.i.posthog.com").replace(/\/+$/, "");
+      var did = "";
+      try {
+        did = localStorage.getItem("anagum_ph_id") || "";
+        if (!did) {
+          did = (window.crypto && crypto.randomUUID)
+            ? crypto.randomUUID()
+            : ("anon-" + Math.random().toString(36).slice(2) + Date.now().toString(36));
+          localStorage.setItem("anagum_ph_id", did);
+        }
+      } catch (_) {
+        did = "anon-" + Math.random().toString(36).slice(2);
+      }
+      function send(eventName, extra) {
+        var props = Object.assign(
+          {
+            $current_url: window.location.href,
+            $host: window.location.host,
+            $pathname: window.location.pathname,
+            $referrer: document.referrer || "",
+            $lib: "anagum-web",
+          },
+          extra || {}
+        );
+        try {
+          fetch(host + "/capture/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              api_key: cfg.key,
+              event: eventName,
+              distinct_id: did,
+              properties: props,
+            }),
+            keepalive: true,
+          }).catch(function () {});
+        } catch (_) {}
+      }
+      send("$pageview");
+      document.addEventListener("click", function (ev) {
+        var link = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+        if (!link) return;
+        var href = link.getAttribute("href") || "";
+        if (href.indexOf("app.anagumai.com") !== -1 || href.indexOf("/contact") !== -1 || href.indexOf("mailto:") === 0) {
+          send("marketing_cta_clicked", {
+            cta_href: href,
+            cta_text: (link.textContent || "").trim().slice(0, 80),
+          });
+        }
+      }, { passive: true });
+    };
+    document.head.appendChild(script);
+  }
+
   function init() {
     initHeaderScroll();
     initLazyDemos();
     initWalkthroughTabs();
     initTaglineReveal();
     initMagnet();
+    initPostHog();
     if (reducedMotion()) return;
     if (typeof window.gsap === "undefined") return;
     var gsap = window.gsap;
