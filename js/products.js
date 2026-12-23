@@ -11,32 +11,33 @@
       tagline: "Verifiable AI research and team operations worksuite",
       description:
         "Isolated multi-tenant workspaces for live 500-page web research scans, passage-linked citation drafting, evidence matrices, custom workspace apps, and role-based human approval gates.",
-      platforms: ["Web Platform", "Multi-Tenant SaaS"],
-      status: "Live",
       url: "https://app.anagumai.com",
       metrics: [
         { label: "Crawl depth", value: "500 pages / scan" },
         { label: "Isolation", value: "PostgreSQL RLS" },
-        { label: "Citations", value: "Exact passage map" }
+        { label: "Citations", value: "Passage-linked citations" }
+      ],
+      pillars: [
+        {
+          title: "Deep scans",
+          body: "Web and literature crawls up to 500 pages indexed into structured evidence matrices."
+        },
+        {
+          title: "Source Writer",
+          body: "Hovering any inline citation highlights the exact supporting passage in the vault."
+        },
+        {
+          title: "Custom Apps",
+          body: "Generate internal workspace modules directly on your isolated collections."
+        },
+        {
+          title: "Approval gates",
+          body: "Role-based access, pooled credits, messaging bridges, and immutable audit trails."
+        }
       ],
       privacyUrl: "/privacy"
     }
   ];
-
-  function createPill(text, live) {
-    var span = document.createElement("span");
-    span.className = live
-      ? "inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 font-mono text-xs font-medium text-emerald-800"
-      : "inline-flex items-center rounded-full border border-slate-200 bg-slate-50 px-2.5 py-0.5 font-mono text-xs text-slate-600";
-    if (live) {
-      var dot = document.createElement("span");
-      dot.className = "h-1.5 w-1.5 rounded-full bg-emerald-600";
-      dot.setAttribute("aria-hidden", "true");
-      span.appendChild(dot);
-    }
-    span.appendChild(document.createTextNode(text));
-    return span;
-  }
 
   function renderCard(product) {
     var article = document.createElement("article");
@@ -46,42 +47,35 @@
     left.className = "lg:col-span-7 p-8 sm:p-10 flex flex-col justify-between gap-8";
 
     var top = document.createElement("div");
-    var badges = document.createElement("div");
-    badges.className = "flex flex-wrap items-center gap-2";
-    badges.appendChild(createPill(product.status, product.status === "Live"));
-    product.platforms.forEach(function (p) {
-      badges.appendChild(createPill(p, false));
-    });
-    top.appendChild(badges);
 
     var h3 = document.createElement("h3");
-    h3.className = "pt-5 text-2xl sm:text-3xl font-bold tracking-tight text-slate-950";
+    h3.className = "text-2xl sm:text-3xl font-semibold tracking-tight text-[#161614]";
     var link = document.createElement("a");
     link.href = "/products/" + product.slug;
-    link.className = "hover:text-secondary transition-colors";
+    link.className = "hover:text-[#485800] transition-colors";
     link.textContent = product.name;
     h3.appendChild(link);
     top.appendChild(h3);
 
     var tagline = document.createElement("p");
-    tagline.className = "pt-2 text-base font-medium text-slate-800";
+    tagline.className = "pt-2 text-base font-medium text-[#1f1f1d]";
     tagline.textContent = product.tagline;
     top.appendChild(tagline);
 
     var desc = document.createElement("p");
-    desc.className = "pt-3 text-sm sm:text-base leading-relaxed text-slate-600 max-w-xl";
+    desc.className = "pt-3 text-sm sm:text-base leading-relaxed text-[#5c5b55] max-w-xl";
     desc.textContent = product.description;
     top.appendChild(desc);
 
     var metrics = document.createElement("dl");
-    metrics.className = "grid grid-cols-3 gap-4 pt-6 mt-6 border-t border-slate-200";
+    metrics.className = "grid grid-cols-1 sm:grid-cols-3 gap-5 pt-6 mt-6 border-t border-[#47432a]/10";
     product.metrics.forEach(function (m) {
       var item = document.createElement("div");
       var dt = document.createElement("dt");
-      dt.className = "font-mono text-[11px] uppercase tracking-wider text-slate-500";
+      dt.className = "font-mono text-[11px] uppercase tracking-wider text-[#84827a]";
       dt.textContent = m.label;
       var dd = document.createElement("dd");
-      dd.className = "pt-1 text-sm font-semibold text-slate-900 stat-number";
+      dd.className = "pt-1 font-mono text-sm font-semibold text-[#161614] stat-number";
       dd.textContent = m.value;
       item.appendChild(dt);
       item.appendChild(dd);
@@ -91,23 +85,23 @@
     left.appendChild(top);
 
     var actions = document.createElement("div");
-    actions.className = "flex flex-wrap items-center gap-3 pt-6 border-t border-slate-200";
+    actions.className = "flex flex-wrap items-center gap-3 pt-6 border-t border-[#47432a]/10";
     var launch = document.createElement("a");
     launch.href = product.url;
     launch.rel = "noopener";
-    launch.className = "inline-flex items-center rounded-md bg-slate-950 px-4 py-2 text-sm font-medium text-white hover:bg-slate-800 transition-colors";
+    launch.className = "granola-btn-primary granola-btn-sm";
     launch.textContent = "Launch THE EYE";
     actions.appendChild(launch);
 
     var details = document.createElement("a");
     details.href = "/products/" + product.slug;
-    details.className = "inline-flex items-center rounded-md border border-slate-300 bg-white px-4 py-2 text-sm font-medium text-slate-900 hover:bg-slate-50 transition-colors";
+    details.className = "granola-btn-outline granola-btn-sm";
     details.textContent = "Read case file";
     actions.appendChild(details);
 
     var privacy = document.createElement("a");
     privacy.href = product.privacyUrl;
-    privacy.className = "text-sm font-medium text-slate-600 hover:text-slate-950 ml-auto";
+    privacy.className = "text-sm font-medium text-[#5c5b55] hover:text-[#161614] ml-auto";
     privacy.textContent = "Privacy & Support";
     actions.appendChild(privacy);
 
@@ -115,28 +109,24 @@
     article.appendChild(left);
 
     var right = document.createElement("div");
-    right.className = "lg:col-span-5 bg-slate-50 border-t lg:border-t-0 lg:border-l border-slate-200 p-6 sm:p-8 flex flex-col justify-center";
+    right.className = "lg:col-span-5 bg-[#fbfbf8] border-t lg:border-t-0 lg:border-l border-[#47432a]/10 p-8 sm:p-10 flex flex-col justify-center";
 
-    var slice = document.createElement("div");
-    slice.className = "vignette-light";
-    var bar = document.createElement("div");
-    bar.className = "vignette-bar";
-    bar.innerHTML = "<span>source-writer · draft.md</span><span>2 verified passages</span>";
-    slice.appendChild(bar);
-
-    var body = document.createElement("div");
-    body.className = "p-5 space-y-4 text-xs sm:text-[13px] leading-relaxed";
-    body.innerHTML =
-      '<div class="space-y-2">' +
-      '<p class="font-mono text-[10px] uppercase tracking-wider text-slate-400">Draft Canvas</p>' +
-      '<p class="text-slate-800">Retention terms must not exceed 90 days for personal workspace exports <span class="vignette-cite">[1] Policy §4.2</span> and require workspace admin sign-off before external dispatch <span class="vignette-cite">[2] Audit R-09</span>.</p>' +
-      '</div>' +
-      '<div class="rounded-md border border-amber-200 bg-amber-50/80 p-3 space-y-1">' +
-      '<p class="font-mono text-[10px] uppercase tracking-wider text-amber-800">Literature Vault · Matched Passage</p>' +
-      '<p class="text-amber-950">"Section 4.2: Workspace exports remain isolated by tenant prefix and expire within 90 calendar days."</p>' +
-      '</div>';
-    slice.appendChild(body);
-    right.appendChild(slice);
+    var list = document.createElement("dl");
+    list.className = "divide-y divide-[#47432a]/10";
+    product.pillars.forEach(function (pillar, index) {
+      var row = document.createElement("div");
+      row.className = index === 0 ? "pb-4" : index === product.pillars.length - 1 ? "pt-4" : "py-4";
+      var dt = document.createElement("dt");
+      dt.className = "text-base font-semibold text-[#161614]";
+      dt.textContent = pillar.title;
+      var dd = document.createElement("dd");
+      dd.className = "pt-1 text-sm leading-relaxed text-[#5c5b55]";
+      dd.textContent = pillar.body;
+      row.appendChild(dt);
+      row.appendChild(dd);
+      list.appendChild(row);
+    });
+    right.appendChild(list);
     article.appendChild(right);
 
     return article;

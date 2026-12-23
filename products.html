@@ -75,12 +75,12 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261221j">
+  <link rel="stylesheet" href="/styles.css?v=20261223a">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
 
-    <header class="granola-header">
+  <header class="granola-header">
     <div class="granola-nav-pill">
       <a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="Anagum AI home">
         <img src="/images/logo-mark.svg?v=20261221i" alt="Anagum AI" width="30" height="30" class="site-logo-mark border border-[#47432a]/15">
@@ -142,13 +142,12 @@
             <li aria-current="page" class="text-[#161614]">Platforms</li>
           </ol>
         </nav>
-        <div class="max-w-3xl pt-6 space-y-5" data-hero-copy>
-          <p class="granola-pill"><span class="granola-pill-dot">Product Studio</span> Proprietary Platforms</p>
-          <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614] text-balance">Platforms we build and operate <span class="text-[#485800]">in production.</span></h1>
+        <div class="max-w-3xl pt-7 space-y-5" data-hero-copy>
+          <h1 class="text-4xl sm:text-5xl lg:text-[56px] tracking-[-0.03em] leading-[1.04] text-[#161614] text-balance">Platforms we build and operate <span class="text-[#485800]">in production.</span></h1>
           <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">Running our own multi-tenant software keeps our engineering bar anchored in real users, real uptime, and strict data isolation. Every architectural pattern proven in THE EYE powers our client deployments.</p>
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
             <a class="granola-btn-primary" data-magnet href="https://app.anagumai.com" rel="noopener">Launch THE EYE &rarr;</a>
-            <a class="granola-btn-outline" href="/products/the-eye">Read architecture case file</a>
+            <a class="granola-btn-outline" href="/products/the-eye">Architecture case file</a>
           </div>
         </div>
       </div>
@@ -156,270 +155,328 @@
 
     <section class="granola-rail">
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-t border-[#47432a]/10">
-        <div class="max-w-2xl space-y-3" data-reveal>
-          <p class="pb-eyebrow">Live platform</p>
+        <div class="max-w-2xl" data-reveal>
           <h2 class="text-3xl sm:text-4xl text-[#161614]">THE EYE Worksuite</h2>
         </div>
 
         <div data-products data-products-hydrated="static" data-reveal class="pt-10">
           <article class="pb-card overflow-hidden grid lg:grid-cols-12 items-stretch">
-            <div class="lg:col-span-12 p-8 sm:p-10 flex flex-col justify-between gap-8">
+            <div class="lg:col-span-7 p-8 sm:p-10 flex flex-col justify-between gap-8">
               <div>
-                <div class="flex flex-wrap items-center gap-2">
-                  <span class="inline-flex items-center gap-1.5 rounded-full border border-[#5b6f00]/20 bg-[#5b6f00]/10 px-2.5 py-0.5 font-mono text-xs font-medium text-[#485800]"><span class="h-1.5 w-1.5 rounded-full bg-[#5b6f00]" aria-hidden="true"></span>Live</span>
-                  <span class="inline-flex items-center rounded-full border border-[#47432a]/12 bg-[#f7f7f2] px-2.5 py-0.5 font-mono text-xs text-[#5c5b55]">Web Platform</span>
-                  <span class="inline-flex items-center rounded-full border border-[#47432a]/12 bg-[#f7f7f2] px-2.5 py-0.5 font-mono text-xs text-[#5c5b55]">Multi-Tenant SaaS</span>
-                </div>
-                <h3 class="pt-5 text-2xl sm:text-3xl font-semibold tracking-tight text-[#161614]"><a class="hover:text-[#485800] transition-colors" href="/products/the-eye">THE EYE</a></h3>
+                <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight text-[#161614]"><a class="hover:text-[#485800] transition-colors" href="/products/the-eye">THE EYE</a></h3>
                 <p class="pt-2 text-base font-medium text-[#1f1f1d]">Verifiable AI research and team operations worksuite</p>
                 <p class="pt-3 text-sm sm:text-base leading-relaxed text-[#5c5b55] max-w-xl">Live 500-page web research scans, passage-linked citation drafting in Source Writer, structured evidence matrices, custom workspace apps on your own data spine, and role-based human approval gates.</p>
-                <dl class="grid grid-cols-3 gap-6 pt-6 mt-6 border-t border-[#47432a]/10">
+                <dl class="grid grid-cols-1 sm:grid-cols-3 gap-5 pt-6 mt-6 border-t border-[#47432a]/10">
                   <div>
                     <dt class="font-mono text-[11px] uppercase tracking-wider text-[#84827a]">Crawl depth</dt>
-                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614] stat-number">500 pages</dd>
+                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614] stat-number">500 pages / scan</dd>
                   </div>
                   <div>
                     <dt class="font-mono text-[11px] uppercase tracking-wider text-[#84827a]">Isolation</dt>
-                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614]">Postgres RLS</dd>
+                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614]">PostgreSQL RLS</dd>
                   </div>
                   <div>
                     <dt class="font-mono text-[11px] uppercase tracking-wider text-[#84827a]">Citations</dt>
-                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614]">Passage map</dd>
+                    <dd class="pt-1 font-mono text-sm font-semibold text-[#161614]">Passage-linked citations</dd>
                   </div>
                 </dl>
               </div>
               <div class="flex flex-wrap items-center gap-3 pt-6 border-t border-[#47432a]/10">
                 <a class="granola-btn-primary granola-btn-sm" href="https://app.anagumai.com" rel="noopener">Launch THE EYE &rarr;</a>
-                <a class="granola-btn-outline granola-btn-sm" href="/products/the-eye">Read case file</a>
+                <a class="granola-btn-outline granola-btn-sm" href="/products/the-eye">Architecture case file</a>
                 <a class="text-sm font-medium text-[#5c5b55] hover:text-[#161614] ml-auto" href="/privacy">Privacy &amp; Support</a>
               </div>
             </div>
 
-                      </article>
-        </div>
-
-        <div class="arch-grid sm:grid-cols-2 lg:grid-cols-4 mt-10" data-reveal>
-          <article class="arch-cell space-y-2.5"><p class="solution-kicker">Research</p><h3 class="text-base font-semibold text-[#161614]">500-page scans</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Deep web and literature crawls indexed into structured evidence matrices.</p></article>
-          <article class="arch-cell space-y-2.5"><p class="solution-kicker">Drafting</p><h3 class="text-base font-semibold text-[#161614]">Source Writer</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Hovering any inline citation highlights the exact supporting passage in the vault.</p></article>
-          <article class="arch-cell space-y-2.5"><p class="solution-kicker">Custom Apps</p><h3 class="text-base font-semibold text-[#161614]">Workspace spine</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Generate internal workspace modules directly on your isolated collections.</p></article>
-          <article class="arch-cell space-y-2.5"><p class="solution-kicker">Governance</p><h3 class="text-base font-semibold text-[#161614]">Approval gates</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Role-based access, pooled credits, messaging bridges, and audit trails.</p></article>
+            <div class="lg:col-span-5 bg-[#fbfbf8] border-t lg:border-t-0 lg:border-l border-[#47432a]/10 p-8 sm:p-10 flex flex-col justify-center">
+              <dl class="divide-y divide-[#47432a]/10">
+                <div class="pb-4">
+                  <dt class="text-base font-semibold text-[#161614]">Deep scans</dt>
+                  <dd class="pt-1 text-sm leading-relaxed text-[#5c5b55]">Web and literature crawls indexed into structured evidence matrices.</dd>
+                </div>
+                <div class="py-4">
+                  <dt class="text-base font-semibold text-[#161614]">Source Writer</dt>
+                  <dd class="pt-1 text-sm leading-relaxed text-[#5c5b55]">Hovering any inline citation highlights the exact supporting passage in the vault.</dd>
+                </div>
+                <div class="py-4">
+                  <dt class="text-base font-semibold text-[#161614]">Custom Apps</dt>
+                  <dd class="pt-1 text-sm leading-relaxed text-[#5c5b55]">Generate internal workspace modules directly on your isolated collections.</dd>
+                </div>
+                <div class="pt-4">
+                  <dt class="text-base font-semibold text-[#161614]">Approval gates</dt>
+                  <dd class="pt-1 text-sm leading-relaxed text-[#5c5b55]">Role-based access, pooled credits, messaging bridges, and immutable audit trails.</dd>
+                </div>
+              </dl>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section class="granola-rail" id="walkthroughs">
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-t border-[#47432a]/10">
-        <div class="max-w-2xl space-y-3" data-reveal>
-          <p class="pb-eyebrow">In production</p>
-          <h2 class="text-3xl sm:text-4xl text-[#161614]">Live walkthroughs</h2>
-          <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">Full-length recordings of THE EYE in production. Each walkthrough carries a synced caption line and a written transcript under the player.</p>
+        <div class="flex flex-col gap-6" data-reveal>
+          <div class="max-w-2xl space-y-3">
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Live walkthroughs</h2>
+            <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">Full-length recordings of THE EYE in production. Select a track below to watch with synced captions, chapter milestones, and a full timestamped transcript.</p>
+          </div>
+          <div class="walkthrough-tablist self-start" role="tablist" aria-label="Product walkthroughs">
+            <button type="button" role="tab" id="tab-custom-apps" aria-controls="panel-custom-apps" data-walkthrough-tab="custom-apps" aria-selected="true">Custom Apps <span class="font-mono text-xs text-[#84827a]">3m 42s</span></button>
+            <button type="button" role="tab" id="tab-civic-ops" aria-controls="panel-civic-ops" data-walkthrough-tab="civic-ops" aria-selected="false">Civic &amp; Team Ops <span class="font-mono text-xs text-[#84827a]">4m 06s</span></button>
+            <button type="button" role="tab" id="tab-research-studio" aria-controls="panel-research-studio" data-walkthrough-tab="research-studio" aria-selected="false">Research Studio <span class="font-mono text-xs text-[#84827a]">16m 19s</span></button>
+          </div>
         </div>
 
-        <!-- Walkthrough rows: one article per product story. -->
-        <div class="grid gap-16 pt-12" data-reveal>
-          <article class="grid items-center gap-8 lg:grid-cols-2">
-          <div class="lg:order-2 space-y-2.5">
-            <h3 class="text-xl font-semibold tracking-tight text-[#161614]">Custom Apps</h3>
-            <p class="pt-1.5 text-sm leading-relaxed text-[#5c5b55]">A meeting-notes tool replaced by a private workspace app: one prompt, live refinements, a dashboard cloned from a URL, and publishing to Curated.</p>
-          </div>
-          <div class="lg:order-1 mt-4 lg:mt-0 overflow-hidden rounded-2xl border border-[#47432a]/15 bg-white shadow-[0_18px_40px_-20px_rgba(31,31,29,0.18)]"
+        <div class="pt-10" data-reveal>
+          <!-- Panel 1: Custom Apps -->
+          <div id="panel-custom-apps" role="tabpanel" aria-labelledby="tab-custom-apps" data-walkthrough-panel="custom-apps">
+            <div
+              class="pb-card overflow-hidden"
               data-demo-player
               data-cues='[{"start": 9, "end": 23.11, "text": "Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace."}, {"start": 24, "end": 38.02, "text": "Start from real data. Tap the plus and drop in a spreadsheet of past meetings. The import is read right in the composer: owners, action items, and due dates, understood before the first prompt."}, {"start": 58.62, "end": 71.92, "text": "Now describe the workspace you want. Record meetings, transcribe the notes, capture every action item with an owner and a due date, and keep it all searchable. One prompt, sent once."}, {"start": 72.22, "end": 83.74, "text": "There it is, ready to use. Create a meeting, add the action items, and everything saves to your workspace. This is a working app, not a screenshot."}, {"start": 84.04, "end": 94.38, "text": "Refine it by asking. Add an assignee filter, so anyone can pull up just their own action items. Same app, follow-up prompt."}, {"start": 94.68, "end": 103.22, "text": "Ask again: a due-date column on every item, with overdue work called out clearly, and no label sitting on top of its input."}, {"start": 113.62, "end": 126.84, "text": "One more pass for polish. Every label above its input, clear spacing, readable columns, no overlapped or truncated text. The builder heals its own layout when you ask."}, {"start": 134.56, "end": 147.59, "text": "Bring a tool you already love. Paste its web address into a prompt, and REA inspects it first: screens, endpoints, and structure laid out in an evidence dossier before anything is built."}, {"start": 174.28, "end": 183.57, "text": "Send once more, and the adapted build lands in your workspace thread. Test it straight away, like any other app, on your own data."}, {"start": 183.87, "end": 194.52, "text": "When it is right, confirm and add it to Curated. Choose who sees it and what each role can do. One click publishes it to this workspace only."}, {"start": 205.51, "end": 221.16, "text": "Now use it the way your team will. Open it from the sidebar like any built-in tool, add a meeting, reload the page. Still there. Your tool, your data, one subscription. That is Custom Apps."}]'
             >
-              <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5 text-xs text-[#5c5b55]">
-                <span class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-[#5b6f00]" aria-hidden="true"></span>Custom Apps · walkthrough (3m 42s)</span>
-                <span>1080p</span>
-              </div>
-              <div class="relative aspect-video w-full bg-[#161614]">
-                <video
-                  data-demo-video
-                  class="h-full w-full object-cover"
-                  controls
-                  playsinline
-                  preload="none"
-                  poster="/videos/custom-apps-v2.webp"
-                  aria-label="Custom Apps walkthrough: a meeting-notes tool rebuilt as a private workspace app from one prompt, refined live, cloned from a dashboard URL, and published to Curated"
-                >
-                  <source data-src="/videos/custom-apps-v2.mp4" type="video/mp4">
-                  <source data-src="/videos/custom-apps-v2.webm" type="video/webm">
-                </video>
-              </div>
-              <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5" aria-live="polite">
-                <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace.</p>
-              </div>
-              <div class="border-t border-[#47432a]/10 bg-white px-4 py-3">
-                <details>
-                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614]">Transcript</summary>
-                  <div class="space-y-2 pt-3 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d]">
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:09</span> Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:24</span> Start from real data. Tap the plus and drop in a spreadsheet of past meetings. The import is read right in the composer: owners, action items, and due dates, understood before the first prompt.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:58</span> Now describe the workspace you want. Record meetings, transcribe the notes, capture every action item with an owner and a due date, and keep it all searchable. One prompt, sent once.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:12</span> There it is, ready to use. Create a meeting, add the action items, and everything saves to your workspace. This is a working app, not a screenshot.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:24</span> Refine it by asking. Add an assignee filter, so anyone can pull up just their own action items. Same app, follow-up prompt.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:34</span> Ask again: a due-date column on every item, with overdue work called out clearly, and no label sitting on top of its input.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:53</span> One more pass for polish. Every label above its input, clear spacing, readable columns, no overlapped or truncated text. The builder heals its own layout when you ask.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:14</span> Bring a tool you already love. Paste its web address into a prompt, and REA inspects it first: screens, endpoints, and structure laid out in an evidence dossier before anything is built.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:54</span> Send once more, and the adapted build lands in your workspace thread. Test it straight away, like any other app, on your own data.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:03</span> When it is right, confirm and add it to Curated. Choose who sees it and what each role can do. One click publishes it to this workspace only.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:25</span> Now use it the way your team will. Open it from the sidebar like any built-in tool, add a meeting, reload the page. Still there. Your tool, your data, one subscription. That is Custom Apps.</p>
-</div>
-                  <p class="pt-3 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/custom-apps-v2.srt" download>Download transcript (.srt)</a></p>
-                </details>
-              </div>
-            </div>
-        r tool, your data, your subscription. That is Custom Apps.</p>
-</div>
-                  <p class="pt-3 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/custom-apps-v2.srt" download>Download transcript (.srt)</a></p>
-                </details>
-              </div>
-            </div>
-          </article>
-
-          <article class="grid items-center gap-8 lg:grid-cols-2">
-          <div class="space-y-2.5">
-            <h3 class="text-xl font-semibold tracking-tight text-[#161614]">Civic &amp; Team Ops</h3>
-            <p class="pt-1.5 text-sm leading-relaxed text-[#5c5b55]">One workspace for daily operations: Today, Tasks and escalations, the Assistant, Calendar, Routines, Storage and Files, Field Operations, Finance, approval gates, and account security.</p>
-          </div>
-          <div class="mt-4 lg:mt-0 overflow-hidden rounded-2xl border border-[#47432a]/15 bg-white shadow-[0_18px_40px_-20px_rgba(31,31,29,0.18)]"
-              data-demo-player
-              data-cues='[{"start": 10.0, "end": 22.65, "text": "Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention."}, {"start": 27.0, "end": 38.45, "text": "In Tasks, create work properly. A title, an owner, a due date. The new task lands in the list and on its owner&apos;s Today page the moment it saves."}, {"start": 39.0, "end": 51.17, "text": "Open the task to escalate it. Choose the reason, write the note for the admin, and send it. The admin is notified with your note attached, so the blocker is impossible to miss."}, {"start": 60.0, "end": 74.9, "text": "Now hand work to the Assistant. Ask in plain words for a task to be created and assigned, and watch the agent run it: tool calls, receipts, and a confirmation when it is done. Autonomous, but accountable."}, {"start": 92.0, "end": 102.92, "text": "Communication opens in team and organization workspaces, where rooms carry the conversation. In a personal workspace it stays gated, exactly as shown here."}, {"start": 107.0, "end": 115.38, "text": "Calendar keeps the month honest. Pick a day, add the budget review prep with a time, and save it where the team will see it."}, {"start": 124.0, "end": 133.84, "text": "Routines repeat the work for you. Name the routine, set its cadence, describe the job once, and it runs on schedule and reports back."}, {"start": 138.0, "end": 148.68, "text": "Storage and Files holds the evidence. Upload a working file straight from your machine and it is indexed in the workspace, ready to open, share, and cite."}, {"start": 155.0, "end": 170.98, "text": "Field Operations keeps the field register: stations and polling agents, election by election. Create the election, register a station with its code, county, and constituency, and the office sees the same register your field team works from."}, {"start": 180.0, "end": 192.94, "text": "Finance stays careful. The register is read-only until an administrator turns on posting, and even then the confirmation step comes first. The journal keeps every approved entry auditable."}, {"start": 193.24, "end": 201.01, "text": "People and Access holds the approval gates: who can approve, who can reject, and every request waiting on a decision."}, {"start": 211.5, "end": 222.35, "text": "Plan and billing shows the workspace plan, its seat limits, and the subscription behind it. Usage keeps the receipts: credits spent and everything accounted for."}, {"start": 223.0, "end": 238.02, "text": "Your profile carries the integrations: WhatsApp verification for alert codes, and your Discord account for team bridges. Identity and accounts shows your authenticator status plainly, so setup always happens before it is required of you."}, {"start": 238.32, "end": 244.73, "text": "That is Civic and Team Operations. One workspace, every receipt kept."}]'
-            >
-              <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5 text-xs text-[#5c5b55]">
-                <span class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-[#5b6f00]" aria-hidden="true"></span>Civic &amp; Team Ops · walkthrough (4m 06s)</span>
-                <span>1080p</span>
-              </div>
-              <div class="relative aspect-video w-full bg-[#161614]">
-                <video
-                  data-demo-video
-                  class="h-full w-full object-cover"
-                  controls
-                  playsinline
-                  preload="none"
-                  poster="https://storage.googleapis.com/eye-media/civic-team-ops-v2.webp"
-                  aria-label="Civic and Team Operations walkthrough covering Today, Tasks and escalations, the Assistant, Communication, Calendar, Routines, Storage and Files, Field Operations, Finance, approval gates, billing, and account security"
-                >
-                  <source data-src="https://storage.googleapis.com/eye-media/civic-team-ops-v2.mp4" type="video/mp4">
-                  <source data-src="https://storage.googleapis.com/eye-media/civic-team-ops-v2.webm" type="video/webm">
-                </video>
-              </div>
-              <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5" aria-live="polite">
-                <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention.</p>
-              </div>
-              <div class="border-t border-[#47432a]/10 bg-white px-4 py-3">
-                <details>
-                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614]">Transcript</summary>
-                  <div class="space-y-2 pt-3 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d]">
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:10</span> Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:27</span> In Tasks, create work properly. A title, an owner, a due date. The new task lands in the list and on its owner's Today page the moment it saves.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:39</span> Open the task to escalate it. Choose the reason, write the note for the admin, and send it. The admin is notified with your note attached, so the blocker is impossible to miss.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:00</span> Now hand work to the Assistant. Ask in plain words for a task to be created and assigned, and watch the agent run it: tool calls, receipts, and a confirmation when it is done. Autonomous, but accountable.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:32</span> Communication opens in team and organization workspaces, where rooms carry the conversation. In a personal workspace it stays gated, exactly as shown here.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:47</span> Calendar keeps the month honest. Pick a day, add the budget review prep with a time, and save it where the team will see it.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:04</span> Routines repeat the work for you. Name the routine, set its cadence, describe the job once, and it runs on schedule and reports back.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:18</span> Storage and Files holds the evidence. Upload a working file straight from your machine and it is indexed in the workspace, ready to open, share, and cite.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:35</span> Field Operations keeps the field register: stations and polling agents, election by election. Create the election, register a station with its code, county, and constituency, and the office sees the same register your field team works from.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:00</span> Finance stays careful. The register is read-only until an administrator turns on posting, and even then the confirmation step comes first. The journal keeps every approved entry auditable.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:13</span> People and Access holds the approval gates: who can approve, who can reject, and every request waiting on a decision.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:31</span> Plan and billing shows the workspace plan, its seat limits, and the subscription behind it. Usage keeps the receipts: credits spent and everything accounted for.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:43</span> Your profile carries the integrations: WhatsApp verification for alert codes, and your Discord account for team bridges. Identity and accounts shows your authenticator status plainly, so setup always happens before it is required of you.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:58</span> That is Civic and Team Operations. One workspace, every receipt kept.</p>
+              <div class="grid lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-8 flex flex-col">
+                  <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-5 py-3 text-xs text-[#5c5b55]">
+                    <span class="font-medium text-[#161614]">Custom Apps walkthrough</span>
+                    <span class="font-mono text-[11px] text-[#84827a]">3m 42s &middot; 1080p</span>
                   </div>
-                  <p class="pt-3 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="https://storage.googleapis.com/eye-media/civic-team-ops-v2.srt" download>Download transcript (.srt)</a></p>
-                </details>
+                  <div class="relative aspect-video w-full bg-[#161614]">
+                    <video
+                      data-demo-video
+                      class="h-full w-full object-cover"
+                      controls
+                      playsinline
+                      preload="none"
+                      poster="/videos/custom-apps-v2.webp"
+                      aria-label="Custom Apps walkthrough: a meeting-notes tool rebuilt as a private workspace app from one prompt, refined live, cloned from a dashboard URL, and published to Curated"
+                    >
+                      <source data-src="/videos/custom-apps-v2.mp4" type="video/mp4">
+                      <source data-src="/videos/custom-apps-v2.webm" type="video/webm">
+                    </video>
+                  </div>
+                  <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-5 py-3" aria-live="polite">
+                    <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace.</p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-[#47432a]/10 bg-[#fbfbf8] p-6 flex flex-col justify-between gap-6">
+                  <div>
+                    <h3 class="text-lg font-semibold text-[#161614]">Custom Apps</h3>
+                    <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">A meeting-notes tool replaced by a private workspace app: one prompt, live refinements, a dashboard inspected from a URL, and publishing to Curated.</p>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-[#84827a] pb-2.5">Chapters</p>
+                    <ol class="divide-y divide-[#47432a]/10 border-y border-[#47432a]/10">
+                      <li><button type="button" class="walkthrough-milestone is-active" data-seek="9" aria-current="true"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">0:09</span><span>Import real data</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="58.62"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">0:58</span><span>Build from one prompt</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="84.04"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">1:24</span><span>Refine &amp; inspect URLs</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="183.87"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">3:03</span><span>Publish to workspace</span></button></li>
+                    </ol>
+                  </div>
+                </div>
               </div>
-            </div>
-          </article>
-          <article class="grid items-center gap-8 lg:grid-cols-2">
-          <div class="lg:order-2 space-y-2.5">
-            <h3 class="text-xl font-semibold tracking-tight text-[#161614]">Research Studio</h3>
-            <p class="pt-1.5 text-sm leading-relaxed text-[#5c5b55]">A full live session: vault sources, a deep scan, cited writing, and every check run to completion, exported as Word.</p>
-          </div>
-          <div class="lg:order-1 mt-4 lg:mt-0 overflow-hidden rounded-2xl border border-[#47432a]/15 bg-white shadow-[0_18px_40px_-20px_rgba(31,31,29,0.18)]"
-              data-demo-player
-              data-cues='[{"start": 0, "end": 15.94, "text": "Research Studio, live. Watch a full manuscript session: sources gathered, written with citations, verified, polished, and exported. Nothing is faked. This is the model working on real papers."}, {"start": 16.24, "end": 29.92, "text": "Your vault holds the project. Papers, briefs, and data files sit indexed in storage, ready to open, attach, and cite. Everything in this workspace stays isolated to your team."}, {"start": 30.22, "end": 40.37, "text": "Start a deep scan on your topic. THE EYE crawls the live web page by page, pulling peer-reviewed and primary sources into the vault as it goes."}, {"start": 40.67, "end": 49.69, "text": "Watch the crawl run. Page counts and progress stay on screen while sources land, so you can see exactly what was gathered and when."}, {"start": 65.35, "end": 74.83, "text": "Open Source Writer and write. Type the heading, then the paragraphs, in your own argument and your own words, right from the draft page."}, {"start": 110, "end": 119.22, "text": "Keep writing. Every paragraph you add stays in the manuscript, with the outline and word budget tracked beside you as the draft grows."}, {"start": 146.4, "end": 155.3, "text": "Open an attached source paper beside your draft. Scroll to the exact passage you want to rely on, in the original PDF."}, {"start": 166.55, "end": 175.43, "text": "Highlight that passage, then insert the citation into your sentence. The claim and its source now travel together, one click apart."}, {"start": 200, "end": 208.83, "text": "Cite again from the picker. The same source drops in at your cursor, already formatted, already linked to the passage it supports."}, {"start": 235, "end": 246.45, "text": "Switch citation styles any time. APA to MLA and back. Watch the in-text citations and the reference list restyle themselves instantly."}, {"start": 246.75, "end": 255.24, "text": "The inspector on the right tracks your outline and word budget, your claims, the review queue, and every saved version of the manuscript."}, {"start": 300, "end": 311.09, "text": "Claims stay linked to their passages here. Open any claim and you land on the exact words in the source. No orphan assertions, no guessed references."}, {"start": 363.5, "end": 374.3, "text": "Now put the copilot to work. Attach the peer-reviewed papers from your vault, or upload PDFs from your own machine, then ask for a draft section on your topic."}, {"start": 411.3, "end": 418.88, "text": "The copilot answers from those attached papers, with receipts, and its reply drops straight into your draft where it belongs."}, {"start": 479.75, "end": 489.88, "text": "Run Verify on the passage. It checks every claim against your vault and the live web, then reports similarity and AI-risk scores when it finishes."}, {"start": 549.9, "end": 557.72, "text": "Still verifying. The progress stays visible while each claim is checked line by line against its source."}, {"start": 627.7, "end": 635.14, "text": "The rubric audit scores this draft against your marking criteria and flags anything missing, weak, or unsupported."}, {"start": 687.1, "end": 693.87, "text": "AI-detect scores formulaic passages, so you can see exactly where the writing stops sounding like you."}, {"start": 772.5, "end": 781.45, "text": "Humanize rewrites the flagged text at the strength you choose. The panel measures AI risk before and after, in the open."}, {"start": 835.15, "end": 843.14, "text": "Humanize is running. The rewritten passage appears below when it lands, ready to read and accept or reject."}, {"start": 897.2, "end": 907.4, "text": "Originality checks the passage against the reference corpus and the live web, then reports the match. Plagiarism risk, measured, not guessed."}, {"start": 935.35, "end": 944.33, "text": "Governance keeps receipts. Every edit lands in the activity log, so supervisors can audit exactly what changed and when."}, {"start": 968.4, "end": 978.22, "text": "Export to Word, headings and included paragraphs intact, ready to submit. That is the full Research Studio session, end to end."}]'
-            >
-              <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5 text-xs text-[#5c5b55]">
-                <span class="flex items-center gap-2"><span class="inline-block h-2 w-2 rounded-full bg-[#5b6f00]" aria-hidden="true"></span>Research Studio · walkthrough (16m 19s)</span>
-                <span>1080p</span>
-              </div>
-              <div class="relative aspect-video w-full bg-[#161614]">
-                <video
-                  data-demo-video
-                  class="h-full w-full object-cover"
-                  controls
-                  playsinline
-                  preload="none"
-                  poster="/videos/research-studio-v2.webp"
-                  aria-label="Research Studio walkthrough: vault sources, live deep scan, manuscript writing with citation insert, verification, humanize, originality check, and Word export"
-                >
-                  <source data-src="https://storage.googleapis.com/eye-media/research-studio-v2.mp4" type="video/mp4">
-                  <source data-src="https://storage.googleapis.com/eye-media/research-studio-v2.webm" type="video/webm">
-                </video>
-              </div>
-              <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-4 py-2.5" aria-live="polite">
-                <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Research Studio, live. Watch a full manuscript session: sources gathered, written with citations, verified, polished, and exported. Nothing is faked. This is the model working on real papers.</p>
-              </div>
-              <div class="border-t border-[#47432a]/10 bg-white px-4 py-3">
+
+              <div class="border-t border-[#47432a]/10 bg-white px-5 py-3.5">
                 <details>
-                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614]">Transcript</summary>
-                  <div class="space-y-2 pt-3 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d]">
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:00</span> Research Studio, live. Watch a full manuscript session: sources gathered, written with citations, verified, polished, and exported. Nothing is faked. This is the model working on real papers.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:16</span> Your vault holds the project. Papers, briefs, and data files sit indexed in storage, ready to open, attach, and cite. Everything in this workspace stays isolated to your team.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:30</span> Start a deep scan on your topic. THE EYE crawls the live web page by page, pulling peer-reviewed and primary sources into the vault as it goes.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">0:40</span> Watch the crawl run. Page counts and progress stay on screen while sources land, so you can see exactly what was gathered and when.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:05</span> Open Source Writer and write. Type the heading, then the paragraphs, in your own argument and your own words, right from the draft page.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">1:50</span> Keep writing. Every paragraph you add stays in the manuscript, with the outline and word budget tracked beside you as the draft grows.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:26</span> Open an attached source paper beside your draft. Scroll to the exact passage you want to rely on, in the original PDF.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">2:46</span> Highlight that passage, then insert the citation into your sentence. The claim and its source now travel together, one click apart.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:20</span> Cite again from the picker. The same source drops in at your cursor, already formatted, already linked to the passage it supports.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">3:55</span> Switch citation styles any time. APA to MLA and back. Watch the in-text citations and the reference list restyle themselves instantly.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">4:06</span> The inspector on the right tracks your outline and word budget, your claims, the review queue, and every saved version of the manuscript.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">5:00</span> Claims stay linked to their passages here. Open any claim and you land on the exact words in the source. No orphan assertions, no guessed references.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">6:03</span> Now put the copilot to work. Attach the peer-reviewed papers from your vault, or upload PDFs from your own machine, then ask for a draft section on your topic.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">6:51</span> The copilot answers from those attached papers, with receipts, and its reply drops straight into your draft where it belongs.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">7:59</span> Run Verify on the passage. It checks every claim against your vault and the live web, then reports similarity and AI-risk scores when it finishes.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">9:09</span> Still verifying. The progress stays visible while each claim is checked line by line against its source.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">10:27</span> The rubric audit scores this draft against your marking criteria and flags anything missing, weak, or unsupported.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">11:27</span> AI-detect scores formulaic passages, so you can see exactly where the writing stops sounding like you.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">12:52</span> Humanize rewrites the flagged text at the strength you choose. The panel measures AI risk before and after, in the open.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">13:55</span> Humanize is running. The rewritten passage appears below when it lands, ready to read and accept or reject.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">14:57</span> Originality checks the passage against the reference corpus and the live web, then reports the match. Plagiarism risk, measured, not guessed.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">15:35</span> Governance keeps receipts. Every edit lands in the activity log, so supervisors can audit exactly what changed and when.</p>
-                    <p><span class="font-mono text-[11px] text-[#84827a]">16:08</span> Export to Word, headings and included paragraphs intact, ready to submit. That is the full Research Studio session, end to end.</p>
-</div>
-                  <p class="pt-3 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/research-studio-v2.srt" download>Download transcript (.srt)</a></p>
+                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614] select-none">Full timestamped transcript</summary>
+                  <div class="space-y-2.5 pt-4 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d] max-w-4xl">
+                    <p><button type="button" class="transcript-seek" data-seek="9">0:09</button> Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="24">0:24</button> Start from real data. Tap the plus and drop in a spreadsheet of past meetings. The import is read right in the composer: owners, action items, and due dates, understood before the first prompt.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="58.62">0:58</button> Now describe the workspace you want. Record meetings, transcribe the notes, capture every action item with an owner and a due date, and keep it all searchable. One prompt, sent once.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="72.22">1:12</button> There it is, ready to use. Create a meeting, add the action items, and everything saves to your workspace. This is a working app, not a screenshot.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="84.04">1:24</button> Refine it by asking. Add an assignee filter, so anyone can pull up just their own action items. Same app, follow-up prompt.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="94.68">1:34</button> Ask again: a due-date column on every item, with overdue work called out clearly, and no label sitting on top of its input.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="113.62">1:53</button> One more pass for polish. Every label above its input, clear spacing, readable columns, no overlapped or truncated text. The builder heals its own layout when you ask.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="134.56">2:14</button> Bring a tool you already love. Paste its web address into a prompt, and REA inspects it first: screens, endpoints, and structure laid out in an evidence dossier before anything is built.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="174.28">2:54</button> Send once more, and the adapted build lands in your workspace thread. Test it straight away, like any other app, on your own data.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="183.87">3:03</button> When it is right, confirm and add it to Curated. Choose who sees it and what each role can do. One click publishes it to this workspace only.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="205.51">3:25</button> Now use it the way your team will. Open it from the sidebar like any built-in tool, add a meeting, reload the page. Still there. Your tool, your data, one subscription. That is Custom Apps.</p>
+                  </div>
+                  <p class="pt-4 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/custom-apps-v2.srt" download>Download transcript (.srt)</a></p>
                 </details>
               </div>
             </div>
-        ted. That is Research Studio.</p>
-</div>
-                  <p class="pt-3 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/research-studio-v2.srt" download>Download transcript (.srt)</a></p>
+          </div>
+
+          <!-- Panel 2: Civic & Team Ops -->
+          <div id="panel-civic-ops" role="tabpanel" aria-labelledby="tab-civic-ops" data-walkthrough-panel="civic-ops" hidden>
+            <div
+              class="pb-card overflow-hidden"
+              data-demo-player
+              data-cues='[{"start": 10.0, "end": 22.65, "text": "Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention."}, {"start": 27.0, "end": 38.45, "text": "In Tasks, create work properly. A title, an owner, a due date. The new task lands in the list and on its owner\u0027s Today page the moment it saves."}, {"start": 39.0, "end": 51.17, "text": "Open the task to escalate it. Choose the reason, write the note for the admin, and send it. The admin is notified with your note attached, so the blocker is impossible to miss."}, {"start": 60.0, "end": 74.9, "text": "Now hand work to the Assistant. Ask in plain words for a task to be created and assigned, and watch the agent run it: tool calls, receipts, and a confirmation when it is done. Autonomous, but accountable."}, {"start": 92.0, "end": 102.92, "text": "Communication opens in team and organization workspaces, where rooms carry the conversation. In a personal workspace it stays gated, exactly as shown here."}, {"start": 107.0, "end": 115.38, "text": "Calendar keeps the month honest. Pick a day, add the budget review prep with a time, and save it where the team will see it."}, {"start": 124.0, "end": 133.84, "text": "Routines repeat the work for you. Name the routine, set its cadence, describe the job once, and it runs on schedule and reports back."}, {"start": 138.0, "end": 148.68, "text": "Storage and Files holds the evidence. Upload a working file straight from your machine and it is indexed in the workspace, ready to open, share, and cite."}, {"start": 155.0, "end": 170.98, "text": "Field Operations keeps the field register: stations and polling agents, election by election. Create the election, register a station with its code, county, and constituency, and the office sees the same register your field team works from."}, {"start": 180.0, "end": 192.94, "text": "Finance stays careful. The register is read-only until an administrator turns on posting, and even then the confirmation step comes first. The journal keeps every approved entry auditable."}, {"start": 193.24, "end": 201.01, "text": "People and Access holds the approval gates: who can approve, who can reject, and every request waiting on a decision."}, {"start": 211.5, "end": 222.35, "text": "Plan and billing shows the workspace plan, its seat limits, and the subscription behind it. Usage keeps the receipts: credits spent and everything accounted for."}, {"start": 223.0, "end": 238.02, "text": "Your profile carries the integrations: WhatsApp verification for alert codes, and your Discord account for team bridges. Identity and accounts shows your authenticator status plainly, so setup always happens before it is required of you."}, {"start": 238.32, "end": 244.73, "text": "That is Civic and Team Operations. One workspace, every receipt kept."}]'
+            >
+              <div class="grid lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-8 flex flex-col">
+                  <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-5 py-3 text-xs text-[#5c5b55]">
+                    <span class="font-medium text-[#161614]">Civic &amp; Team Ops walkthrough</span>
+                    <span class="font-mono text-[11px] text-[#84827a]">4m 06s &middot; 1080p</span>
+                  </div>
+                  <div class="relative aspect-video w-full bg-[#161614]">
+                    <video
+                      data-demo-video
+                      class="h-full w-full object-cover"
+                      controls
+                      playsinline
+                      preload="none"
+                      poster="https://storage.googleapis.com/eye-media/civic-team-ops-v2.webp"
+                      aria-label="Civic and Team Operations walkthrough covering Today, Tasks and escalations, the Assistant, Communication, Calendar, Routines, Storage and Files, Field Operations, Finance, approval gates, billing, and account security"
+                    >
+                      <source data-src="https://storage.googleapis.com/eye-media/civic-team-ops-v2.mp4" type="video/mp4">
+                      <source data-src="https://storage.googleapis.com/eye-media/civic-team-ops-v2.webm" type="video/webm">
+                    </video>
+                  </div>
+                  <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-5 py-3" aria-live="polite">
+                    <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention.</p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-[#47432a]/10 bg-[#fbfbf8] p-6 flex flex-col justify-between gap-6">
+                  <div>
+                    <h3 class="text-lg font-semibold text-[#161614]">Civic &amp; Team Ops</h3>
+                    <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">One workspace for daily operations: Today, Tasks and escalations, the Assistant, Calendar, Routines, Storage and Files, Field Operations, Finance, approval gates, and account security.</p>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-[#84827a] pb-2.5">Chapters</p>
+                    <ol class="divide-y divide-[#47432a]/10 border-y border-[#47432a]/10">
+                      <li><button type="button" class="walkthrough-milestone is-active" data-seek="10" aria-current="true"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">0:10</span><span>Today &amp; task escalations</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="60"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">1:00</span><span>Assistant &amp; team rooms</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="107"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">1:47</span><span>Calendar, routines &amp; files</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="155"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">2:35</span><span>Field register &amp; finance</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="193.24"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">3:13</span><span>Approvals, billing &amp; security</span></button></li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+
+              <div class="border-t border-[#47432a]/10 bg-white px-5 py-3.5">
+                <details>
+                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614] select-none">Full timestamped transcript</summary>
+                  <div class="space-y-2.5 pt-4 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d] max-w-4xl">
+                    <p><button type="button" class="transcript-seek" data-seek="10">0:10</button> Welcome to Civic and Team Operations in THE EYE. Today gathers your real workspace into one view: what is overdue, what is due today, what awaits your approval, and what needs your attention.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="27">0:27</button> In Tasks, create work properly. A title, an owner, a due date. The new task lands in the list and on its owner's Today page the moment it saves.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="39">0:39</button> Open the task to escalate it. Choose the reason, write the note for the admin, and send it. The admin is notified with your note attached, so the blocker is impossible to miss.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="60">1:00</button> Now hand work to the Assistant. Ask in plain words for a task to be created and assigned, and watch the agent run it: tool calls, receipts, and a confirmation when it is done. Autonomous, but accountable.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="92">1:32</button> Communication opens in team and organization workspaces, where rooms carry the conversation. In a personal workspace it stays gated, exactly as shown here.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="107">1:47</button> Calendar keeps the month honest. Pick a day, add the budget review prep with a time, and save it where the team will see it.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="124">2:04</button> Routines repeat the work for you. Name the routine, set its cadence, describe the job once, and it runs on schedule and reports back.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="138">2:18</button> Storage and Files holds the evidence. Upload a working file straight from your machine and it is indexed in the workspace, ready to open, share, and cite.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="155">2:35</button> Field Operations keeps the field register: stations and polling agents, election by election. Create the election, register a station with its code, county, and constituency, and the office sees the same register your field team works from.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="180">3:00</button> Finance stays careful. The register is read-only until an administrator turns on posting, and even then the confirmation step comes first. The journal keeps every approved entry auditable.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="193.24">3:13</button> People and Access holds the approval gates: who can approve, who can reject, and every request waiting on a decision.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="211.5">3:31</button> Plan and billing shows the workspace plan, its seat limits, and the subscription behind it. Usage keeps the receipts: credits spent and everything accounted for.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="223">3:43</button> Your profile carries the integrations: WhatsApp verification for alert codes, and your Discord account for team bridges. Identity and accounts shows your authenticator status plainly, so setup always happens before it is required of you.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="238.32">3:58</button> That is Civic and Team Operations. One workspace, every receipt kept.</p>
+                  </div>
+                  <p class="pt-4 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="https://storage.googleapis.com/eye-media/civic-team-ops-v2.srt" download>Download transcript (.srt)</a></p>
                 </details>
               </div>
             </div>
-          </article>
+          </div>
+
+          <!-- Panel 3: Research Studio -->
+          <div id="panel-research-studio" role="tabpanel" aria-labelledby="tab-research-studio" data-walkthrough-panel="research-studio" hidden>
+            <div
+              class="pb-card overflow-hidden"
+              data-demo-player
+              data-cues='[{"start": 0, "end": 15.94, "text": "Watch a full manuscript session: sources gathered, drafted with citations, verified, polished, and exported to Word."}, {"start": 16.24, "end": 29.92, "text": "Your vault holds the project. Papers, briefs, and data files sit indexed in storage, ready to open, attach, and cite. Everything in this workspace stays isolated to your team."}, {"start": 30.22, "end": 40.37, "text": "Start a deep scan on your topic. THE EYE crawls the live web page by page, pulling peer-reviewed and primary sources into the vault as it goes."}, {"start": 40.67, "end": 49.69, "text": "Watch the crawl run. Page counts and progress stay on screen while sources land, so you can see exactly what was gathered and when."}, {"start": 65.35, "end": 74.83, "text": "Open Source Writer and write. Type the heading, then the paragraphs, in your own argument and your own words, right from the draft page."}, {"start": 110, "end": 119.22, "text": "Keep writing. Every paragraph you add stays in the manuscript, with the outline and word budget tracked beside you as the draft grows."}, {"start": 146.4, "end": 155.3, "text": "Open an attached source paper beside your draft. Scroll to the exact passage you want to rely on, in the original PDF."}, {"start": 166.55, "end": 175.43, "text": "Highlight that passage, then insert the citation into your sentence. The claim and its source now travel together, one click apart."}, {"start": 200, "end": 208.83, "text": "Cite again from the picker. The same source drops in at your cursor, already formatted, already linked to the passage it supports."}, {"start": 235, "end": 246.45, "text": "Switch citation styles any time. APA to MLA and back. Watch the in-text citations and the reference list restyle themselves instantly."}, {"start": 246.75, "end": 255.24, "text": "The inspector on the right tracks your outline and word budget, your claims, the review queue, and every saved version of the manuscript."}, {"start": 300, "end": 311.09, "text": "Claims stay linked to their passages here. Open any claim and you land on the exact words in the source. No orphan assertions, no guessed references."}, {"start": 363.5, "end": 374.3, "text": "Now put the copilot to work. Attach the peer-reviewed papers from your vault, or upload PDFs from your own machine, then ask for a draft section on your topic."}, {"start": 411.3, "end": 418.88, "text": "The copilot answers from those attached papers, with receipts, and its reply drops straight into your draft where it belongs."}, {"start": 479.75, "end": 489.88, "text": "Run Verify on the passage. It checks every claim against your vault and the live web, then reports similarity and AI-risk scores when it finishes."}, {"start": 549.9, "end": 557.72, "text": "Still verifying. The progress stays visible while each claim is checked line by line against its source."}, {"start": 627.7, "end": 635.14, "text": "The rubric audit scores this draft against your marking criteria and flags anything missing, weak, or unsupported."}, {"start": 687.1, "end": 693.87, "text": "AI-detect scores formulaic passages, so you can see exactly where the writing stops sounding like you."}, {"start": 772.5, "end": 781.45, "text": "Humanize rewrites the flagged text at the strength you choose. The panel measures AI risk before and after, in the open."}, {"start": 835.15, "end": 843.14, "text": "Humanize is running. The rewritten passage appears below when it lands, ready to read and accept or reject."}, {"start": 897.2, "end": 907.4, "text": "Originality checks the passage against the reference corpus and the live web, then reports the match. Plagiarism risk, measured, not guessed."}, {"start": 935.35, "end": 944.33, "text": "Governance keeps receipts. Every edit lands in the activity log, so supervisors can audit exactly what changed and when."}, {"start": 968.4, "end": 978.22, "text": "Export to Word, headings and included paragraphs intact, ready to submit. That is the full Research Studio session, end to end."}]'
+            >
+              <div class="grid lg:grid-cols-12 items-stretch">
+                <div class="lg:col-span-8 flex flex-col">
+                  <div class="flex items-center justify-between gap-2 border-b border-[#47432a]/10 bg-[#fafaf6] px-5 py-3 text-xs text-[#5c5b55]">
+                    <span class="font-medium text-[#161614]">Research Studio walkthrough</span>
+                    <span class="font-mono text-[11px] text-[#84827a]">16m 19s &middot; 1080p</span>
+                  </div>
+                  <div class="relative aspect-video w-full bg-[#161614]">
+                    <video
+                      data-demo-video
+                      class="h-full w-full object-cover"
+                      controls
+                      playsinline
+                      preload="none"
+                      poster="/videos/research-studio-v2.webp"
+                      aria-label="Research Studio walkthrough: vault sources, live deep scan, manuscript writing with citation insert, verification, humanize, originality check, and Word export"
+                    >
+                      <source data-src="https://storage.googleapis.com/eye-media/research-studio-v2.mp4" type="video/mp4">
+                      <source data-src="https://storage.googleapis.com/eye-media/research-studio-v2.webm" type="video/webm">
+                    </video>
+                  </div>
+                  <div class="flex min-h-[56px] items-center border-t border-[#47432a]/10 bg-[#fafaf6] px-5 py-3" aria-live="polite">
+                    <p data-demo-caption class="text-xs sm:text-[13px] leading-snug text-[#1f1f1d]">Watch a full manuscript session: sources gathered, drafted with citations, verified, polished, and exported to Word.</p>
+                  </div>
+                </div>
+
+                <div class="lg:col-span-4 border-t lg:border-t-0 lg:border-l border-[#47432a]/10 bg-[#fbfbf8] p-6 flex flex-col justify-between gap-6">
+                  <div>
+                    <h3 class="text-lg font-semibold text-[#161614]">Research Studio</h3>
+                    <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">Watch a full manuscript session: sources gathered, drafted with citations, verified, polished, and exported to Word.</p>
+                  </div>
+                  <div>
+                    <p class="font-mono text-[11px] uppercase tracking-wider text-[#84827a] pb-2.5">Chapters</p>
+                    <ol class="divide-y divide-[#47432a]/10 border-y border-[#47432a]/10">
+                      <li><button type="button" class="walkthrough-milestone is-active" data-seek="0" aria-current="true"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">0:00</span><span>Vault &amp; deep scan</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="65.35"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">1:05</span><span>Draft &amp; passage citations</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="363.5"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">6:03</span><span>Vault-grounded copilot</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="479.75"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">7:59</span><span>Claim verify &amp; rubric audit</span></button></li>
+                      <li><button type="button" class="walkthrough-milestone" data-seek="772.5"><span class="milestone-time font-mono text-xs text-[#84827a] shrink-0">12:52</span><span>Originality, logs &amp; Word export</span></button></li>
+                    </ol>
+                  </div>
+                </div>
+              </div>
+
+              <div class="border-t border-[#47432a]/10 bg-white px-5 py-3.5">
+                <details>
+                  <summary class="cursor-pointer text-xs font-semibold uppercase tracking-wider text-[#161614] select-none">Full timestamped transcript</summary>
+                  <div class="space-y-2.5 pt-4 text-xs sm:text-[13px] leading-relaxed text-[#1f1f1d] max-w-4xl">
+                    <p><button type="button" class="transcript-seek" data-seek="0">0:00</button> Watch a full manuscript session: sources gathered, drafted with citations, verified, polished, and exported to Word.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="16.24">0:16</button> Your vault holds the project. Papers, briefs, and data files sit indexed in storage, ready to open, attach, and cite. Everything in this workspace stays isolated to your team.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="30.22">0:30</button> Start a deep scan on your topic. THE EYE crawls the live web page by page, pulling peer-reviewed and primary sources into the vault as it goes.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="40.67">0:40</button> Watch the crawl run. Page counts and progress stay on screen while sources land, so you can see exactly what was gathered and when.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="65.35">1:05</button> Open Source Writer and write. Type the heading, then the paragraphs, in your own argument and your own words, right from the draft page.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="110">1:50</button> Keep writing. Every paragraph you add stays in the manuscript, with the outline and word budget tracked beside you as the draft grows.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="146.4">2:26</button> Open an attached source paper beside your draft. Scroll to the exact passage you want to rely on, in the original PDF.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="166.55">2:46</button> Highlight that passage, then insert the citation into your sentence. The claim and its source now travel together, one click apart.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="200">3:20</button> Cite again from the picker. The same source drops in at your cursor, already formatted, already linked to the passage it supports.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="235">3:55</button> Switch citation styles any time. APA to MLA and back. Watch the in-text citations and the reference list restyle themselves instantly.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="246.75">4:06</button> The inspector on the right tracks your outline and word budget, your claims, the review queue, and every saved version of the manuscript.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="300">5:00</button> Claims stay linked to their passages here. Open any claim and you land on the exact words in the source. No orphan assertions, no guessed references.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="363.5">6:03</button> Now put the copilot to work. Attach the peer-reviewed papers from your vault, or upload PDFs from your own machine, then ask for a draft section on your topic.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="411.3">6:51</button> The copilot answers from those attached papers, with receipts, and its reply drops straight into your draft where it belongs.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="479.75">7:59</button> Run Verify on the passage. It checks every claim against your vault and the live web, then reports similarity and AI-risk scores when it finishes.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="549.9">9:09</button> Still verifying. The progress stays visible while each claim is checked line by line against its source.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="627.7">10:27</button> The rubric audit scores this draft against your marking criteria and flags anything missing, weak, or unsupported.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="687.1">11:27</button> AI-detect scores formulaic passages, so you can see exactly where the writing stops sounding like you.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="772.5">12:52</button> Humanize rewrites the flagged text at the strength you choose. The panel measures AI risk before and after, in the open.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="835.15">13:55</button> Humanize is running. The rewritten passage appears below when it lands, ready to read and accept or reject.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="897.2">14:57</button> Originality checks the passage against the reference corpus and the live web, then reports the match. Plagiarism risk, measured, not guessed.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="935.35">15:35</button> Governance keeps receipts. Every edit lands in the activity log, so supervisors can audit exactly what changed and when.</p>
+                    <p><button type="button" class="transcript-seek" data-seek="968.4">16:08</button> Export to Word, headings and included paragraphs intact, ready to submit. That is the full Research Studio session, end to end.</p>
+                  </div>
+                  <p class="pt-4 text-xs"><a class="font-medium text-[#485800] underline underline-offset-4" href="/videos/research-studio-v2.srt" download>Download transcript (.srt)</a></p>
+                </details>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
-    </section
+    </section>
 
     <section class="band-tinted py-20">
       <div class="max-w-6xl mx-auto px-6">
         <div class="pb-card p-8 sm:p-10 grid gap-6 md:grid-cols-12 items-center" data-reveal>
           <div class="md:col-span-8 space-y-2">
-            <p class="pb-eyebrow">Support &amp; Compliance</p>
-            <h3 class="text-xl font-semibold text-[#161614]">Support and privacy for every platform</h3>
+            <h2 class="text-2xl text-[#161614]">Support and privacy for every platform</h2>
             <p class="text-sm sm:text-base leading-relaxed text-[#5c5b55]">Every Anagum AI platform includes direct engineering support at <!--email_off--><a class="font-medium text-[#485800] underline underline-offset-4" href="mailto:support@anagumai.com">support@anagumai.com</a><!--/email_off--> and is governed by our <a class="font-medium text-[#485800] underline underline-offset-4" href="/privacy">Privacy Policy</a>, <a class="font-medium text-[#485800] underline underline-offset-4" href="/terms">Terms of Service</a>, and <a class="font-medium text-[#485800] underline underline-offset-4" href="/refund-policy">Refund Policy</a>.</p>
           </div>
           <div class="md:col-span-4 flex flex-wrap gap-3 md:justify-end">
             <a class="granola-btn-primary granola-btn-sm" href="/contact#scope">Commission a build</a>
-            <a class="granola-btn-outline granola-btn-sm" href="/about">About Anagum AI</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-    <footer class="granola-footer">
+  <footer class="granola-footer">
     <div class="max-w-6xl mx-auto px-6 pt-16 pb-10 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
       <div class="space-y-4">
         <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
@@ -464,7 +521,7 @@
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js?v=20261221h" defer></script>
-  <script src="/js/products.js?v=20261219d" defer></script>
+  <script src="/js/site.js?v=20261223a" defer></script>
+  <script src="/js/products.js?v=20261223a" defer></script>
 </body>
 </html>

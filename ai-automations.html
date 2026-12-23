@@ -64,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261221j">
+  <link rel="stylesheet" href="/styles.css?v=20261223a">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
@@ -135,8 +135,7 @@
         </nav>
         <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-6">
           <div class="lg:col-span-7" data-hero-copy>
-            <p class="granola-pill"><span class="granola-pill-dot">Services</span> AI Workflow Automations</p>
-            <h1 class="pt-5 text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">AI workflow automations <span class="text-[#485800]">that clear the busywork.</span></h1>
+            <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">AI workflow automations <span class="text-[#485800]">that clear the busywork.</span></h1>
             <p class="pt-5 text-base sm:text-lg leading-relaxed text-[#5c5b55] max-w-xl">Anagum AI automates triage queues, scheduled reporting, and cross-system syncs end to end with audit trails and human approval gates.</p>
             <div class="flex flex-wrap items-center gap-3.5 pt-8">
               <a class="granola-btn-primary" data-magnet href="/contact#scope">Discuss your workflow</a>
@@ -146,12 +145,12 @@
           <div class="lg:col-span-5">
             <div class="granola-art-stage">
               <div class="trace" data-trace role="img" aria-label="Illustrated automation run: the watcher scans the support queue overnight, the reconciler matches 31 tickets to known issues, the reporter drafts the morning brief with four cited sources, ready for human sign-off.">
-                <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · nightly-queue</span></div>
+                <div class="trace-bar"><span>agent-run &middot; nightly-queue</span></div>
                 <div class="trace-body" aria-hidden="true">
                   <div class="trace-step"><span class="trace-agent">watcher</span><span class="trace-text">Scanned 148 tickets overnight<span class="src">queue</span></span></div>
                   <div class="trace-step"><span class="trace-agent">reconciler</span><span class="trace-text">Matched 31 to known issues<span class="src">runbook R-7</span></span></div>
                   <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Drafted the morning brief<span class="src">4 sources</span></span></div>
-                  <p class="trace-verdict"><strong>Verified brief.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+                  <p class="trace-verdict"><strong>Verified brief.</strong> Waiting on human sign-off.</p>
                 </div>
               </div>
             </div>
@@ -163,39 +162,34 @@
     <section class="granola-rail">
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-t border-[#47432a]/10">
         <div class="max-w-2xl" data-reveal>
-          <p class="pb-eyebrow">Automation patterns</p>
-          <h2 class="pt-3 text-3xl sm:text-4xl text-[#161614]">What we automate.</h2>
+          <h2 class="text-3xl sm:text-4xl text-[#161614]">What we automate.</h2>
           <p class="pt-3 text-base sm:text-lg text-[#5c5b55]">Four resilient backend patterns cover most manual busywork. Every pipeline ships with retries, schema validation, and clear logs.</p>
         </div>
         <div class="grid gap-6 md:grid-cols-2 pt-10" data-reveal>
           <article class="pb-card p-6 sm:p-8 flex flex-col justify-between gap-5">
             <div>
-              <p class="solution-kicker">Pipelines</p>
-              <h3 class="pt-2 text-lg font-semibold text-[#161614]">Document and data pipelines</h3>
+              <h3 class="text-lg font-semibold text-[#161614]">Document and data pipelines</h3>
               <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">Intake PDFs, forms, and spreadsheets, extract validated fields, and route records with the original source always attached.</p>
             </div>
             <a class="text-sm font-medium text-[#485800] hover:underline" href="/ai-agents">Add grounded agents &rarr;</a>
           </article>
           <article class="pb-card p-6 sm:p-8 flex flex-col justify-between gap-5">
             <div>
-              <p class="solution-kicker">CRM</p>
-              <h3 class="pt-2 text-lg font-semibold text-[#161614]">CRM and sales enrichment</h3>
+              <h3 class="text-lg font-semibold text-[#161614]">CRM and sales enrichment</h3>
               <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">Keep accounts complete and deduplicated automatically with scheduled enrichment, follow-up drafting, and clean handoffs.</p>
             </div>
             <a class="text-sm font-medium text-[#485800] hover:underline" href="/contact#scope">Scope your CRM &rarr;</a>
           </article>
           <article class="pb-card p-6 sm:p-8 flex flex-col justify-between gap-5">
             <div>
-              <p class="solution-kicker">Reporting</p>
-              <h3 class="pt-2 text-lg font-semibold text-[#161614]">Reporting automation</h3>
+              <h3 class="text-lg font-semibold text-[#161614]">Reporting automation</h3>
               <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">One verified version of the numbers generated on schedule from live databases and reviewed by a human before dispatch.</p>
             </div>
             <a class="text-sm font-medium text-[#485800] hover:underline" href="/contact#scope">Fix your reporting &rarr;</a>
           </article>
           <article class="pb-card p-6 sm:p-8 flex flex-col justify-between gap-5">
             <div>
-              <p class="solution-kicker">Scheduled Agents</p>
-              <h3 class="pt-2 text-lg font-semibold text-[#161614]">Scheduled AI agents</h3>
+              <h3 class="text-lg font-semibold text-[#161614]">Scheduled AI agents</h3>
               <p class="pt-2 text-sm leading-relaxed text-[#5c5b55]">Agents that monitor queues, inboxes, and external feeds around the clock, act within guardrails, and escalate exceptions.</p>
             </div>
             <a class="text-sm font-medium text-[#485800] hover:underline" href="/ai-agents">How agents stay reliable &rarr;</a>
@@ -208,16 +202,15 @@
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24">
         <div class="grid gap-10 lg:grid-cols-12 items-center" data-reveal>
           <div class="lg:col-span-6">
-            <p class="pb-eyebrow">Production reliability</p>
-            <h2 class="pt-3 text-3xl sm:text-4xl text-[#161614]">Run safely in production.</h2>
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Run safely in production.</h2>
             <p class="pt-4 text-base leading-relaxed text-[#5c5b55]">Automation without oversight is a liability. Every workflow we ship is resilient backend engineering: webhooks, idempotent queues, dead-letter recovery, CRM and ERP API integrations, structured schema validation, and runbook documentation.</p>
             <p class="pt-3 text-sm leading-relaxed text-[#5c5b55]">Automations feed directly into <a class="font-medium text-[#485800] underline underline-offset-4" href="/services/web-mobile">custom web dashboards and mobile apps</a> so work surfaces where your team already operates.</p>
-            <div class="flex flex-wrap gap-2 pt-6">
-              <span class="granola-pill">Audit trails on every run</span>
-              <span class="granola-pill">Human-review checkpoints</span>
-              <span class="granola-pill">Scoped data access</span>
-              <span class="granola-pill">Failure alerts &amp; retries</span>
-            </div>
+            <ul class="mt-6 pt-6 border-t border-[#47432a]/10 grid sm:grid-cols-2 gap-x-6 gap-y-2.5 text-sm font-medium text-[#161614]">
+              <li>Audit trails on every run</li>
+              <li>Human-review checkpoints</li>
+              <li>Scoped data access</li>
+              <li>Failure alerts &amp; retries</li>
+            </ul>
           </div>
           <div class="lg:col-span-6">
             <div class="framed framed-light">
@@ -232,8 +225,7 @@
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24">
         <div class="granola-closing-card grid gap-8 lg:grid-cols-12 lg:items-center" data-reveal>
           <div class="lg:col-span-8">
-            <p class="pb-eyebrow">Next step</p>
-            <h2 class="pt-2 text-3xl sm:text-4xl text-[#161614]">Start with one workflow.</h2>
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Start with one workflow.</h2>
             <p class="pt-3 text-base sm:text-lg text-[#5c5b55] max-w-2xl">Pick the single most painful manual process. We scope it, automate it, prove the reliability bar, then roll it out wider.</p>
           </div>
           <div class="lg:col-span-4 flex flex-wrap gap-3 lg:justify-end">
@@ -290,6 +282,6 @@
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js?v=20261221h" defer></script>
+  <script src="/js/site.js?v=20261223a" defer></script>
 </body>
 </html>

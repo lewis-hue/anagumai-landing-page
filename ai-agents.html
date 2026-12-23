@@ -64,7 +64,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="/styles.css?v=20261221j">
+  <link rel="stylesheet" href="/styles.css?v=20261223a">
 </head>
 <body>
   <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-neutral focus:text-neutral-content focus:px-4 focus:py-2 focus:rounded">Skip to content</a>
@@ -135,8 +135,7 @@
         </nav>
         <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-6">
           <div class="lg:col-span-7" data-hero-copy>
-            <p class="granola-pill"><span class="granola-pill-dot">Services</span> Verifiable AI Systems</p>
-            <h1 class="pt-5 text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">Custom AI agents you can verify, <span class="text-[#485800]">not just trust.</span></h1>
+            <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">Custom AI agents you can verify, <span class="text-[#485800]">not just trust.</span></h1>
             <p class="pt-5 text-base sm:text-lg leading-relaxed text-[#5c5b55] max-w-xl">Anagum AI builds deterministic-wrapped agents grounded in your documents and systems. Every claim carries a source citation, respects permissions, and passes human review.</p>
             <div class="flex flex-wrap items-center gap-3.5 pt-8">
               <a class="granola-btn-primary" data-magnet href="/contact#scope">Discuss your use case</a>
@@ -146,12 +145,12 @@
           <div class="lg:col-span-5">
             <div class="granola-art-stage">
               <div class="trace" data-trace role="img" aria-label="Illustrated agent run: the extractor pulls invoice fields into the database, the checker validates totals against the purchase order, the reporter files the record with two cited sources, ready for human sign-off.">
-                <div class="trace-bar"><span class="trace-dot live" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="trace-dot" aria-hidden="true"></span><span class="pl-2">agent-run · intake-extraction</span></div>
+                <div class="trace-bar"><span>agent-run &middot; intake-extraction</span></div>
                 <div class="trace-body" aria-hidden="true">
                   <div class="trace-step"><span class="trace-agent">extractor</span><span class="trace-text">Pulled 22 fields from the supplier invoice<span class="src">invoice #4821</span></span></div>
                   <div class="trace-step"><span class="trace-agent">checker</span><span class="trace-text">Totals match the purchase order<span class="src">PO-1093</span></span></div>
                   <div class="trace-step"><span class="trace-agent">reporter</span><span class="trace-text">Filed the record to the database<span class="src">2 sources</span></span></div>
-                  <p class="trace-verdict"><strong>Verified record.</strong> Waiting on human sign-off<span class="trace-caret"></span></p>
+                  <p class="trace-verdict"><strong>Verified record.</strong> Waiting on human sign-off.</p>
                 </div>
               </div>
             </div>
@@ -163,33 +162,27 @@
     <section class="granola-rail">
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24 border-t border-[#47432a]/10">
         <div class="max-w-2xl" data-reveal>
-          <p class="pb-eyebrow">Engineering disciplines</p>
-          <h2 class="pt-3 text-3xl sm:text-4xl text-[#161614]">How our agents stay trustworthy.</h2>
+          <h2 class="text-3xl sm:text-4xl text-[#161614]">How our agents stay trustworthy.</h2>
           <p class="pt-3 text-base sm:text-lg text-[#5c5b55]">Five architectural controls turn a fluent language model into production software your team can audit.</p>
         </div>
         <div class="pt-8" data-reveal>
           <article class="solution-row">
-            <p class="solution-kicker">Grounding</p>
             <div><h3 class="text-lg font-semibold text-[#161614]">Grounded in your data</h3><p class="pt-1 text-[#5c5b55] leading-relaxed">Agents answer from your indexed documents, tickets, and databases rather than model memory. No verifiable source, no fabricated claim.</p></div>
             <p><a class="text-sm font-medium text-[#485800] hover:underline whitespace-nowrap" href="/contact#scope">Ask about grounding &rarr;</a></p>
           </article>
           <article class="solution-row">
-            <p class="solution-kicker">Citations</p>
             <div><h3 class="text-lg font-semibold text-[#161614]">Source-linked citations</h3><p class="pt-1 text-[#5c5b55] leading-relaxed">Every key claim links back to the exact file, page, and passage it came from so reviewers verify work in seconds.</p></div>
             <p><a class="text-sm font-medium text-[#485800] hover:underline whitespace-nowrap" href="/products/the-eye">See live citations &rarr;</a></p>
           </article>
           <article class="solution-row">
-            <p class="solution-kicker">Permissions</p>
             <div><h3 class="text-lg font-semibold text-[#161614]">Permission scoping</h3><p class="pt-1 text-[#5c5b55] leading-relaxed">Retrieval and tool execution enforce the asking user's workspace and role permissions at the database layer.</p></div>
             <p><a class="text-sm font-medium text-[#485800] hover:underline whitespace-nowrap" href="/about">Our standards &rarr;</a></p>
           </article>
           <article class="solution-row">
-            <p class="solution-kicker">Review</p>
             <div><h3 class="text-lg font-semibold text-[#161614]">Human-in-the-loop review</h3><p class="pt-1 text-[#5c5b55] leading-relaxed">Drafts, extracted records, and external mutations queue for explicit human approval before touching a system of record.</p></div>
             <p><a class="text-sm font-medium text-[#485800] hover:underline whitespace-nowrap" href="/contact#scope">Scope approval gates &rarr;</a></p>
           </article>
           <article class="solution-row">
-            <p class="solution-kicker">Observability</p>
             <div><h3 class="text-lg font-semibold text-[#161614]">Evaluation &amp; observability</h3><p class="pt-1 text-[#5c5b55] leading-relaxed">Automated eval suites, hallucination checks, token and latency logging, and complete audit trails on every run.</p></div>
             <p><a class="text-sm font-medium text-[#485800] hover:underline whitespace-nowrap" href="/contact#scope">Ask about evals &rarr;</a></p>
           </article>
@@ -200,14 +193,13 @@
     <section class="band-tinted">
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24">
         <div class="max-w-2xl" data-reveal>
-          <p class="pb-eyebrow">Proven entry points</p>
-          <h2 class="pt-3 text-3xl sm:text-4xl text-[#161614]">Where agents pay off first.</h2>
+          <h2 class="text-3xl sm:text-4xl text-[#161614]">Where agents pay off first.</h2>
           <p class="pt-3 text-base sm:text-lg text-[#5c5b55]">The three starting points we recommend most, ordered by speed to measurable value.</p>
         </div>
         <div class="grid gap-6 md:grid-cols-3 pt-10" data-reveal>
-          <article class="pb-card p-6 sm:p-7 space-y-2.5"><p class="solution-kicker">Search &amp; Synthesis</p><h3 class="text-lg font-semibold text-[#161614]">Knowledge copilots</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Search across company documents and get citation-backed answers instead of ten open tabs and guesswork.</p></article>
-          <article class="pb-card p-6 sm:p-7 space-y-2.5"><p class="solution-kicker">Structured Records</p><h3 class="text-lg font-semibold text-[#161614]">Intake and extraction</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Pull structured fields from contracts, forms, and invoices into your database, schema-validated with the source attached.</p></article>
-          <article class="pb-card p-6 sm:p-7 space-y-2.5"><p class="solution-kicker">Compliance &amp; Briefs</p><h3 class="text-lg font-semibold text-[#161614]">Review and drafting</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Flag clauses that break written rules and draft summaries, responses, and reports for fast human approval.</p></article>
+          <article class="pb-card p-6 sm:p-7 space-y-2.5"><h3 class="text-lg font-semibold text-[#161614]">Knowledge copilots</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Search across company documents and get citation-backed answers instead of ten open tabs and guesswork.</p></article>
+          <article class="pb-card p-6 sm:p-7 space-y-2.5"><h3 class="text-lg font-semibold text-[#161614]">Intake and extraction</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Pull structured fields from contracts, forms, and invoices into your database, schema-validated with the source attached.</p></article>
+          <article class="pb-card p-6 sm:p-7 space-y-2.5"><h3 class="text-lg font-semibold text-[#161614]">Review and drafting</h3><p class="text-sm leading-relaxed text-[#5c5b55]">Flag clauses that break written rules and draft summaries, responses, and reports for fast human approval.</p></article>
         </div>
         <div class="pt-8" data-reveal>
           <a class="text-sm font-medium text-[#485800] hover:underline underline-offset-4" href="/ai-automations">Pair agents with workflow automations &rarr;</a>
@@ -219,8 +211,7 @@
       <div class="max-w-6xl mx-auto px-6 py-20 lg:py-24">
         <div class="granola-closing-card grid gap-8 lg:grid-cols-12 lg:items-center" data-reveal>
           <div class="lg:col-span-8">
-            <p class="pb-eyebrow">Next step</p>
-            <h2 class="pt-2 text-3xl sm:text-4xl text-[#161614]">Start with one knowledge base.</h2>
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Start with one knowledge base.</h2>
             <p class="pt-3 text-base sm:text-lg text-[#5c5b55] max-w-2xl">Pick the document pile your team searches most. We ground an agent in it, prove the citations hold against an eval set, then expand.</p>
           </div>
           <div class="lg:col-span-4 flex flex-wrap gap-3 lg:justify-end">
@@ -277,6 +268,6 @@
   </footer>
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
-  <script src="/js/site.js?v=20261221h" defer></script>
+  <script src="/js/site.js?v=20261223a" defer></script>
 </body>
 </html>

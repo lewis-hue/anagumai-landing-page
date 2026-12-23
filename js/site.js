@@ -1,5 +1,6 @@
-// Site motion: Granola-inspired calm spring reveals, scroll-elevated pill header,
-// and word-by-word tagline illumination. Fully visible without JS or under reduced motion.
+// Site motion: calm spring reveals, scroll-elevated pill header,
+// word-by-word tagline illumination, lazy demo players, and tabbed walkthroughs.
+// Fully visible without JS or under reduced motion.
 (function () {
   "use strict";
 
@@ -119,49 +120,120 @@
     });
   }
 
+  function syncActiveMilestone(player, currentTime) {
+    var milestones = Array.prototype.slice.call(
+      player.querySelectorAll(".walkthrough-milestone[data-seek]")
+    );
+    if (!milestones.length) return;
+    var activeIndex = 0;
+    for (var i = 0; i < milestones.length; i++) {
+      var seekAt = parseFloat(milestones[i].getAttribute("data-seek"));
+      if (isFinite(seekAt) && currentTime + 0.25 >= seekAt) {
+        activeIndex = i;
+      }
+    }
+    for (var j = 0; j < milestones.length; j++) {
+      var isCurrent = j === activeIndex;
+      if (isCurrent) {
+        milestones[j].classList.add("is-active");
+        milestones[j].setAttribute("aria-current", "true");
+      } else {
+        milestones[j].classList.remove("is-active");
+        milestones[j].removeAttribute("aria-current");
+      }
+    }
+  }
+
+  function hydrateDemoPlayer(player) {
+    if (!player || player.getAttribute("data-demo-loaded") === "1") return;
+    player.setAttribute("data-demo-loaded", "1");
+    var video = player.querySelector("video[data-demo-video]");
+    if (!video) return;
+    video.querySelectorAll("source[data-src]").forEach(function (src) {
+      src.setAttribute("src", src.getAttribute("data-src"));
+      src.removeAttribute("data-src");
+    });
+    video.load();
+    var captionEl = player.querySelector("[data-demo-caption]");
+    var rawCues = player.getAttribute("data-cues");
+    var cues = null;
+    if (captionEl && rawCues) {
+      try {
+        cues = JSON.parse(rawCues);
+      } catch (_) {
+        cues = null;
+      }
+    }
+    video.addEventListener("timeupdate", function () {
+      var t = video.currentTime || 0;
+      syncActiveMilestone(player, t);
+      if (!cues || !captionEl) return;
+      for (var i = 0; i < cues.length; i++) {
+        if (t >= cues[i].start && t < cues[i].end) {
+          if (captionEl.textContent !== cues[i].text) {
+            captionEl.textContent = cues[i].text;
+          }
+          return;
+        }
+      }
+    });
+  }
+
+  function bindDemoSeekButtons(player) {
+    if (!player || player.getAttribute("data-seek-bound") === "1") return;
+    player.setAttribute("data-seek-bound", "1");
+    var video = player.querySelector("video[data-demo-video]");
+    if (!video) return;
+    var pendingSeek = null;
+
+    video.addEventListener("loadedmetadata", function () {
+      if (pendingSeek !== null) {
+        var target = pendingSeek;
+        pendingSeek = null;
+        video.currentTime = target;
+        var p = video.play();
+        if (p && typeof p.catch === "function") p.catch(function () {});
+      }
+    });
+
+    player.querySelectorAll("[data-seek]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var seconds = parseFloat(btn.getAttribute("data-seek"));
+        if (!isFinite(seconds)) return;
+        hydrateDemoPlayer(player);
+        syncActiveMilestone(player, seconds);
+        if (video.readyState >= 1) {
+          pendingSeek = null;
+          video.currentTime = seconds;
+          var p = video.play();
+          if (p && typeof p.catch === "function") p.catch(function () {});
+        } else {
+          pendingSeek = seconds;
+        }
+      });
+    });
+  }
+
   function initLazyDemos() {
     var players = document.querySelectorAll("[data-demo-player]");
     if (!players.length) return;
-    function hydrate(player) {
-      if (player.getAttribute("data-demo-loaded") === "1") return;
-      player.setAttribute("data-demo-loaded", "1");
-      var video = player.querySelector("video[data-demo-video]");
-      if (!video) return;
-      video.querySelectorAll("source[data-src]").forEach(function (src) {
-        src.setAttribute("src", src.getAttribute("data-src"));
-        src.removeAttribute("data-src");
-      });
-      video.load();
-      var captionEl = player.querySelector("[data-demo-caption]");
-      var rawCues = player.getAttribute("data-cues");
-      if (captionEl && rawCues) {
-        try {
-          var cues = JSON.parse(rawCues);
-          video.addEventListener("timeupdate", function () {
-            var t = video.currentTime || 0;
-            for (var i = 0; i < cues.length; i++) {
-              if (t >= cues[i].start && t < cues[i].end) {
-                if (captionEl.textContent !== cues[i].text) {
-                  captionEl.textContent = cues[i].text;
-                }
-                return;
-              }
-            }
-          });
-        } catch (_) {
-          // Ignore malformed cues
-        }
-      }
+    players.forEach(bindDemoSeekButtons);
+
+    function isHiddenPanel(el) {
+      return Boolean(el.closest("[hidden]"));
     }
+
     if (typeof IntersectionObserver === "undefined") {
-      players.forEach(hydrate);
+      players.forEach(function (player) {
+        if (!isHiddenPanel(player)) hydrateDemoPlayer(player);
+      });
       return;
     }
     var observer = new IntersectionObserver(
       function (entries) {
         entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            hydrate(entry.target);
+          if (entry.isIntersecting && !isHiddenPanel(entry.target)) {
+            hydrateDemoPlayer(entry.target);
             observer.unobserve(entry.target);
           }
         });
@@ -169,13 +241,72 @@
       { rootMargin: "300px 0px 300px 0px", threshold: 0.01 }
     );
     players.forEach(function (player) {
-      observer.observe(player);
+      if (!isHiddenPanel(player)) observer.observe(player);
+    });
+  }
+
+  function initWalkthroughTabs() {
+    var tabs = Array.prototype.slice.call(
+      document.querySelectorAll("[data-walkthrough-tab]")
+    );
+    if (!tabs.length) return;
+
+    function activate(tabId, focusTab) {
+      tabs.forEach(function (tab) {
+        var selected = tab.getAttribute("data-walkthrough-tab") === tabId;
+        tab.setAttribute("aria-selected", selected ? "true" : "false");
+        tab.setAttribute("tabindex", selected ? "0" : "-1");
+        if (selected && focusTab) tab.focus();
+      });
+
+      document.querySelectorAll("[data-walkthrough-panel]").forEach(function (panel) {
+        var isMatch = panel.getAttribute("data-walkthrough-panel") === tabId;
+        if (isMatch) {
+          panel.hidden = false;
+          var player = panel.querySelector("[data-demo-player]");
+          if (player) {
+            bindDemoSeekButtons(player);
+            hydrateDemoPlayer(player);
+          }
+        } else {
+          panel.querySelectorAll("video").forEach(function (v) {
+            if (!v.paused) v.pause();
+          });
+          panel.hidden = true;
+        }
+      });
+
+      if (typeof window.ScrollTrigger !== "undefined") {
+        window.ScrollTrigger.refresh();
+      }
+    }
+
+    tabs.forEach(function (tab, index) {
+      var isSelected = tab.getAttribute("aria-selected") === "true";
+      tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+
+      tab.addEventListener("click", function () {
+        activate(tab.getAttribute("data-walkthrough-tab"), false);
+      });
+
+      tab.addEventListener("keydown", function (event) {
+        var nextIndex = null;
+        if (event.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+        else if (event.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (event.key === "Home") nextIndex = 0;
+        else if (event.key === "End") nextIndex = tabs.length - 1;
+        if (nextIndex !== null) {
+          event.preventDefault();
+          activate(tabs[nextIndex].getAttribute("data-walkthrough-tab"), true);
+        }
+      });
     });
   }
 
   function init() {
     initHeaderScroll();
     initLazyDemos();
+    initWalkthroughTabs();
     initTaglineReveal();
     initMagnet();
     if (reducedMotion()) return;
