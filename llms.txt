@@ -1,0 +1,27 @@
+# Anagum AI
+
+> Anagum AI (`https://www.anagumai.com`) builds governed AI systems, custom software applications, enterprise integrations, and **THE EYE** (`https://app.anagumai.com`), an all-in-one AI workspace for cited academic and policy research, plain-English Custom Apps, and civic/team operations.
+
+## Core Products & Services
+
+- **THE EYE (`https://app.anagumai.com`)**: Governed AI workspace featuring Research Studio & Source Writer (theses, dissertations, systematic reviews, APA/Harvard/MLA/IEEE citations, PDF/Word DOCX/LaTeX export), Custom Apps (build internal trackers, dashboards, and approval portals from plain English), Recording Studio (audio/video to transcripts and press releases), and Civic & Team Ops (fundraising, events, field register, isolated vault, WhatsApp alerts).
+- **Custom AI Systems & Agents (`https://www.anagumai.com/ai-agents`)**: Production multi-agent workflows with human approval gates, audit trails, and tool integrations.
+- **AI Automations (`https://www.anagumai.com/ai-automations`)**: Document pipelines, compliance reviews, procurement scoring, and operational automations.
+- **Web & Mobile Product Engineering (`https://www.anagumai.com/services/web-mobile`)**: Full-stack web, mobile, and cloud systems built for scale, security, and multi-tenant isolation.
+
+## Live Product Walkthroughs (1080p)
+
+- [All Walkthroughs on Anagum AI](https://www.anagumai.com/products#walkthroughs)
+- [Research Studio Live Proof](https://app.anagumai.com/#demo?track=research)
+- [Custom Apps Live Proof](https://app.anagumai.com/#demo?track=apps)
+- [Civic & Team Ops Live Proof](https://app.anagumai.com/#demo?track=civic)
+
+## Key Pages
+
+- [Home](https://www.anagumai.com/)
+- [Products & Live Walkthroughs](https://www.anagumai.com/products)
+- [THE EYE Case File](https://www.anagumai.com/products/the-eye)
+- [Solutions](https://www.anagumai.com/solutions)
+- [Pricing](https://www.anagumai.com/pricing)
+- [Contact & Scoping Call](https://www.anagumai.com/contact)
+- [Complete Reference](https://www.anagumai.com/llms-full.txt)

@@ -1,43 +1,15 @@
 1
-00:00:09,0 --> 00:00:23,110
-Welcome to Custom Apps. This is where you stop paying for ten separate tools. Describe the one feature your team actually needs, in plain words, and watch THE EYE build it here, private to your workspace.
+00:00:00,450 --> 00:00:20,970
+Welcome to Custom Apps in THE EYE. Instead of stitching together five separate subscriptions, describe a complex enterprise workflow once. Here we ask the coding teammate to build a full Procurement, Vendor Risk, and Contract Approval OS with executive KPIs, Recharts analytics, a Kanban board, a searchable registry, and persistent database records.
 
 2
-00:00:24,0 --> 00:00:38,20
-Start from real data. Tap the plus and drop in a spreadsheet of past meetings. The import is read right in the composer: owners, action items, and due dates, understood before the first prompt.
+00:00:26,650 --> 00:00:43,740
+Verified in an isolated Firecracker MicroVM and mounted live. Every KPI card, Recharts visualization, Kanban board, and searchable contract table runs real code backed by your workspace database. Watch a new contract persist directly through the workspace SDK with zero errors.
 
 3
-00:00:58,620 --> 00:01:11,920
-Now describe the workspace you want. Record meetings, transcribe the notes, capture every action item with an owner and a due date, and keep it all searchable. One prompt, sent once.
+00:01:01,780 --> 00:01:14,600
+Need an adjustment? Attach a reference screenshot right in the composer and describe the refinement. Follow-up runs take the fast-path patcher, updating only the changed files while keeping every untouched module byte-identical.
 
 4
-00:01:12,220 --> 00:01:23,740
-There it is, ready to use. Create a meeting, add the action items, and everything saves to your workspace. This is a working app, not a screenshot.
-
-5
-00:01:24,40 --> 00:01:34,380
-Refine it by asking. Add an assignee filter, so anyone can pull up just their own action items. Same app, follow-up prompt.
-
-6
-00:01:34,680 --> 00:01:43,220
-Ask again: a due-date column on every item, with overdue work called out clearly, and no label sitting on top of its input.
-
-7
-00:01:53,620 --> 00:02:06,840
-One more pass for polish. Every label above its input, clear spacing, readable columns, no overlapped or truncated text. The builder heals its own layout when you ask.
-
-8
-00:02:14,560 --> 00:02:27,590
-Bring a tool you already love. Paste its web address into a prompt, and REA inspects it first: screens, endpoints, and structure laid out in an evidence dossier before anything is built.
-
-9
-00:02:54,280 --> 00:03:03,570
-Send once more, and the adapted build lands in your workspace thread. Test it straight away, like any other app, on your own data.
-
-10
-00:03:03,870 --> 00:03:14,520
-When it is right, confirm and add it to Curated. Choose who sees it and what each role can do. One click publishes it to this workspace only.
-
-11
-00:03:25,510 --> 00:03:41,160
-Now use it the way your team will. Open it from the sidebar like any built-in tool, add a meeting, reload the page. Still there. Your tool, your data, one subscription. That is Custom Apps.
+00:01:15,820 --> 00:01:27,580
+The targeted patch hot-swaps straight into the live preview with zero rebuild disruption. When everything looks right, confirm role permissions and publish straight to Curated so your team opens it like a native module.

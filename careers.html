@@ -131,10 +131,11 @@
           </ol>
         </nav>
         <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-6">
-          <div class="lg:col-span-6" data-hero-copy>
+          <div class="lg:col-span-6 space-y-4" data-hero-copy>
+            <p class="pb-eyebrow">Remote software engineering studio</p>
             <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">Build production software <span class="text-[#485800]">with engineers who ship.</span></h1>
-            <p class="pt-5 text-base sm:text-lg leading-relaxed text-[#5c5b55]">We are a focused, remote-first studio shipping web platforms, mobile apps, and verifiable AI systems across client work and our own product suite. Direct ownership from architecture to production.</p>
-            <div class="flex flex-wrap items-center gap-3.5 pt-8">
+            <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">We are a focused, remote-first studio shipping web platforms, mobile apps, and verifiable AI systems across client work and our live platform THE EYE. Direct ownership from architecture to production.</p>
+            <div class="flex flex-wrap items-center gap-3.5 pt-3">
               <a class="granola-btn-primary" data-magnet href="#roles">See open roles</a>
               <a class="granola-btn-outline" href="#apply">Open application</a>
             </div>
@@ -172,10 +173,10 @@
             <div class="md:col-span-9">
               <p class="font-mono text-xs text-[#84827a] pb-1.5">Remote &middot; Full-time &middot; Engineering</p>
               <h3 class="text-xl font-semibold text-[#161614]">Senior AI Engineer</h3>
-              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Design and ship LLM systems for clients: knowledge copilots, extraction pipelines, and AI agents running in production.</p>
+              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Design and ship verifiable AI systems for clients and THE EYE: citation-backed search, extraction pipelines, and governed AI teammates running in production.</p>
               <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-[#5c5b55] list-disc">
-                <li>You have shipped production features built on LLMs, not just prototypes.</li>
-                <li>You are comfortable with retrieval, citations, and evals that prove outputs hold.</li>
+                <li>You have shipped production LLM features used by real teams every day.</li>
+                <li>You are comfortable with retrieval, passage citations, and eval suites that verify accuracy.</li>
                 <li>You write Python and TypeScript, and review code with care.</li>
               </ul>
             </div>
@@ -188,7 +189,7 @@
             <div class="md:col-span-9">
               <p class="font-mono text-xs text-[#84827a] pb-1.5">Remote &middot; Full-time &middot; Engineering</p>
               <h3 class="text-xl font-semibold text-[#161614]">Full-Stack Engineer</h3>
-              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Build customer portals, dashboards, and AI-native SaaS: Next.js frontends, clean APIs, and Postgres backends with auth and permissions.</p>
+              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Build customer portals, operations dashboards, and verifiable AI platforms: Next.js frontends, clean APIs, and Postgres backends with RLS and role permissions.</p>
               <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-[#5c5b55] list-disc">
                 <li>You have shipped production Next.js apps backed by Postgres.</li>
                 <li>You design predictable, well-documented APIs.</li>
@@ -220,7 +221,7 @@
             <div class="md:col-span-9">
               <p class="font-mono text-xs text-[#84827a] pb-1.5">Remote &middot; Contract &middot; Design</p>
               <h3 class="text-xl font-semibold text-[#161614]">Product Designer (Contract)</h3>
-              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Turn complex workflows into clear interfaces for portals and dashboards. Own design end to end with engineers, from first sketch to shipped UI.</p>
+              <p class="pt-2 text-sm sm:text-base text-[#5c5b55]">Turn complex workflows into clear interfaces for portals, dashboards, and verifiable AI workspaces. Own design end to end with engineers, from first sketch to shipped UI.</p>
               <ul class="grid gap-1.5 pt-3 pl-5 text-sm text-[#5c5b55] list-disc">
                 <li>Your portfolio shows B2B or SaaS work used by real teams.</li>
                 <li>You think in systems: components, states, and edge cases included.</li>
@@ -240,22 +241,22 @@
       <div class="max-w-3xl mx-auto px-6 py-14 lg:py-16">
         <div data-reveal>
           <h2 class="text-3xl sm:text-4xl text-[#161614]">Apply in two minutes.</h2>
-          <p class="pt-3 text-base text-[#5c5b55]">Fill in the form and attach your resume. Every application is read by a real engineer.</p>
+          <p class="pt-3 text-base text-[#5c5b55]">Complete the short brief below to open a pre-addressed email to <!--email_off--><a class="font-medium text-[#485800] underline underline-offset-4" href="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI">careers@anagumai.com</a><!--/email_off-->, then attach your resume. Every application is read by an engineer.</p>
         </div>
         <div class="pb-card p-6 sm:p-8 mt-8" data-reveal>
-          <form id="apply-form" novalidate data-endpoint="https://usebasin.com/f/REPLACE-WITH-YOUR-FORM-ID">
+          <form id="apply-form" action="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI" method="post" enctype="text/plain">
             <div class="grid gap-5 sm:grid-cols-2">
               <div>
                 <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-name">Full name</label>
-                <input class="pb-input" type="text" id="apply-name" name="name" autocomplete="name" maxlength="120" required>
+                <input class="pb-input" type="text" id="apply-name" name="Name" autocomplete="name" maxlength="120" required>
               </div>
               <div>
                 <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-email">Email</label>
-                <input class="pb-input" type="email" id="apply-email" name="email" autocomplete="email" maxlength="120" required>
+                <input class="pb-input" type="email" id="apply-email" name="Email" autocomplete="email" maxlength="120" required>
               </div>
               <div class="sm:col-span-2">
                 <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-position">Position</label>
-                <select class="pb-select" id="apply-position" name="position" required>
+                <select class="pb-select" id="apply-position" name="Position" required>
                   <option value="">Choose a role</option>
                   <option value="Senior AI Engineer">Senior AI Engineer</option>
                   <option value="Full-Stack Engineer">Full-Stack Engineer</option>
@@ -266,27 +267,22 @@
               </div>
               <div>
                 <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-linkedin">LinkedIn <span class="font-normal text-[#84827a]">(optional)</span></label>
-                <input class="pb-input" type="url" id="apply-linkedin" name="linkedin" autocomplete="url" maxlength="300" placeholder="linkedin.com/in/you">
+                <input class="pb-input" type="url" id="apply-linkedin" name="LinkedIn" autocomplete="url" maxlength="300" placeholder="https://linkedin.com/in/you">
               </div>
               <div>
-                <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-portfolio">Portfolio <span class="font-normal text-[#84827a]">(optional)</span></label>
-                <input class="pb-input" type="url" id="apply-portfolio" name="portfolio" autocomplete="url" maxlength="300" placeholder="your-work.example.com">
+                <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-portfolio">Portfolio or resume link <span class="font-normal text-[#84827a]">(optional)</span></label>
+                <input class="pb-input" type="url" id="apply-portfolio" name="Portfolio" autocomplete="url" maxlength="300" placeholder="https://your-work.example.com">
               </div>
               <div class="sm:col-span-2">
-                <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-note">Cover note <span class="font-normal text-[#84827a]">(optional)</span></label>
-                <textarea class="pb-textarea" id="apply-note" name="note" rows="3" maxlength="1000" placeholder="What you want to build, and one thing you shipped."></textarea>
-              </div>
-              <div class="sm:col-span-2">
-                <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-resume">Resume / CV</label>
-                <input class="granola-file-input" type="file" id="apply-resume" name="resume" accept=".pdf,.doc,.docx" required>
-                <p class="text-xs text-[#84827a] pt-1.5">PDF or Word, max 10 MB.</p>
+                <label class="block text-sm font-medium text-[#161614] pb-1.5" for="apply-note">Cover note</label>
+                <textarea class="pb-textarea" id="apply-note" name="Note" rows="3" maxlength="1000" placeholder="What you want to build, and one production system you shipped." required></textarea>
+                <p class="text-xs text-[#84827a] pt-1.5">Attach your PDF or Word resume in the email draft that opens, or include a link above.</p>
               </div>
             </div>
             <div class="flex flex-wrap items-center justify-between gap-4 pt-6">
-              <button class="granola-btn-primary" type="button" id="apply-submit">Submit application</button>
-              <span class="text-xs text-[#5c5b55]">Or email <!--email_off--><a class="font-medium text-[#485800] underline" href="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI">careers@anagumai.com</a><!--/email_off--></span>
+              <button class="granola-btn-primary" type="submit">Open application email</button>
+              <span class="text-xs text-[#5c5b55]">Direct email: <!--email_off--><a class="font-medium text-[#485800] underline" href="mailto:careers@anagumai.com?subject=Application%20for%20Anagum%20AI">careers@anagumai.com</a><!--/email_off--></span>
             </div>
-            <p class="pt-3 text-sm font-medium text-[#1f1f1d]" id="apply-status" role="status"></p>
           </form>
         </div>
       </div>
@@ -339,6 +335,5 @@
   <script src="/js/gsap.min.js" defer></script>
   <script src="/js/ScrollTrigger.min.js" defer></script>
   <script src="/js/site.js?v=20261223a" defer></script>
-  <script src="/apply.js?v=20261219d" defer></script>
 </body>
 </html>

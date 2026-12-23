@@ -8,31 +8,31 @@
     {
       slug: "the-eye",
       name: "THE EYE",
-      tagline: "Verifiable AI research and team operations worksuite",
+      tagline: "Governed research, team operations, and custom workspace apps",
       description:
-        "Isolated multi-tenant workspaces for live 500-page web research scans, passage-linked citation drafting, evidence matrices, custom workspace apps, and role-based human approval gates.",
-      url: "https://app.anagumai.com",
+        "Scan up to 500 pages per search, draft cited documents beside your PDFs in Source Writer, run approval-gated team operations, and build private workspace apps tested safely before your team sees them.",
+      url: "https://app.anagumai.com/login?intent=starter",
       metrics: [
-        { label: "Crawl depth", value: "500 pages / scan" },
-        { label: "Isolation", value: "PostgreSQL RLS" },
-        { label: "Citations", value: "Passage-linked citations" }
+        { label: "Scan depth", value: "500 pages / scan" },
+        { label: "Data privacy", value: "Private per team" },
+        { label: "Custom Apps", value: "Tested safely" }
       ],
       pillars: [
         {
           title: "Deep scans",
-          body: "Web and literature crawls up to 500 pages indexed into structured evidence matrices."
+          body: "Live web and literature scans up to 500 pages, indexed into clickable evidence matrices."
         },
         {
           title: "Source Writer",
-          body: "Hovering any inline citation highlights the exact supporting passage in the vault."
+          body: "Every inline citation opens the exact PDF page or archived web passage in your vault."
         },
         {
           title: "Custom Apps",
-          body: "Generate internal workspace modules directly on your isolated collections."
+          body: "Describe a tracker, dashboard, or intake form in plain words. THE EYE builds it on your workspace data, verifies that it works safely, and pins it to your sidebar for the right team members."
         },
         {
           title: "Approval gates",
-          body: "Role-based access, pooled credits, messaging bridges, and immutable audit trails."
+          body: "Team roles and permissions, pooled team credits, messaging bridges, and complete activity history."
         }
       ],
       privacyUrl: "/privacy"
@@ -90,7 +90,7 @@
     launch.href = product.url;
     launch.rel = "noopener";
     launch.className = "granola-btn-primary granola-btn-sm";
-    launch.textContent = "Launch THE EYE";
+    launch.textContent = "Start 7-day free trial";
     actions.appendChild(launch);
 
     var details = document.createElement("a");
