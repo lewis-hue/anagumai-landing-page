@@ -1,15 +1,27 @@
 1
-00:00:00,450 --> 00:00:17,710
-Welcome to Custom Apps in THE EYE. Instead of paying for five separate tools, describe what your team needs in plain words. Here we ask THE EYE to build a Corporate Supplier and Contract Governance workspace with executive summary cards, spend analytics, a searchable contract table, and live workspace records.
+00:00:00,450 --> 00:00:18,350
+Welcome to Custom Apps in THE EYE. Instead of stitching together five separate subscriptions, describe what your team needs in plain words. Here we ask THE EYE to build a Corporate Supplier and Contract Governance hub with executive summary cards, department spend charts, a searchable contract registry, and live workspace records.
 
 2
-00:00:18,880 --> 00:00:31,750
-THE EYE verifies that the app works safely before mounting it live. Every summary card, chart, stage board, and searchable contract table runs on your workspace data. Watch a new contract save straight into your workspace with zero errors.
+00:00:19,580 --> 00:00:36,860
+Watch the entire build unfold in real time, sped up slightly so you see every step. First, THE EYE plans the workspace tables, workflows, and permissions. Next, it writes each interface file, streams the live interactive preview into your browser, and runs automated safety and self-checks before enabling publish.
 
 3
-00:00:32,980 --> 00:00:43,900
-Need an adjustment? Attach a reference screenshot right in the chat box and describe what to change. Follow-up edits update only the parts you asked for while keeping the rest of your working app intact.
+00:01:10,920 --> 00:01:24,360
+Once the self-test passes, test your app immediately. Open New Contract, enter Acme Cloud Corp with contract value and dates, and save. The record writes straight into your workspace data and updates the live contract registry with zero errors.
 
 4
-00:00:45,150 --> 00:00:55,400
-The update appears right inside your live preview without starting over. When everything looks right, choose who can access it and pin the app to your workspace sidebar for the right team members.
+00:01:25,550 --> 00:01:35,290
+Need a refinement? Drop a reference screenshot straight into the chat box and describe the change you want, like adding a high-value approval alert banner and quick risk filter pills.
+
+5
+00:01:36,750 --> 00:01:47,140
+Follow-up edits patch only the files you asked to change instead of starting over from scratch. Watch the updated code compile cleanly and pass self-checks again while preserving your working app.
+
+6
+00:02:01,750 --> 00:02:19,080
+When everything looks right, click Confirm and add to Curated. Inside the Publish dialog, choose whether this app is shared across your entire organization or strictly inside this workspace, then set exact View, Create, and Approve permissions for each team role. Once every conformance check shows green, click Publish.
+
+7
+00:02:29,750 --> 00:02:45,730
+Your finished app now lives right in your team's Curated sidebar alongside built-in tools. Open it directly from the sidebar, review your live KPI cards and saved contract records, and reload the page so you see your custom workspace app and all of its data stay right there, private to your team.

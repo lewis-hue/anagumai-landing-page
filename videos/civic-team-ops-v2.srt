@@ -1,31 +1,35 @@
 1
-00:00:00,450 --> 00:00:09,070
-Welcome to Civic and Team Operations in THE EYE. Today brings overdue items, approvals, and workspace priorities into one calm, uncluttered view.
+00:00:00,450 --> 00:00:10,240
+Welcome to Civic and Team Operations in THE EYE. Today gathers your team's active priorities, pending approvals, and upcoming schedule into one focused command view.
 
 2
-00:00:10,320 --> 00:00:17,440
-In Tasks, every deliverable carries an owner, due date, and clear escalation path straight to workspace administrators.
+00:00:11,480 --> 00:00:21,520
+In Tasks, teams create structured deliverables with clear owners, priorities, and escalation paths. Watch a new Q1 compliance review task save straight to the shared workspace board.
 
 3
-00:00:18,680 --> 00:00:24,080
-The Assistant executes workspace actions under your live role permissions with transparent receipts.
+00:00:22,720 --> 00:00:34,690
+The governed Assistant runs directly inside your workspace with your exact role permissions. Ask it for an operational summary, and watch it respond live while keeping full tool receipts and respecting gated access.
 
 4
-00:00:25,350 --> 00:00:34,540
-Communication rooms open cleanly for verified organizations and guide personal workspaces clearly instead of surfacing raw authorization errors.
+00:00:48,450 --> 00:01:00,470
+Communication rooms keep internal discussions and member invitations inside verified organizations, with clear guidance whenever verification is required instead of raw authorization errors.
 
 5
-00:00:35,750 --> 00:00:45,520
-Calendar and Routines keep team schedules and recurring automations on track, while Storage and Files indexes every uploaded document privately inside your workspace.
+00:01:01,720 --> 00:01:09,350
+Calendar coordinates rallies, hearings, and team milestones, while Routines automates recurring daily briefings and reminders on your schedule.
 
 6
-00:00:50,820 --> 00:01:00,420
-Field teams maintain live station registers, and Finance ledgers stay read-only until an administrator explicitly unlocks posting with auditable approval records.
+00:01:13,850 --> 00:01:22,010
+Storage and Files keeps every policy brief, pledge sheet, and field report strictly separated inside your workspace vault with zero model training.
 
 7
-00:01:04,080 --> 00:01:14,040
-Identity and Accounts displays your Google sign-in and authenticator verification clearly, enforcing organization verification before team workspaces save.
+00:01:23,220 --> 00:01:38,770
+For civic secretariats and field operations, live station registers track agents and reports, Finance keeps donor pledges and budget ledgers protected by administrator approval gates, and Recording Studio converts speeches and meetings into clean transcripts and press drafts.
 
 8
-00:01:15,250 --> 00:01:23,890
-Plan upgrades route straight through Paddle checkout, and Billing History stays clean, aligned, and free of stale pending rows. One governed workspace, every receipt kept.
+00:01:47,280 --> 00:01:58,680
+In People and Access, organization owners invite teammates using ready-made role templates for Admins, Developers, Finance, and Members, with live seat tracking and strict isolation between workspaces.
+
+9
+00:01:59,920 --> 00:02:13,400
+Your Accounts hub separates your personal workspace from verified Team organizations, protects sensitive actions with authenticator 2FA, and routes Team plans and invoices cleanly through Paddle billing with pooled organization credits.

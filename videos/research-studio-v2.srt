@@ -1,19 +1,35 @@
 1
-00:00:00,450 --> 00:00:11,490
-Welcome to Research Studio in THE EYE. Every source paper and crawled page stays isolated in your workspace vault, ready to open beside your manuscript and cite with page-level source receipts.
+00:00:00,450 --> 00:00:11,750
+Welcome to Research Studio in THE EYE. Start in Discovery to crawl peer-reviewed literature and index project PDFs privately inside your workspace vault, ready for page-level citations.
 
 2
-00:00:12,680 --> 00:00:24,010
-In Source Writer, your manuscript sits beside your attached PDF sources. Manage drafts cleanly from the project menu, and click any heading in the Outline inspector to jump directly to that section.
+00:00:12,950 --> 00:00:23,530
+Open Source Writer to draft directly beside your attached source paper. Manage drafts cleanly from the project menu, and tap any heading in the Outline inspector to jump straight to that section.
 
 3
-00:00:25,250 --> 00:00:33,340
-The Research Copilot answers strictly from your attached vault sources, keeping credit spend lean while grounding every sentence in inline citations.
+00:00:24,750 --> 00:00:34,570
+Put the Research Copilot to work on your attached papers. Ask a focused question, and watch it read your vault PDF and ground every sentence strictly in your uploaded sources.
 
 4
-00:00:37,580 --> 00:00:49,270
-Switch citation standards at any moment. APA, Harvard, MLA, and IEEE update every narrative and parenthetical citation chip along with the bibliography automatically.
+00:00:35,750 --> 00:00:44,390
+Sped up here, the Copilot checks the attached Wiley study, verifies page offsets, and writes a concise cited synthesis with clickable inline source chips.
 
 5
-00:00:50,520 --> 00:01:02,180
-When your draft is ready, export directly to publication-formatted PDF, journal Word DOCX, or Overleaf LaTeX with every inline citation and hanging reference cleanly resolved.
+00:00:58,250 --> 00:01:11,040
+Switch citation standards any time. Moving across Harvard, MLA, IEEE, and APA 7th automatically reformats every narrative and parenthetical citation chip alongside your bibliography.
+
+6
+00:01:12,280 --> 00:01:21,600
+Before exporting, Research Studio gives you a complete verification suite. The Evidence Matrix maps every claim directly to its source passage and page number.
+
+7
+00:01:22,820 --> 00:01:29,340
+Verify checks passages against your attached papers to flag unsupported claims before peer review or submission.
+
+8
+00:01:30,580 --> 00:01:40,110
+Rubric Audit scores your manuscript against your marking criteria, while AI Detect, Humanize, and Originality help polish formulaic passages cleanly.
+
+9
+00:01:44,780 --> 00:01:58,030
+Finally, export directly from Source Writer to publication-formatted PDF, journal Word DOCX, or Overleaf LaTeX, every heading, inline citation, and hanging reference arrives intact and ready to submit.
