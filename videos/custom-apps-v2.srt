@@ -1,15 +1,15 @@
 1
-00:00:00,450 --> 00:00:20,970
-Welcome to Custom Apps in THE EYE. Instead of stitching together five separate subscriptions, describe a complex enterprise workflow once. Here we ask the coding teammate to build a full Procurement, Vendor Risk, and Contract Approval OS with executive KPIs, Recharts analytics, a Kanban board, a searchable registry, and persistent database records.
+00:00:00,450 --> 00:00:17,710
+Welcome to Custom Apps in THE EYE. Instead of paying for five separate tools, describe what your team needs in plain words. Here we ask THE EYE to build a Corporate Supplier and Contract Governance workspace with executive summary cards, spend analytics, a searchable contract table, and live workspace records.
 
 2
-00:00:26,650 --> 00:00:43,740
-Verified in an isolated Firecracker MicroVM and mounted live. Every KPI card, Recharts visualization, Kanban board, and searchable contract table runs real code backed by your workspace database. Watch a new contract persist directly through the workspace SDK with zero errors.
+00:00:18,880 --> 00:00:31,750
+THE EYE verifies that the app works safely before mounting it live. Every summary card, chart, stage board, and searchable contract table runs on your workspace data. Watch a new contract save straight into your workspace with zero errors.
 
 3
-00:01:01,780 --> 00:01:14,600
-Need an adjustment? Attach a reference screenshot right in the composer and describe the refinement. Follow-up runs take the fast-path patcher, updating only the changed files while keeping every untouched module byte-identical.
+00:00:32,980 --> 00:00:43,900
+Need an adjustment? Attach a reference screenshot right in the chat box and describe what to change. Follow-up edits update only the parts you asked for while keeping the rest of your working app intact.
 
 4
-00:01:15,820 --> 00:01:27,580
-The targeted patch hot-swaps straight into the live preview with zero rebuild disruption. When everything looks right, confirm role permissions and publish straight to Curated so your team opens it like a native module.
+00:00:45,150 --> 00:00:55,400
+The update appears right inside your live preview without starting over. When everything looks right, choose who can access it and pin the app to your workspace sidebar for the right team members.
