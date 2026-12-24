@@ -23,5 +23,6 @@
 - [THE EYE Case File](https://www.anagumai.com/products/the-eye)
 - [Solutions](https://www.anagumai.com/solutions)
 - [Pricing](https://www.anagumai.com/pricing)
+- [Machine-Readable Pricing](https://www.anagumai.com/pricing.md)
 - [Contact & Scoping Call](https://www.anagumai.com/contact)
 - [Complete Reference](https://www.anagumai.com/llms-full.txt)
