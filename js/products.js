@@ -11,7 +11,7 @@
       tagline: "Governed research, team operations, and custom workspace apps",
       description:
         "Scan up to 500 pages per search, draft cited documents beside your PDFs in Source Writer, run approval-gated team operations, and build private workspace apps tested safely before your team sees them.",
-      url: "https://app.anagumai.com/login?intent=starter",
+      url: "https://app.anagumai.com/signup?intent=free",
       metrics: [
         { label: "Scan depth", value: "500 pages / scan" },
         { label: "Data privacy", value: "Private per team" },
