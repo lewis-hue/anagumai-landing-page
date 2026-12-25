@@ -82,11 +82,14 @@
             <span>Services</span>
             <svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </summary>
-          <div class="absolute left-0 top-full mt-3 w-64 rounded-2xl border border-[#47432a]/15 bg-white p-2 shadow-[0_18px_40px_rgba(31,31,29,0.12)]">
-            <a class="block rounded-xl px-3.5 py-2.5 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/solutions">All Deployments &amp; Services</a>
-            <a class="block rounded-xl px-3.5 py-2.5 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/web-mobile">Web &amp; Mobile Engineering</a>
-            <a class="block rounded-xl px-3.5 py-2.5 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/ai-agents">Verifiable AI Systems</a>
-            <a class="block rounded-xl px-3.5 py-2.5 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/ai-automations">Workflow Automations</a>
+          <div class="absolute left-0 top-full mt-3 w-72 rounded-2xl border border-[#47432a]/15 bg-white p-2 shadow-[0_18px_40px_rgba(31,31,29,0.12)]">
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/solutions">All Deployments &amp; Services</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/custom-ai-agent-development">Custom AI Agent Development</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/rag-and-document-ai-systems">RAG &amp; Document AI Systems</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/saas-mvp-engineering">Multi-Tenant SaaS &amp; MVP</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/web-mobile">Web &amp; Mobile Engineering</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/ngo-grant-and-me-data-systems">NGO Grant &amp; M&amp;E Portals</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm font-medium text-[#485800] hover:bg-[#f7f7f2]" href="/estimate">60-Second Cost Estimator</a>
           </div>
         </details>
         <a href="/about" class="granola-nav-link">About</a>
@@ -135,8 +138,8 @@
           <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">Custom software built for your team, <span class="text-[#485800]">with 100% client IP ownership.</span></h1>
           <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">Pick what we build (web, mobile, verifiable AI teammates, or workflow automations) and how we work together. Every project ships weekly staging builds and fixed USD quotes within 48 hours.</p>
           <div class="flex flex-wrap items-center gap-3.5 pt-2">
-            <a class="granola-btn-primary" data-magnet href="/contact#scope">Book a 20-min scoping call</a>
-            <a class="granola-btn-outline" href="/pricing">View starting prices</a>
+            <a class="granola-btn-primary" data-magnet href="/estimate">60-second cost estimator</a>
+            <a class="granola-btn-outline" href="/contact#scope">Book a 20-min scoping call</a>
           </div>
         </div>
       </div>
@@ -232,8 +235,49 @@
       </div>
     </section>
 
-    <section class="granola-rail">
+    <section class="granola-rail" id="practices">
       <div class="max-w-6xl mx-auto px-6 py-14 lg:py-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4" data-reveal>
+          <div class="max-w-2xl">
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Specialized engineering guides &amp; proof.</h2>
+            <p class="pt-2 text-base text-[#5c5b55]">Detailed deliverables, timelines, and FAQs for our highest-demand B2B builds, plus our live architecture case study.</p>
+          </div>
+          <a class="text-sm font-medium text-[#485800] hover:underline underline-offset-4 shrink-0" href="/estimate">Run 60-sec cost estimator &rarr;</a>
+        </div>
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 pt-7 items-stretch" data-reveal>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/custom-ai-agent-development">
+            <div><h3 class="text-base font-semibold text-[#161614]">Custom AI Agent Development</h3><p class="pt-1 text-sm text-[#5c5b55]">Governed agents with tool receipts, RBAC, and human approval gates.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/rag-and-document-ai-systems">
+            <div><h3 class="text-base font-semibold text-[#161614]">RAG &amp; Document AI Systems</h3><p class="pt-1 text-sm text-[#5c5b55]">Page-level PDF citations backed by our 11,030-DOI empirical study.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/saas-mvp-engineering">
+            <div><h3 class="text-base font-semibold text-[#161614]">Multi-Tenant SaaS &amp; MVP</h3><p class="pt-1 text-sm text-[#5c5b55]">Launch in 4 to 10 weeks with PostgreSQL RLS and weekly staging.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/software-development-nairobi-kenya">
+            <div><h3 class="text-base font-semibold text-[#161614]">Software Development Nairobi</h3><p class="pt-1 text-sm text-[#5c5b55]">Nairobi engineering studio serving East Africa, Europe, and US teams.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/ngo-grant-and-me-data-systems">
+            <div><h3 class="text-base font-semibold text-[#161614]">NGO Grant &amp; M&amp;E Portals</h3><p class="pt-1 text-sm text-[#5c5b55]">Offline field capture, grant ledgers, and donor-ready audit exports.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+          <a class="pb-card p-5 flex flex-col justify-between gap-3 hover:border-[#5b6f00]/40" href="/services/mobile-app-development-kenya">
+            <div><h3 class="text-base font-semibold text-[#161614]">Mobile App Dev in Kenya</h3><p class="pt-1 text-sm text-[#5c5b55]">Offline-first iOS and Android apps with full App Store &amp; Play release.</p></div>
+            <span class="text-xs font-medium text-[#485800]">View deliverables &rarr;</span>
+          </a>
+        </div>
+        <div class="pt-6" data-reveal>
+          <a class="text-sm font-medium text-[#485800] hover:underline underline-offset-4" href="/case-studies/the-eye-multi-tenant-ai-platform">Inspect our live architecture case study: THE EYE Multi-Tenant AI Platform &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="granola-rail">
+      <div class="max-w-6xl mx-auto px-6 pb-14 lg:pb-16">
         <div class="granola-closing-card grid gap-6 lg:grid-cols-12 lg:items-center" data-reveal>
           <div class="lg:col-span-8">
             <h2 class="text-3xl sm:text-4xl text-[#161614]">Not sure which track fits?</h2>
@@ -262,15 +306,20 @@
         <a href="/">Home</a>
         <a href="/about">About</a>
         <a href="/pricing">Pricing</a>
+        <a href="/estimate">Cost Estimator</a>
         <a href="/careers">Careers</a>
         <a href="/contact">Contact</a>
       </nav>
       <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer engineering">
         <h3 class="text-xs font-semibold text-[#161614] pb-1">Platforms &amp; Services</h3>
         <a href="/products">THE EYE Platform</a>
-        <a href="/services/web-mobile">Web &amp; Mobile Engineering</a>
-        <a href="/ai-agents">Verifiable AI Systems</a>
-        <a href="/ai-automations">Workflow Automations</a>
+        <a href="/case-studies/the-eye-multi-tenant-ai-platform">THE EYE Case Study</a>
+        <a href="/services/custom-ai-agent-development">Custom AI Agents</a>
+        <a href="/services/rag-and-document-ai-systems">RAG &amp; Document AI</a>
+        <a href="/services/saas-mvp-engineering">SaaS &amp; MVP Engineering</a>
+        <a href="/services/software-development-nairobi-kenya">Software Dev Nairobi</a>
+        <a href="/services/ngo-grant-and-me-data-systems">NGO Grant &amp; M&amp;E Portals</a>
+        <a href="/services/mobile-app-development-kenya">Mobile App Dev Kenya</a>
         <a href="/solutions">All Deployments</a>
       </nav>
       <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer contact">

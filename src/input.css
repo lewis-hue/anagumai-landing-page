@@ -1087,6 +1087,70 @@ img[src*="/images/anagum-"] {
   font-feature-settings: "tnum";
 }
 
+/* ---- Interactive Cost Estimator Controls ---- */
+.est-option {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  min-block-size: 3.25rem;
+  padding: 0.9rem 1.05rem;
+  border-radius: 1rem;
+  border: 1px solid var(--line-light);
+  background: #ffffff;
+  cursor: pointer;
+  transition: border-color 0.18s var(--ease-granola), background-color 0.18s var(--ease-granola), box-shadow 0.18s var(--ease-granola);
+}
+
+.est-option:hover {
+  border-color: var(--line-light-strong);
+  background: #fdfdfb;
+}
+
+.est-option:has(input:checked) {
+  border-color: var(--moss);
+  background: rgba(91, 111, 0, 0.055);
+  box-shadow: 0 0 0 1px var(--moss);
+}
+
+.est-option:has(input:focus-visible) {
+  outline: 2px solid var(--moss);
+  outline-offset: 2px;
+}
+
+.est-option input {
+  margin-top: 0.2rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  flex-shrink: 0;
+  accent-color: var(--moss);
+  cursor: pointer;
+}
+
+.est-option input:focus-visible {
+  outline: none;
+}
+
+.est-stack-chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 9999px;
+  border: 1px solid var(--line-light);
+  background: #ffffff;
+  padding: 0.24rem 0.7rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+@media (pointer: coarse) {
+  .est-option {
+    min-block-size: 3.5rem;
+    padding: 1rem 1.1rem;
+  }
+}
+
 [data-magnet] {
   transition: transform 0.24s var(--ease-granola);
   will-change: transform;

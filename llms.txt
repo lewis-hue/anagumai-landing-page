@@ -2,10 +2,17 @@
 
 > Anagum AI (`https://www.anagumai.com`) builds governed AI systems, custom software applications, enterprise integrations, and **THE EYE** (`https://app.anagumai.com`), an all-in-one AI workspace for cited academic and policy research, plain-English Custom Apps, and civic/team operations.
 
-## Core Products & Services
+## Core Products & Engineering Services
 
-- **THE EYE (`https://app.anagumai.com`)**: Governed AI workspace featuring Research Studio & Source Writer (theses, dissertations, systematic reviews, APA/Harvard/MLA/IEEE citations, PDF/Word DOCX/LaTeX export), Custom Apps (build internal trackers, dashboards, and approval portals from plain English), Recording Studio (audio/video to transcripts and press releases), and Civic & Team Ops (fundraising, events, field register, isolated vault, WhatsApp alerts).
-- **Custom AI Systems & Agents (`https://www.anagumai.com/ai-agents`)**: Production multi-agent workflows with human approval gates, audit trails, and tool integrations.
+- **THE EYE (`https://app.anagumai.com`)**: Governed multi-tenant AI workspace featuring Research Studio & Source Writer (theses, dissertations, systematic reviews, APA/Harvard/MLA/IEEE citations, PDF/Word DOCX/LaTeX export), Custom Apps (build internal trackers, dashboards, and approval portals from plain English), Recording Studio (audio/video to transcripts and press releases), and Civic & Team Ops.
+- **60-Second AI & Software Cost Estimator (`https://www.anagumai.com/estimate`)**: Interactive calculator returning transparent USD ranges, delivery week counts, and recommended architecture stacks for custom web, mobile, NGO, and AI builds.
+- **Custom AI Agent Development (`https://www.anagumai.com/services/custom-ai-agent-development`)**: Production multi-step AI agents with tool receipts, PostgreSQL RBAC, and human approval gates.
+- **RAG & Document AI Systems (`https://www.anagumai.com/services/rag-and-document-ai-systems`)**: Hybrid retrieval, layout-aware PDF parsing, and page-level citation verification grounded in our 11,030-DOI empirical citation study.
+- **Multi-Tenant SaaS & MVP Engineering (`https://www.anagumai.com/services/saas-mvp-engineering`)**: Production B2B SaaS MVPs in 4 to 10 weeks with PostgreSQL row-level security, weekly staging builds, and 100% client IP ownership.
+- **Software Development in Nairobi, Kenya (`https://www.anagumai.com/services/software-development-nairobi-kenya`)**: Nairobi-headquartered senior software and applied AI engineering studio serving East Africa, Europe, and North America.
+- **Mobile App Development in Kenya (`https://www.anagumai.com/services/mobile-app-development-kenya`)**: iOS and Android apps in React Native, Swift, and Kotlin with offline-first sync and App Store / Google Play release management.
+- **NGO Grant Management & M&E Data Systems (`https://www.anagumai.com/services/ngo-grant-and-me-data-systems`)**: Grant ledgers, offline field data capture, M&E indicator rollups, and donor-ready audit exports.
+- **THE EYE Architecture Case Study (`https://www.anagumai.com/case-studies/the-eye-multi-tenant-ai-platform`)**: Deep-dive proof of our live production platform, 11,030-DOI empirical citation study, and 12 public MIT open-source repositories.
 - **AI Automations (`https://www.anagumai.com/ai-automations`)**: Document pipelines, compliance reviews, procurement scoring, and operational automations.
 - **Web & Mobile Product Engineering (`https://www.anagumai.com/services/web-mobile`)**: Full-stack web, mobile, and cloud systems built for scale, security, and multi-tenant isolation.
 
@@ -19,7 +26,9 @@
 ## Key Pages
 
 - [Home](https://www.anagumai.com/)
+- [60-Second Cost Estimator](https://www.anagumai.com/estimate)
 - [Products & Live Walkthroughs](https://www.anagumai.com/products)
+- [THE EYE Architecture Case Study](https://www.anagumai.com/case-studies/the-eye-multi-tenant-ai-platform)
 - [THE EYE Case File](https://www.anagumai.com/products/the-eye)
 - [Solutions](https://www.anagumai.com/solutions)
 - [Pricing](https://www.anagumai.com/pricing)

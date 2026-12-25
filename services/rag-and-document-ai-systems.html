@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="anagum">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RAG &amp; Document AI Systems with Page-Level Citations | Anagum AI</title>
+  <meta name="description" content="Enterprise RAG and document AI engineering grounded in our 11,030-DOI empirical citation study. Page-level PDF grounding, tenant isolation, and zero model training on client files.">
+  <link rel="canonical" href="https://www.anagumai.com/services/rag-and-document-ai-systems">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:site_name" content="Anagum AI">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="RAG &amp; Document AI Systems with Page-Level Citations | Anagum AI">
+  <meta property="og:description" content="Private document AI and hybrid RAG engineered for exact page-level citations, strict workspace isolation, and verifiable outputs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.anagumai.com/services/rag-and-document-ai-systems">
+  <meta property="og:image" content="https://www.anagumai.com/images/logo.jpg?v=20261221i">
+  <meta property="og:image:alt" content="Anagum AI logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="RAG &amp; Document AI Systems with Page-Level Citations | Anagum AI">
+  <meta name="twitter:description" content="Private document AI and hybrid RAG engineered for exact page-level citations, strict workspace isolation, and verifiable outputs.">
+  <meta name="twitter:image" content="https://www.anagumai.com/images/logo.jpg?v=20261221i">
+  <meta name="twitter:image:alt" content="Anagum AI logo">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Anagum AI",
+    "url": "https://www.anagumai.com/",
+    "logo": "https://www.anagumai.com/images/logo.jpg?v=20261221i",
+    "description": "Software development company and product studio building custom web platforms, mobile apps, workflow automations, and verifiable AI systems.",
+    "email": "sales@anagumai.com",
+    "sameAs": ["https://www.linkedin.com/company/anagum-ai/"],
+    "contactPoint": [
+      {"@type": "ContactPoint", "contactType": "sales", "email": "sales@anagumai.com"},
+      {"@type": "ContactPoint", "contactType": "customer support", "email": "support@anagumai.com"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "RAG and Document AI Systems",
+    "serviceType": "Retrieval-Augmented Generation & Document AI Engineering",
+    "url": "https://www.anagumai.com/services/rag-and-document-ai-systems",
+    "description": "Custom hybrid RAG pipelines, OCR and PDF layout extraction, page-level citation verification, and multi-tenant document vaults backed by Anagum AI's 11,030-DOI empirical citation study.",
+    "provider": {"@type": "Organization", "name": "Anagum AI", "url": "https://www.anagumai.com/"},
+    "areaServed": "Worldwide"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.anagumai.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Solutions", "item": "https://www.anagumai.com/solutions"},
+      {"@type": "ListItem", "position": 3, "name": "RAG & Document AI Systems", "item": "https://www.anagumai.com/services/rag-and-document-ai-systems"}
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Why do standard vector-only RAG demos fail on enterprise PDFs?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Naive chunking breaks tables, drops section headers, and misses exact clause numbers or identifiers. We pair layout-aware parsing with hybrid full-text plus semantic retrieval, reranking, and strict page-offset citation verification."}
+      },
+      {
+        "@type": "Question",
+        "name": "How does Anagum AI isolate documents across multiple teams or clients?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Workspace isolation is enforced at every storage layer: PostgreSQL row-level security, mandatory tenant metadata filters on vector indices, and workspace-prefixed object storage with short-lived presigned URLs."}
+      },
+      {
+        "@type": "Question",
+        "name": "What document formats can your pipelines ingest?",
+        "acceptedAnswer": {"@type": "Answer", "text": "Native PDFs, scanned OCR documents, Word DOCX, Excel and CSV tables, HTML snapshots, and audio/video transcripts, all linked back to exact source locations."}
+      },
+      {
+        "@type": "Question",
+        "name": "How do you measure retrieval and citation accuracy before launch?",
+        "acceptedAnswer": {"@type": "Answer", "text": "We build a domain evaluation harness with golden questions from your team, measuring recall, passage precision, and unsupported-claim rejection using the verification rigor proven in our 11,030-DOI empirical citation study."}
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="/favicon.svg?v=20261221i" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico?v=20261221i" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261221i">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="/styles.css?v=20261225a">
+</head>
+<body>
+  <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-[#1f1f1d] focus:text-white focus:px-4 focus:py-2 focus:rounded-full">Skip to content</a>
+
+  <header class="granola-header">
+    <div class="granola-nav-pill">
+      <a href="/" class="flex shrink-0 items-center gap-2.5" aria-label="Anagum AI home">
+        <img src="/images/logo-mark.svg?v=20261221i" alt="Anagum AI" width="30" height="30" class="site-logo-mark border border-[#47432a]/15">
+        <span class="text-[15px] font-semibold tracking-tight text-[#161614] whitespace-nowrap">Anagum AI</span>
+      </a>
+
+      <nav class="hidden items-center gap-1 md:flex" aria-label="Main">
+        <a href="/products" class="granola-nav-link">Platforms</a>
+        <details class="site-nav-dropdown relative">
+          <summary class="granola-nav-link flex items-center gap-1 select-none">
+            <span>Services</span>
+            <svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </summary>
+          <div class="absolute left-0 top-full mt-3 w-72 rounded-2xl border border-[#47432a]/15 bg-white p-2 shadow-[0_18px_40px_rgba(31,31,29,0.12)]">
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/solutions">All Deployments &amp; Services</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/custom-ai-agent-development">Custom AI Agent Development</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm font-medium text-[#161614] bg-[#f7f7f2]" href="/services/rag-and-document-ai-systems" aria-current="page">RAG &amp; Document AI Systems</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/saas-mvp-engineering">Multi-Tenant SaaS &amp; MVP</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/web-mobile">Web &amp; Mobile Engineering</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/services/ngo-grant-and-me-data-systems">NGO Grant &amp; M&amp;E Portals</a>
+            <a class="block rounded-xl px-3.5 py-2 text-sm font-medium text-[#485800] hover:bg-[#f7f7f2]" href="/estimate">60-Second Cost Estimator</a>
+          </div>
+        </details>
+        <a href="/about" class="granola-nav-link">About</a>
+        <a href="/pricing" class="granola-nav-link">Pricing</a>
+        <a href="/estimate" class="granola-nav-link">Estimator</a>
+        <a href="/contact" class="granola-nav-link">Contact</a>
+      </nav>
+
+      <div class="flex shrink-0 items-center gap-2">
+        <a href="https://app.anagumai.com" rel="noopener" class="hidden lg:inline-flex granola-btn-outline granola-btn-sm">Launch THE EYE</a>
+        <a href="/contact#scope" class="hidden sm:inline-flex granola-btn-primary granola-btn-sm">Book a scoping call</a>
+        <details class="site-nav-dropdown relative md:hidden">
+          <summary class="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#47432a]/15 text-[#1f1f1d] hover:bg-[#f7f7f2]" aria-label="Open menu">
+            <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke-linecap="round"/></svg>
+          </summary>
+          <div class="absolute right-0 top-full mt-2 w-64 rounded-2xl border border-[#47432a]/15 bg-white p-2 shadow-[0_18px_40px_rgba(31,31,29,0.12)] grid gap-0.5 text-sm">
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/">Home</a>
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/products">Platforms (THE EYE)</a>
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/solutions">All Services</a>
+            <a class="rounded-xl px-3 py-2 font-medium text-[#161614] bg-[#f7f7f2]" href="/services/rag-and-document-ai-systems" aria-current="page">RAG &amp; Document AI</a>
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/estimate">Cost Estimator</a>
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/pricing">Pricing</a>
+            <a class="rounded-xl px-3 py-2 text-[#1f1f1d] hover:bg-[#f7f7f2]" href="/contact">Contact</a>
+            <a class="mt-1.5 granola-btn-primary granola-btn-sm w-full" href="/contact#scope">Book a scoping call</a>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="granola-rail" data-hero>
+      <div class="max-w-6xl mx-auto px-6 pt-10 pb-14 lg:pt-14 lg:pb-16">
+        <nav aria-label="Breadcrumb" data-hero-copy>
+          <ol class="granola-breadcrumb">
+            <li><a href="/">Home</a></li>
+            <li aria-hidden="true">/</li>
+            <li><a href="/solutions">Solutions</a></li>
+            <li aria-hidden="true">/</li>
+            <li aria-current="page" class="text-[#161614]">RAG &amp; Document AI Systems</li>
+          </ol>
+        </nav>
+        <div class="grid gap-10 lg:grid-cols-12 lg:items-center pt-5">
+          <div class="lg:col-span-6 space-y-4" data-hero-copy>
+            <p class="pb-eyebrow">Citation-verified document AI</p>
+            <h1 class="text-4xl sm:text-5xl tracking-[-0.03em] leading-[1.04] text-[#161614]">RAG &amp; document AI systems <span class="text-[#485800]">with page-level proof.</span></h1>
+            <p class="text-base sm:text-lg leading-relaxed text-[#5c5b55]">We build private document search, contract extraction, and policy synthesis pipelines where every claim links directly to its exact PDF page and passage. Informed by our 11,030-DOI empirical citation study and live daily in THE EYE.</p>
+            <div class="flex flex-wrap items-center gap-3 pt-2">
+              <a class="granola-btn-primary" data-magnet href="/estimate">Estimate your RAG build</a>
+              <a class="granola-btn-outline" href="/contact#scope">Book a 20-min call</a>
+            </div>
+          </div>
+          <div class="lg:col-span-6">
+            <div class="framed">
+              <img src="/images/anagum-backend-systems.jpg" alt="Engineers inspecting document retrieval pipelines and citation verification architecture on studio workstations" width="1600" height="1067" fetchpriority="high" class="aspect-[16/10] object-cover">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-tinted py-14 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-2xl" data-reveal>
+          <h2 class="text-3xl sm:text-4xl text-[#161614]">Production RAG deliverables.</h2>
+          <p class="pt-2 text-base text-[#5c5b55]">Engineered beyond weekend vector demos: structured layout parsing, hybrid search, tenant isolation, and measurable grounding gates.</p>
+        </div>
+        <div class="mt-7 pb-card overflow-x-auto" data-reveal>
+          <table class="pb-compare-table">
+            <caption class="sr-only">RAG and Document AI engineering deliverables and guarantees</caption>
+            <thead>
+              <tr>
+                <th scope="col">Component</th>
+                <th scope="col">What We Engineer</th>
+                <th scope="col">Verification Standard</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row" class="text-left font-semibold text-[#161614]">Ingestion &amp; Layout Parsing</th>
+                <td class="text-[#5c5b55]">Async OCR, PDF table preservation, section hierarchy extraction, and page/offset indexing for PDF, DOCX, and spreadsheets.</td>
+                <td class="text-[#1f1f1d]">Deterministic page coordinates stored alongside every text segment.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-left font-semibold text-[#161614]">Hybrid Retrieval &amp; Reranking</th>
+                <td class="text-[#5c5b55]">Combined BM25 full-text search and dense embeddings with cross-encoder reranking and metadata filtering.</td>
+                <td class="text-[#1f1f1d]">High recall on exact policy codes, numbers, and legal terminology.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-left font-semibold text-[#161614]">Citation Verification</th>
+                <td class="text-[#5c5b55]">Post-generation claim checker that validates each assertion against retrieved passages and flags unsupported statements.</td>
+                <td class="text-[#1f1f1d]">Clickable inline citations opening the exact source page in your viewer.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-left font-semibold text-[#161614]">Multi-Tenant Security</th>
+                <td class="text-[#5c5b55]">PostgreSQL row-level security, workspace-scoped vector metadata filters, and private presigned object URLs.</td>
+                <td class="text-[#1f1f1d]">Zero cross-tenant leakage and zero third-party model training on files.</td>
+              </tr>
+              <tr>
+                <th scope="row" class="text-left font-semibold text-[#161614]">Structured Exports</th>
+                <td class="text-[#5c5b55]">Evidence matrices, compliance tables, and publication-grade PDF, Word DOCX, or CSV exports.</td>
+                <td class="text-[#1f1f1d]">Every exported row preserves its originating file and page reference.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="granola-rail py-14 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="max-w-2xl" data-reveal>
+          <h2 class="text-3xl sm:text-4xl text-[#161614]">Delivery timeline &amp; verified research foundation.</h2>
+          <p class="pt-2 text-base text-[#5c5b55]">From sample corpus audit to production document vault in 4 to 10 weeks.</p>
+        </div>
+        <div class="mt-7 grid sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 lg:divide-x divide-[#47432a]/12 border-y border-[#47432a]/12" data-reveal>
+          <article class="py-5 lg:pr-5"><span class="pb-timeline-num">1</span><p class="pt-2.5 font-mono text-xs text-[#5b6f00]">48 hours</p><h3 class="pt-1 text-base font-semibold text-[#161614]">Corpus audit &amp; quote</h3><p class="pt-1 text-sm text-[#5c5b55]">Sample document inspection, chunking plan, and fixed written USD quote.</p></article>
+          <article class="py-5 lg:px-5"><span class="pb-timeline-num">2</span><p class="pt-2.5 font-mono text-xs text-[#5b6f00]">Weeks 1-2</p><h3 class="pt-1 text-base font-semibold text-[#161614]">Ingestion &amp; index</h3><p class="pt-1 text-sm text-[#5c5b55]">Tenant-isolated vault, OCR/table parser, and hybrid retrieval endpoint in staging.</p></article>
+          <article class="py-5 lg:px-5"><span class="pb-timeline-num">3</span><p class="pt-2.5 font-mono text-xs text-[#5b6f00]">Weeks 3-5</p><h3 class="pt-1 text-base font-semibold text-[#161614]">Cited UI &amp; evals</h3><p class="pt-1 text-sm text-[#5c5b55]">Side-by-side PDF viewer, claim verification gate, and golden-set benchmark.</p></article>
+          <article class="py-5 lg:pl-5"><span class="pb-timeline-num">4</span><p class="pt-2.5 font-mono text-xs text-[#5b6f00]">Weeks 6-10</p><h3 class="pt-1 text-base font-semibold text-[#161614]">Launch &amp; handover</h3><p class="pt-1 text-sm text-[#5c5b55]">Production rollout, automated ingestion monitors, and 100% client IP transfer.</p></article>
+        </div>
+
+        <div class="mt-10 grid gap-5 md:grid-cols-3" data-reveal>
+          <article class="pb-card p-6 space-y-2">
+            <p class="font-mono text-xs text-[#5b6f00]">Empirical Proof</p>
+            <h3 class="text-lg font-semibold text-[#161614]">11,030-DOI citation study</h3>
+            <p class="text-sm leading-relaxed text-[#5c5b55]">Our verification architecture is grounded in large-scale empirical testing of citation accuracy, bibliographic matching, and source resolution.</p>
+          </article>
+          <article class="pb-card p-6 space-y-2">
+            <p class="font-mono text-xs text-[#5b6f00]">Live Production</p>
+            <h3 class="text-lg font-semibold text-[#161614]">THE EYE Research Studio</h3>
+            <p class="text-sm leading-relaxed text-[#5c5b55]">Test side-by-side PDF drafting, evidence matrices, and source-linked citations live at <a class="font-medium text-[#485800] underline underline-offset-4" href="https://app.anagumai.com" rel="noopener">app.anagumai.com</a>.</p>
+          </article>
+          <article class="pb-card p-6 space-y-2">
+            <p class="font-mono text-xs text-[#5b6f00]">Open Engineering</p>
+            <h3 class="text-lg font-semibold text-[#161614]">12 MIT open-source repos</h3>
+            <p class="text-sm leading-relaxed text-[#5c5b55]">Inspect our real engineering standards across 12 public MIT-licensed repositories before signing a contract.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-tinted py-14 lg:py-16">
+      <div class="max-w-3xl mx-auto px-6">
+        <h2 class="text-3xl sm:text-4xl text-[#161614]" data-reveal>Frequently asked questions</h2>
+        <div class="grid gap-3 pt-7" data-reveal>
+          <details class="pb-faq-item" open>
+            <summary>
+              <span>Why do standard vector-only RAG demos fail on enterprise PDFs?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Naive chunking breaks multi-column tables, drops headings, and misses exact policy identifiers. We pair layout-aware parsing with hybrid full-text plus semantic retrieval, reranking, and page-offset citation verification.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>How does Anagum AI isolate documents across multiple teams or clients?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Workspace isolation is enforced at every layer: PostgreSQL row-level security, mandatory tenant metadata filters on vector queries, and workspace-prefixed object storage with short-lived presigned URLs.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>What document formats can your pipelines ingest?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">Native PDFs, scanned OCR documents, Word DOCX, Excel and CSV tables, archived web snapshots, and audio or video transcripts, all linked back to exact source locations.</div>
+          </details>
+          <details class="pb-faq-item">
+            <summary>
+              <span>How do you measure retrieval and citation accuracy before launch?</span>
+              <svg class="pb-faq-chevron" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M5 7.5L10 12.5L15 7.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </summary>
+            <div class="pb-faq-body">We build an automated evaluation harness using real questions from your team, measuring recall, passage precision, and unsupported-claim rejection before any production release.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="granola-rail py-14 lg:py-16">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="granola-closing-card grid gap-6 lg:grid-cols-12 lg:items-center" data-reveal>
+          <div class="lg:col-span-8">
+            <h2 class="text-3xl sm:text-4xl text-[#161614]">Turn your document archive into verified answers.</h2>
+            <p class="pt-2.5 text-base sm:text-lg text-[#5c5b55] max-w-2xl">Estimate your RAG build in 60 seconds or bring two sample PDFs to a 20-minute scoping call for a written fixed USD quote in 48 hours.</p>
+          </div>
+          <div class="lg:col-span-4 flex flex-wrap gap-3 lg:justify-end">
+            <a class="granola-btn-primary" data-magnet href="/estimate">Open Cost Estimator</a>
+            <a class="granola-btn-outline" href="/contact#scope">Book a scoping call</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="granola-footer">
+    <div class="max-w-6xl mx-auto px-6 pt-12 pb-8 grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="space-y-4">
+        <a href="/" class="flex items-center gap-2.5" aria-label="Anagum AI home">
+          <img src="/images/logo-mark.svg?v=20261221i" alt="Anagum AI" width="30" height="30" class="site-logo-mark-footer border border-[#47432a]/15">
+          <span class="text-[15px] font-semibold text-[#161614]">Anagum AI</span>
+        </a>
+        <p class="text-sm leading-relaxed text-[#5c5b55] max-w-xs">Custom web platforms, mobile applications, and verifiable AI systems engineered alongside THE EYE.</p>
+      </div>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer company">
+        <h3 class="text-xs font-semibold text-[#161614] pb-1">Company</h3>
+        <a href="/">Home</a>
+        <a href="/about">About</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/estimate">Cost Estimator</a>
+        <a href="/careers">Careers</a>
+        <a href="/contact">Contact</a>
+      </nav>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer engineering">
+        <h3 class="text-xs font-semibold text-[#161614] pb-1">Platforms &amp; Services</h3>
+        <a href="/products">THE EYE Platform</a>
+        <a href="/case-studies/the-eye-multi-tenant-ai-platform">THE EYE Case Study</a>
+        <a href="/services/custom-ai-agent-development">Custom AI Agents</a>
+        <a href="/services/rag-and-document-ai-systems">RAG &amp; Document AI</a>
+        <a href="/services/saas-mvp-engineering">SaaS &amp; MVP Engineering</a>
+        <a href="/solutions">All Deployments</a>
+      </nav>
+      <nav class="grid gap-2.5 content-start text-sm" aria-label="Footer contact">
+        <h3 class="text-xs font-semibold text-[#161614] pb-1">Contact &amp; Legal</h3>
+        <!--email_off--><a href="mailto:sales@anagumai.com">sales@anagumai.com</a><!--/email_off-->
+        <!--email_off--><a href="mailto:support@anagumai.com">support@anagumai.com</a><!--/email_off-->
+        <a href="https://www.linkedin.com/company/anagum-ai/" rel="noopener">LinkedIn</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms of Service</a>
+        <a href="/refund-policy">Refund Policy</a>
+      </nav>
+    </div>
+    <div class="border-t border-[#47432a]/10">
+      <div class="max-w-6xl mx-auto px-6 py-5 flex flex-wrap gap-x-6 gap-y-2 justify-between text-xs text-[#84827a]">
+        <span>&copy; 2026 Anagum AI</span>
+        <span>Platforms &amp; Custom Software Engineering.</span>
+      </div>
+    </div>
+    <div class="granola-footer-wordmark" aria-hidden="true">Anagum AI</div>
+  </footer>
+  <script src="/js/gsap.min.js" defer></script>
+  <script src="/js/ScrollTrigger.min.js" defer></script>
+  <script src="/js/site.js?v=20261224e" defer></script>
+</body>
+</html>
