@@ -1,0 +1,5 @@
+Contact: mailto:support@anagumai.com
+Expires: 2027-12-26T00:00:00Z
+Preferred-Languages: en
+Policy: https://www.anagumai.com/privacy
+Canonical: https://www.anagumai.com/.well-known/security.txt
