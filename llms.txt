@@ -28,6 +28,15 @@
 - [Custom Apps Live Proof](https://app.anagumai.com/#demo?track=apps)
 - [Civic & Team Ops Live Proof](https://app.anagumai.com/#demo?track=civic)
 
+## Product: 3Draftly True-Scale 3D Space Design
+
+- **3Draftly (`https://3draftly.com`)**: True-scale 3D space design by Anagum AI. Describe any space and build it in 3D: editable interiors, custom furniture, and client proposals from plain text, photos, or floorplans. Move every piece on the canvas at true metric scale and export 4K photorealistic renders with editable source files. The Eula copilot checks scale and budget before spending and returns costly steps for approval.
+- **Plans**: Starter $29/mo list with a 7-day trial (10 credits), Studio Pro $79/mo (500 credits, up to 5 seats), Warehouse Scale $199/mo (2,000 credits, unlimited seats, batch capture, white-label storefront). Annual billing is 2 months free. Top-up packs never expire.
+- **Built for**: Interior designers, boutique studios, stagers, event planners, event rental houses, showrooms, and multi-branch franchises.
+- **Segment pages**: https://3draftly.com/for/interiors, https://3draftly.com/for/events, https://3draftly.com/for/retail, https://3draftly.com/for/hospitality
+- **Start a trial**: https://3draftly.com/signin?mode=signup
+- **Book a demo**: https://3draftly.com/contact?topic=demo
+
 ## Key Pages
 
 - [Home](https://www.anagumai.com/)
