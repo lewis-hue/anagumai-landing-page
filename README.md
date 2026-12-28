@@ -57,9 +57,11 @@ then open http://localhost:8123.
 
 ## Deploy
 
-Deployed to the Contabo VPS alongside `app.anagumai.com`. The VPS clones
-this repo to `/srv/landing-page` and the `the-eye` proxy serves it; see
-`deploy/contabo/SITE_WWW.md` in `the-eye` for the exact procedure.
-To update the live site: push here, then `git pull` in `/srv/landing-page`
-on the VPS.
+Deployed on Google Cloud Run (service `anagumai-site`, europe-west1)
+behind Cloudflare. The old Contabo VPS procedure in the-eye
+`deploy/contabo/SITE_WWW.md` is superseded; www no longer resolves there.
+To update the live site: push here, build `Dockerfile.anagumai`, push the
+image to `gcr.io/lucky-union-516409-m8/anagumai-site:<tag>`, then
+`gcloud run deploy anagumai-site --image <image> --region europe-west1`.
+No analytics build-arg is set on the live service.
 
