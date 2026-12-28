@@ -60,6 +60,8 @@
   --ink-secondary: #5c5b55;
   --ink-tertiary: #84827a;
   --moss: #5b6f00;
+  --draft-neon: #d9ff4b;
+  --vellum: #fbfbf8;
   --moss-hover: #485800;
   --moss-soft: rgba(91, 111, 0, 0.09);
   --moss-border: rgba(91, 111, 0, 0.24);
@@ -255,6 +257,25 @@ p {
     padding: 0.48rem 1.05rem;
     min-height: 2.25rem;
     font-size: 0.8125rem;
+  }
+
+  .btn-draft-neon {
+    background-color: var(--draft-neon) !important;
+    border-color: var(--draft-neon) !important;
+    color: #161614 !important;
+  }
+
+  .btn-draft-neon:hover {
+    background-color: #c9f038 !important;
+    border-color: #c9f038 !important;
+    color: #161614 !important;
+  }
+
+  .eyebrow-neon-wash {
+    background-color: var(--draft-neon);
+    color: #161614;
+    padding: 0.2rem 0.65rem;
+    border-radius: 9999px;
   }
 }
 

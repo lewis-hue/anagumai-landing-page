@@ -6,6 +6,35 @@
 
   var PRODUCTS = [
     {
+      slug: "3draftly",
+      name: "3Draftly",
+      tagline: "True-scale 3D space design by Anagum AI",
+      description:
+        "Describe any space and build it in 3D. Draft editable interiors, custom furniture, and client proposals from plain text, photos, or floorplans. Move every piece on the canvas at true metric scale and export in 4K.",
+      url: "https://3draftly.com/signin?mode=signup",
+      ctaLabel: "Start 7-day free trial",
+      metrics: [
+        { label: "Renders", value: "4K photorealistic" },
+        { label: "Scale", value: "True metric scale" },
+        { label: "Trial", value: "7 days free" }
+      ],
+      pillars: [
+        {
+          title: "Prompt to 3D",
+          body: "Type a room brief, paste a photo, or drop a floorplan. The Eula copilot drafts the space at true scale."
+        },
+        {
+          title: "You stay in control",
+          body: "Drag, rotate, and refine every piece. Eula checks scale and budget first and brings anything costly back for approval."
+        },
+        {
+          title: "Client-ready proposals",
+          body: "Export 4K visuals, editable source files, and a branded client quote from the same canvas."
+        }
+      ],
+      privacyUrl: "/privacy"
+    },
+    {
       slug: "the-eye",
       name: "THE EYE",
       tagline: "Governed research, team operations, and custom workspace apps",
@@ -35,7 +64,8 @@
           body: "Team roles and permissions, pooled team credits, messaging bridges, and complete activity history."
         }
       ],
-      privacyUrl: "/privacy"
+      privacyUrl: "/privacy",
+      ctaLabel: "Launch THE EYE"
     }
   ];
 
@@ -90,7 +120,7 @@
     launch.href = product.url;
     launch.rel = "noopener";
     launch.className = "granola-btn-primary granola-btn-sm";
-    launch.textContent = "Start 7-day free trial";
+    launch.textContent = product.ctaLabel;
     actions.appendChild(launch);
 
     var details = document.createElement("a");
